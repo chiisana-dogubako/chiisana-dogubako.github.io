@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chiisana-dogubako.github.io/sitemap.xml
