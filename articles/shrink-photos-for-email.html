@@ -36,9 +36,9 @@
 <div class="cta">
 <p><strong>かんたん写真縮小</strong>: 写真をドラッグするだけ。メールやLINEで送りやすい大きさに、まとめて小さくします。</p>
 <p class="muted">無料(1回10枚まで)/無制限版 240円(買い切り)</p>
-<a class="btn" href="https://apps.microsoft.com/detail/9P9RDBXX4NQH?hl=ja-JP&amp;gl=JP" rel="noopener">Microsoft Store で無料で試す</a> <a href="../apps/photo-shrink/index.html">くわしい説明を見る</a>
+<a class="btn" href="https://apps.microsoft.com/detail/9P9RDBXX4NQH?hl=ja-JP&amp;gl=JP&amp;cid=articles-shrink-photos-for-email" rel="noopener">Microsoft Store で無料で試す</a> <a href="../apps/photo-shrink/index.html">くわしい説明を見る</a>
 </div>
-<h2>どのくらい小さくすればいい?</h2>
+<h2>どのくらい小さくすればいい？</h2>
 <table>
 <thead>
 <tr>
@@ -66,13 +66,13 @@
 <p>1枚なら Windows の「フォト」、何枚もなら一括で小さくできるアプリが便利です。かんたん写真縮小は、1回10枚までなら無料で使えます。</p>
 </div></main>
 <footer><div class="wrap">
-© 2026 Chiisana Dogubako(ちいさな道具箱)。アプリは Microsoft Store から入手できます。Microsoft、Windows は Microsoft Corporation の商標です。<br>
+© 2026 Chiisana Dogubako（ちいさな道具箱）。アプリは Microsoft Store から入手できます。Microsoft、Windows は Microsoft Corporation の商標です。<br>
 <a href="../about.html">運営者とお問い合わせ</a>
 </div></footer>
 <script>
 /* 広告などから ?src=名前 で来た人がストアへ行くとき、ストアのリンクに cid を付けてパートナーセンターで数えられるようにする */
 (function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
-document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){if(a.href.indexOf("cid=")<0)a.href+=(a.href.indexOf("?")<0?"?":"&")+"cid="+s;});}catch(e){}})();
+document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){a.href=a.href.replace(/([?&])cid=[^&]*/,"$1cid="+s);});}catch(e){}})();
 </script>
 </body>
 </html>

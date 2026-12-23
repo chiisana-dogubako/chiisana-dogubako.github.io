@@ -74,13 +74,13 @@
 </ul>
 <p>収入と必要経費を書いた帳簿は7年、領収書や請求書は5年の保存が必要です。申告が終わっても捨てないでください。</p>
 <h2>帳簿をまだつけていない場合</h2>
-<p>ノートでも表計算でも構いません。日付、相手、内容、金額が分かればよく、1年分を部屋ごとと科目ごとに合計できれば、収支内訳書は書けます。</p>
+<p>ノートでも表計算でも構いません。日付、相手、内容、金額が分かればよく、1年分を部屋ごとと科目ごとに合計できれば、収支内訳書は書けます。表計算で付ける方には、<a href="fudosan-shushi-excel-template.html">収支内訳書の欄の順に集計する無料のExcel</a>があります。</p>
 <p>「かんたん大家さん帳簿」は、その集計をするためのアプリです。入金表で入金のあった月をクリックしていくと未収の家賃が残り、経費を科目で入れておくと、収支内訳書の欄の順番に並んだ「転記用一覧」が出ます。減価償却は、取得した金額と年月、耐用年数から計算します。</p>
 <p>入金表の月は、支払日のある月です。「翌月分を前月末までに払う」契約なら、1月分の家賃は前の年の12月の欄に入ります。</p>
 <div class="cta">
 <p><strong>かんたん大家さん帳簿</strong>: アパート・貸家・駐車場の大家さんの帳簿。家賃の入金と未収、経費、減価償却を入れるだけで、収支内訳書（不動産所得用）に書き写す金額をPDFとExcelに。家賃の領収書も。</p>
 <p class="muted">無料(部屋・区画は3つまで)/有料版 4,950円(買い切り)</p>
-<a class="btn" href="https://apps.microsoft.com/detail/9NVRVL9K1ZZ5?hl=ja-JP&amp;gl=JP" rel="noopener">Microsoft Store で無料で試す</a> <a href="../apps/ooya-book/index.html">くわしい説明を見る</a>
+<a class="btn" href="https://apps.microsoft.com/detail/9NVRVL9K1ZZ5?hl=ja-JP&amp;gl=JP&amp;cid=articles-ooya-kakutei-shinkoku-junbi" rel="noopener">Microsoft Store で無料で試す</a> <a href="../apps/ooya-book/index.html">くわしい説明を見る</a>
 </div>
 <p>転記用一覧は、国税庁の様式に書き写すためのもので、様式そのものではありません。青色申告決算書の転記用一覧と、定率法の償却には対応していないので、青色申告の方は会計ソフトなどをお使いください。</p>
 <h2>参考にした国税庁のページ</h2>
@@ -95,13 +95,13 @@
 <p>この記事は一般的な説明です。ご自分の場合の扱いは、税務署か税理士にご確認ください。</p>
 </div></main>
 <footer><div class="wrap">
-© 2026 Chiisana Dogubako(ちいさな道具箱)。アプリは Microsoft Store から入手できます。Microsoft、Windows は Microsoft Corporation の商標です。<br>
+© 2026 Chiisana Dogubako（ちいさな道具箱）。アプリは Microsoft Store から入手できます。Microsoft、Windows は Microsoft Corporation の商標です。<br>
 <a href="../about.html">運営者とお問い合わせ</a>
 </div></footer>
 <script>
 /* 広告などから ?src=名前 で来た人がストアへ行くとき、ストアのリンクに cid を付けてパートナーセンターで数えられるようにする */
 (function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
-document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){if(a.href.indexOf("cid=")<0)a.href+=(a.href.indexOf("?")<0?"?":"&")+"cid="+s;});}catch(e){}})();
+document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){a.href=a.href.replace(/([?&])cid=[^&]*/,"$1cid="+s);});}catch(e){}})();
 </script>
 </body>
 </html>

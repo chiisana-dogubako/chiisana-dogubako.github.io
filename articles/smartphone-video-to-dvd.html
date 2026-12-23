@@ -23,7 +23,7 @@
 <h1>スマホの動画をDVDにして、テレビのDVDプレーヤーで見る方法（Windows）</h1>
 <p class="muted">2026-12-15 更新</p>
 <p>孫の運動会の動画を、実家のテレビで見せたい。ところが、スマホの動画をそのままDVDに書き込んでも、DVDプレーヤーでは<strong>再生できないことがほとんど</strong>です。この記事では、その理由と、Windows のパソコンで「入れるだけで再生が始まるDVD」を作る手順をご紹介します。</p>
-<h2>データとして書き込んだDVDは、なぜ見られないの?</h2>
+<h2>データとして書き込んだDVDは、なぜ見られないの？</h2>
 <p>スマホの動画は「MP4」という形式です。DVDプレーヤーが読めるのは、市販のDVDと同じ「DVDビデオ」という形式で、中身のつくりがまったく違います。</p>
 <ul>
 <li>パソコンでMP4をそのまま書き込んだディスク → パソコンでは見られるが、多くのDVDプレーヤーでは「再生できません」と出る</li>
@@ -47,7 +47,7 @@
 <div class="cta">
 <p><strong>かんたんDVD作成</strong>: スマホやビデオカメラの動画を並べてボタンを押すだけ。家庭のDVDプレーヤーで見られるディスクを作ります。</p>
 <p class="muted">無料(合計5分までのディスク)/無制限版 1,000円(買い切り)</p>
-<a class="btn" href="https://apps.microsoft.com/detail/9P3RF56W69MC?hl=ja-JP&amp;gl=JP" rel="noopener">Microsoft Store で無料で試す</a> <a href="../apps/dvd-maker/index.html">くわしい説明を見る</a>
+<a class="btn" href="https://apps.microsoft.com/detail/9P3RF56W69MC?hl=ja-JP&amp;gl=JP&amp;cid=articles-smartphone-video-to-dvd" rel="noopener">Microsoft Store で無料で試す</a> <a href="../apps/dvd-maker/index.html">くわしい説明を見る</a>
 </div>
 <h2>うまくいかないときは</h2>
 <ul>
@@ -59,13 +59,13 @@
 <p>スマホの動画をDVDプレーヤーで見るには、「DVDビデオ」形式に変換して書き込む必要があります。かんたんDVD作成は、合計5分までのディスクなら無料で何枚でも作れるので、まずはお手持ちのプレーヤーで再生できるか、短い動画でお試しください。</p>
 </div></main>
 <footer><div class="wrap">
-© 2026 Chiisana Dogubako(ちいさな道具箱)。アプリは Microsoft Store から入手できます。Microsoft、Windows は Microsoft Corporation の商標です。<br>
+© 2026 Chiisana Dogubako（ちいさな道具箱）。アプリは Microsoft Store から入手できます。Microsoft、Windows は Microsoft Corporation の商標です。<br>
 <a href="../about.html">運営者とお問い合わせ</a>
 </div></footer>
 <script>
 /* 広告などから ?src=名前 で来た人がストアへ行くとき、ストアのリンクに cid を付けてパートナーセンターで数えられるようにする */
 (function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
-document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){if(a.href.indexOf("cid=")<0)a.href+=(a.href.indexOf("?")<0?"?":"&")+"cid="+s;});}catch(e){}})();
+document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){a.href=a.href.replace(/([?&])cid=[^&]*/,"$1cid="+s);});}catch(e){}})();
 </script>
 </body>
 </html>

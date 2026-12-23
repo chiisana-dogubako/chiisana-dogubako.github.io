@@ -23,9 +23,11 @@
 <main><div class="wrap">
 <p class="crumbs"><a href="../../index.html">ホーム</a> › かんたん写真縮小</p>
 <div class="apphead"><img src="img/icon.png" alt=""><div><h1>かんたん写真縮小</h1><p class="lead">写真をドラッグするだけ。メールやLINEで送りやすい大きさに、まとめて小さくします。</p></div></div>
-<p><a class="btn" href="https://apps.microsoft.com/detail/9P9RDBXX4NQH?hl=ja-JP&amp;gl=JP" rel="noopener">Microsoft Store で無料で試す</a></p>
+<p><a class="btn" href="https://apps.microsoft.com/detail/9P9RDBXX4NQH?hl=ja-JP&amp;gl=JP&amp;cid=apps-photo-shrink" rel="noopener">Microsoft Store で無料で試す</a></p>
+
 <div class="price"><strong>料金</strong>: 無料(1回10枚まで)/無制限版 240円(買い切り)。毎月の料金やアカウント登録はありません。</div>
 <figure><img src="img/01_start.png" alt="写真をドラッグするだけ。使いみちを選ぶだけで、むずかしい設定はありません" loading="lazy"><figcaption>写真をドラッグするだけ。使いみちを選ぶだけで、むずかしい設定はありません</figcaption></figure><figure><img src="img/02_done.png" alt="5枚 2.9MB が 389KB に。元の写真はそのまま残ります" loading="lazy"><figcaption>5枚 2.9MB が 389KB に。元の写真はそのまま残ります</figcaption></figure>
+
 <p>「写真が大きすぎてメールで送れない」「LINEやブログに載せたら重い」そんなときに。</p>
 <p>かんたん写真縮小は、写真を窓にドラッグするだけで、まとめて小さくできるアプリです。難しい設定はありません。</p>
 <h2>使い方は2ステップ</h2>
@@ -40,18 +42,18 @@
 <p>スマホの写真5枚(合計2.9MB)→ メール・LINE向けで合計約390KB</p>
 <h2>主な機能</h2><ul><li>ドラッグするだけで写真をまとめて縮小</li><li>用途を選ぶだけのかんたん設定(メール・LINE/SNS/印刷)</li><li>フォルダごとまとめて処理(サブフォルダも対象)</li><li>元の写真は変更せず、別フォルダに保存</li><li>スマホ写真の向きを自動で補正</li><li>インターネット接続なしで動作</li></ul>
 <h2>使い方の記事</h2><ul><li><a href="../../articles/shrink-photos-for-email.html">写真の容量を小さくして、メールやLINEで送る方法（Windows・まとめて一括）</a></li></ul>
-<div class="cta"><p>Windows 10 / 11 のパソコンで使えます。まずは無料でお試しください。</p><a class="btn" href="https://apps.microsoft.com/detail/9P9RDBXX4NQH?hl=ja-JP&amp;gl=JP" rel="noopener">Microsoft Store で無料で試す</a></div>
+<div class="cta"><p>Windows 10 / 11 のパソコンで使えます。まずは無料でお試しください。</p><a class="btn" href="https://apps.microsoft.com/detail/9P9RDBXX4NQH?hl=ja-JP&amp;gl=JP&amp;cid=apps-photo-shrink" rel="noopener">Microsoft Store で無料で試す</a></div>
 <p class="muted"><a href="privacy.html">プライバシーポリシー</a></p>
 <p class="muted"><a href="../../en/apps/photo-shrink/index.html" hreflang="en" lang="en">English</a></p>
 </div></main>
 <footer><div class="wrap">
-© 2026 Chiisana Dogubako(ちいさな道具箱)。アプリは Microsoft Store から入手できます。Microsoft、Windows は Microsoft Corporation の商標です。<br>
+© 2026 Chiisana Dogubako（ちいさな道具箱）。アプリは Microsoft Store から入手できます。Microsoft、Windows は Microsoft Corporation の商標です。<br>
 <a href="../../about.html">運営者とお問い合わせ</a>
 </div></footer>
 <script>
 /* 広告などから ?src=名前 で来た人がストアへ行くとき、ストアのリンクに cid を付けてパートナーセンターで数えられるようにする */
 (function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
-document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){if(a.href.indexOf("cid=")<0)a.href+=(a.href.indexOf("?")<0?"?":"&")+"cid="+s;});}catch(e){}})();
+document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){a.href=a.href.replace(/([?&])cid=[^&]*/,"$1cid="+s);});}catch(e){}})();
 </script>
 </body>
 </html>

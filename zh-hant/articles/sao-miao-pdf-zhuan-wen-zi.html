@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>掃描的PDF無法複製文字？用Windows內建的OCR轉成文字 | Chiisana Dogubako</title>
+<meta name="description" content="Windows 10和11本身就有OCR功能。教你判斷PDF是不是掃描檔、確認OCR語言，以及在電腦上把掃描頁面轉成文字的方法。">
+<link rel="canonical" href="https://chiisana-dogubako.github.io/zh-hant/articles/sao-miao-pdf-zhuan-wen-zi.html">
+<meta property="og:title" content="掃描的PDF無法複製文字？用Windows內建的OCR轉成文字 | Chiisana Dogubako">
+<meta property="og:description" content="Windows 10和11本身就有OCR功能。教你判斷PDF是不是掃描檔、確認OCR語言，以及在電腦上把掃描頁面轉成文字的方法。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chiisana-dogubako.github.io/zh-hant/articles/sao-miao-pdf-zhuan-wen-zi.html">
+<link rel="stylesheet" href="../../style.css">
+<style>body{font-family:"Microsoft JhengHei UI","Microsoft JhengHei","PingFang TC","Noto Sans TC",system-ui,sans-serif}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "掃描的PDF無法複製文字？用Windows內建的OCR轉成文字", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "Chiisana Dogubako"}, "inLanguage": "zh-Hant"}</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Chiisana Dogubako<small>小巧、簡單的Windows應用程式</small></a>
+<nav><a href="../index.html#apps">應用程式</a><a href="../articles/index.html">使用教學</a><a href="../index.html#contact">聯絡我們</a><a href="../../en/index.html" hreflang="en" lang="en">English</a><a href="../../index.html" hreflang="ja" lang="ja">日本語</a></nav>
+</div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="../index.html">首頁</a> › <a href="index.html">使用教學</a></p>
+<h1>掃描的PDF無法複製文字？用Windows內建的OCR轉成文字</h1>
+<p class="muted">更新於 2026-12-23</p>
+<p>打開PDF想選取一段文字，結果整頁都被框起來，按Ctrl+F也搜尋不到任何字。這代表它是掃描檔：每一頁其實都是一張圖片。要拿到文字，就需要OCR（光學文字辨識）。</p>
+<p>很多人不知道，Windows 10和11本身就內建OCR引擎，而且完全在電腦上執行，不需要把檔案上傳到網路。</p>
+<h2>先確認OCR語言</h2>
+<p>Windows的OCR以語言為單位，只能辨識已安裝OCR元件的語言。安裝Windows時選的語言通常已經有了。如果要辨識其他語言，到「設定 &gt; 時間與語言 &gt; 語言與地區」新增該語言，再到它的「語言選項」確認「光學字元辨識」已經安裝。</p>
+<p>想知道電腦裡有哪些OCR語言，可以在PowerShell執行：</p>
+<pre><code>Get-WindowsCapability -Online | Where-Object { $_.Name -like 'Language.OCR*' }
+</code></pre>
+<p>顯示 <code>State : Installed</code> 的就是可以使用的語言。</p>
+<h2>只要幾行字的時候</h2>
+<p>Windows 11的「剪取工具」截圖後，按「文字動作」就能複製圖片中的文字。微軟免費的PowerToys也有「Text Extractor」（Win+Shift+T），框選畫面上的任何地方，文字就會複製到剪貼簿。抄個地址或一段話很方便，但整份幾十頁的文件就太花時間了。</p>
+<h2>整份PDF一次轉換</h2>
+<p><strong>簡易PDF轉Markdown</strong> 會把沒有文字的掃描頁面交給Windows內建的OCR辨識，連同一般頁面的文字一起存成Markdown檔案。OCR語言會從電腦已安裝的語言中自動選擇，不需要另外設定。原本的PDF不會被修改，檔案也不會上傳。免費版可以轉換每個PDF的前10頁。</p>
+<div class="cta">
+<p><strong>簡易PDF轉Markdown</strong>：把PDF拖曳進來，就能轉換成適合貼到ChatGPT、Claude、Notion或Obsidian的Markdown。不需連網。</p>
+<p class="muted">可免費試用。無限制版為一次性購買，無訂閱。</p>
+<span class="btn disabled">即將在Microsoft Store上架</span> <a href="../apps/pdf-to-md/index.html">查看詳情</a>
+</div>
+<h2>辨識不準的時候</h2>
+<p>OCR的準確度主要取決於掃描品質。重新掃描時，一般文件用300 dpi、頁面放正、選灰階或黑白，效果通常會好很多。用手機拍照的話，讓紙張填滿畫面、光線平均、從正上方拍。</p>
+<p>手寫字、印章、很小的註腳和表格的欄位結構，OCR常常無法正確辨識。金額、日期、編號等重要數字，記得對照原稿再確認一次。</p>
+</div></main>
+<footer><div class="wrap">
+© 2026 Chiisana Dogubako. 應用程式透過Microsoft Store提供。Microsoft和Windows是Microsoft Corporation的商標。<br>
+<a href="mailto:chiisanadogubako35@gmail.com">chiisanadogubako35@gmail.com</a>
+</div></footer>
+<script>
+(function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
+document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){if(a.href.indexOf("cid=")<0)a.href+=(a.href.indexOf("?")<0?"?":"&")+"cid="+s;});}catch(e){}})();
+</script>
+</body>
+</html>

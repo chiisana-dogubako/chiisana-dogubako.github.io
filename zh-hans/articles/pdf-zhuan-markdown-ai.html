@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>想让ChatGPT、Claude读懂PDF？先转成Markdown再说 | Chiisana Dogubako</title>
+<meta name="description" content="直接上传PDF和先转成Markdown有什么区别？介绍几种在Windows电脑上离线把PDF转成Markdown的方法，包括免费工具。">
+<link rel="canonical" href="https://chiisana-dogubako.github.io/zh-hans/articles/pdf-zhuan-markdown-ai.html">
+<meta property="og:title" content="想让ChatGPT、Claude读懂PDF？先转成Markdown再说 | Chiisana Dogubako">
+<meta property="og:description" content="直接上传PDF和先转成Markdown有什么区别？介绍几种在Windows电脑上离线把PDF转成Markdown的方法，包括免费工具。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chiisana-dogubako.github.io/zh-hans/articles/pdf-zhuan-markdown-ai.html">
+<link rel="stylesheet" href="../../style.css">
+<style>body{font-family:"Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans SC",system-ui,sans-serif}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "想让ChatGPT、Claude读懂PDF？先转成Markdown再说", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "Chiisana Dogubako"}, "inLanguage": "zh-Hans"}</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Chiisana Dogubako<small>小巧、简单的Windows应用</small></a>
+<nav><a href="../index.html#apps">应用</a><a href="../articles/index.html">使用指南</a><a href="../index.html#contact">联系我们</a><a href="../../en/index.html" hreflang="en" lang="en">English</a><a href="../../index.html" hreflang="ja" lang="ja">日本語</a></nav>
+</div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="../index.html">首页</a> › <a href="index.html">使用指南</a></p>
+<h1>想让ChatGPT、Claude读懂PDF？先转成Markdown再说</h1>
+<p class="muted">更新于 2026-12-23</p>
+<p>ChatGPT和Claude都能直接上传PDF。几页的普通文档，直接传上去问就行，没必要多此一举。</p>
+<p>但遇到下面这些情况，先把PDF转成Markdown往往更省事：</p>
+<ul>
+<li><strong>文档很长。</strong> 每页重复的页眉、页脚和页码都会占用token。去掉这些内容，几百页的报告也更容易一次放进对话里。</li>
+<li><strong>想确认AI到底读到了什么。</strong> 上传PDF后，你看不到AI实际提取出来的文字。双栏论文常常左右栏混在一起，转成Markdown后可以先自己检查一遍。</li>
+<li><strong>资料不方便上传。</strong> 合同、内部报告之类的文件，在本地转换后，只把需要的段落贴给AI就可以了。</li>
+<li><strong>以后还要用。</strong> .md文件可以直接放进Obsidian、Notion等笔记软件，不用每次都重新上传PDF。</li>
+</ul>
+<h2>免费的方法</h2>
+<p>微软开源的 <strong>MarkItDown</strong> 是一个Python工具，装好Python后用两行命令就能转换：</p>
+<pre><code>pip install "markitdown[pdf]"
+markitdown report.pdf -o report.md
+</code></pre>
+<p>它在本地运行，转换Word、PowerPoint等Office文件效果很好。不过转换PDF时，标题和表格多半会变成普通文字，需要自己整理。扫描版PDF它本身无法识别文字。</p>
+<p>不想用命令行的话，也可以把复制出来的文字贴给AI，让它帮忙整理。几页还行，文档一长就既费token又费时间。</p>
+<h2>用Windows应用一键转换</h2>
+<p><strong>简易PDF转Markdown</strong> 是一款只做这一件事的Windows应用。把PDF拖进窗口，点“转换为Markdown”，PDF旁边就会生成一个 .md 文件。</p>
+<p>断开的句子会重新接成段落，页眉页脚和页码会自动去掉，双栏页面按先左后右的顺序读取，字号大或加粗的文字会变成标题，简单的表格会转成Markdown表格。扫描页面则用Windows内置的OCR识别。转换完成后还会显示字符数和预估的token数。</p>
+<p>所有处理都在电脑上完成，不会上传文件，也不使用在线AI服务。免费版可以转换每个PDF的前10页，先试试效果再决定也不迟。</p>
+<div class="cta">
+<p><strong>简易PDF转Markdown</strong>：把PDF拖进来，即可转换成适合粘贴到ChatGPT、Claude、Notion或Obsidian的Markdown。无需联网。</p>
+<p class="muted">可免费试用。无限制版为一次性购买，无订阅。</p>
+<span class="btn disabled">即将在Microsoft Store上架</span> <a href="../apps/pdf-to-md/index.html">查看详情</a>
+</div>
+<p>杂志式的复杂排版、表单和含合并单元格的表格，无论用哪种工具，转换后最好都检查一下。</p>
+</div></main>
+<footer><div class="wrap">
+© 2026 Chiisana Dogubako. 应用通过Microsoft Store提供。Microsoft和Windows是Microsoft Corporation的商标。<br>
+<a href="mailto:chiisanadogubako35@gmail.com">chiisanadogubako35@gmail.com</a>
+</div></footer>
+<script>
+(function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
+document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){if(a.href.indexOf("cid=")<0)a.href+=(a.href.indexOf("?")<0?"?":"&")+"cid="+s;});}catch(e){}})();
+</script>
+</body>
+</html>

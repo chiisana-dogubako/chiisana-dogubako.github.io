@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Convert scanned PDFs to text with Windows&#x27; built-in OCR | Chiisana Dogubako</title>
+<meta name="description" content="Windows 10 and 11 already include an OCR engine. How to tell if a PDF is scanned, add the right OCR language, and turn scanned pages into text without uploading them.">
+<link rel="canonical" href="https://chiisana-dogubako.github.io/en/articles/scanned-pdf-to-text-windows-ocr.html">
+<meta property="og:title" content="Convert scanned PDFs to text with Windows&#x27; built-in OCR | Chiisana Dogubako">
+<meta property="og:description" content="Windows 10 and 11 already include an OCR engine. How to tell if a PDF is scanned, add the right OCR language, and turn scanned pages into text without uploading them.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chiisana-dogubako.github.io/en/articles/scanned-pdf-to-text-windows-ocr.html">
+<link rel="stylesheet" href="../../style.css">
+<style>body{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Convert scanned PDFs to text with Windows' built-in OCR", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "Chiisana Dogubako"}, "inLanguage": "en"}</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Chiisana Dogubako<small>Small, simple Windows apps</small></a>
+<nav><a href="../index.html#apps">Apps</a><a href="../articles/index.html">Guides</a><a href="../index.html#contact">Contact</a><a href="../../index.html" hreflang="ja" lang="ja">日本語</a></nav>
+</div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Guides</a></p>
+<h1>Convert scanned PDFs to text with Windows&#x27; built-in OCR</h1>
+<p class="muted">Updated 2026-12-23</p>
+<p>You open a PDF, try to select a sentence, and the cursor draws a blue box over the whole page instead. That PDF is a scan: each page is a picture of text, not text. Copying gives you nothing, and a chatbot or search tool sees nothing useful either, until something reads the letters out of the picture. That something is OCR (optical character recognition).</p>
+<p>Most people don't know that Windows already has an OCR engine. Microsoft uses it in its own tools, and other apps can use it too. It runs entirely on your PC.</p>
+<h2>Is my PDF actually scanned?</h2>
+<p>Two quick checks in Edge or any PDF viewer:</p>
+<ul>
+<li><strong>Try to select a word.</strong> If you can highlight single words, the page has a text layer and doesn't need OCR.</li>
+<li><strong>Press Ctrl+F and search for a word you can see.</strong> No match means no text layer.</li>
+</ul>
+<p>Some PDFs are mixed: typed pages with a few scanned ones in between, like a signed page or an attached receipt. A converter that only does OCR where there's no text layer handles these best.</p>
+<p>Some scanners also add a hidden OCR text layer when they create the PDF. If that layer is poor (search finds the word "invoice" as "lnvoice"), you'll get poor text out of it, and reading the page image again may do better.</p>
+<h2>Make sure Windows has the right OCR language</h2>
+<p>Windows OCR works per language, and it can only read languages whose OCR component is installed. Usually the language you set up Windows with is already there. For others:</p>
+<ol>
+<li>Open <strong>Settings &gt; Time &amp; language &gt; Language &amp; region</strong>.</li>
+<li>Add the language (for example, French or Chinese). Once it's added, open its <strong>Language options</strong> and check that <strong>Optical character recognition</strong> is listed as installed.</li>
+</ol>
+<p>To see which OCR languages are on your PC, open PowerShell and run:</p>
+<pre><code>Get-WindowsCapability -Online | Where-Object { $_.Name -like 'Language.OCR*' }
+</code></pre>
+<p>Lines with <code>State : Installed</code> are ready to use. You don't need to change your display language. Adding the OCR component is enough.</p>
+<h2>Ways to use it</h2>
+<p><strong>For a few lines: Snipping Tool or PowerToys.</strong> In Windows 11, take a screenshot with Snipping Tool (Win+Shift+S, then open the capture) and use <strong>Text actions</strong> to copy the text in the image. The free Microsoft PowerToys includes <strong>Text Extractor</strong> (Win+Shift+T): draw a box anywhere on the screen and the text goes to your clipboard. Both are great for a paragraph or an address, but slow for a 40-page document.</p>
+<p><strong>For whole documents: convert the PDF.</strong> Easy PDF to Markdown sends each scanned page through the Windows OCR engine and writes the result to a Markdown file, along with the normal text from any pages that weren't scanned. It picks the OCR language from the ones installed on your PC, so a Japanese scan and an English scan both work without changing settings. The PDF itself is never changed, and nothing is uploaded.</p>
+<div class="cta">
+<p><strong>Easy PDF to Markdown</strong>: Drop in PDFs and get clean Markdown files you can paste into ChatGPT, Claude, Notion or Obsidian. Works offline.</p>
+<p class="muted">Free to try. The unlimited version is a one-time purchase with no subscription.</p>
+<span class="btn disabled">Coming soon to the Microsoft Store</span> <a href="../apps/pdf-to-md/index.html">Learn more</a>
+</div>
+<p><strong>Other free tools.</strong> If you're comfortable on the command line, OCRmyPDF (built on the Tesseract engine) adds a searchable text layer to a scanned PDF. It's very capable, but it's easiest to install on Linux or macOS, and on Windows it takes a few extra steps.</p>
+<h2>Getting cleaner results</h2>
+<p>OCR accuracy depends far more on the scan than on the software. If you can rescan:</p>
+<ul>
+<li><strong>300 dpi</strong> is the sweet spot for normal print. Lower and small letters blur; much higher and the files grow with little gain.</li>
+<li><strong>Straight pages.</strong> Even a small tilt hurts accuracy. Most scanner apps have a "deskew" or "auto straighten" option.</li>
+<li><strong>Grayscale or black and white</strong> for text documents. Coloured backgrounds and shadows from a book's spine confuse OCR.</li>
+<li><strong>Phone photos</strong> work if the page fills the frame, is evenly lit and is shot from straight above. A scanning app that flattens the page helps a lot.</li>
+</ul>
+<h2>What OCR still gets wrong</h2>
+<p>Expect to proofread anything important. Common trouble spots:</p>
+<ul>
+<li>Handwriting, signatures and stamps, which are usually skipped or come out as nonsense</li>
+<li>Very small print, like footnotes on a low-resolution scan</li>
+<li>Tables, where the text is read but the column structure may not survive</li>
+<li>Pages that mix two languages, if only one of the OCR languages is installed</li>
+<li>Look-alike characters: 0 and O, 1 and l, rn and m</li>
+</ul>
+<p>For feeding a long scanned report to ChatGPT or Claude, those errors rarely matter much, because the model reads past them. For numbers you plan to rely on, such as amounts, dates and IDs, check them against the original page.</p>
+</div></main>
+<footer><div class="wrap">
+© 2026 Chiisana Dogubako. The apps are available from the Microsoft Store. Microsoft and Windows are trademarks of Microsoft Corporation.<br>
+Contact: <a href="mailto:chiisanadogubako35@gmail.com">chiisanadogubako35@gmail.com</a>
+</div></footer>
+<script>
+(function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
+document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){if(a.href.indexOf("cid=")<0)a.href+=(a.href.indexOf("?")<0?"?":"&")+"cid="+s;});}catch(e){}})();
+</script>
+</body>
+</html>
