@@ -6,7 +6,7 @@ header.site{background:#fff;border-bottom:1px solid var(--line)}
 header.site .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:14px 20px}
 header.site .brand{font-weight:700;font-size:20px;color:var(--fg);text-decoration:none}
 header.site .brand small{display:block;font-weight:400;font-size:13px;color:var(--muted)}
-header.site nav a{margin-right:18px;font-size:16px}
+header.site nav a{display:inline-block;margin-right:18px;font-size:16px}
 .wrap{max-width:880px;margin:0 auto;padding:0 20px}
 main{padding:28px 0 48px}
 h1{font-size:28px;line-height:1.45;margin:8px 0 12px}
@@ -38,11 +38,13 @@ li{margin:3px 0}
 table{border-collapse:collapse;width:100%;margin:18px 0;font-size:16px;line-height:1.6}
 th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
 th{background:var(--accent-bg);font-weight:600}
-@media (max-width:600px){table{display:block;overflow-x:auto;font-size:15px}td,th{min-width:7.5em}}
+@media (max-width:600px){table{display:block;overflow-x:auto;font-size:15px}td,th{min-width:6.9em}
+table{background:linear-gradient(to right,var(--bg) 40%,transparent) left/36px 100% no-repeat local,linear-gradient(to left,var(--bg) 40%,transparent) right/36px 100% no-repeat local,linear-gradient(to right,rgba(90,60,20,.28),transparent) left/12px 100% no-repeat scroll,linear-gradient(to left,rgba(90,60,20,.28),transparent) right/12px 100% no-repeat scroll}
+th{background:rgba(255,190,140,.2)}}
 footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:15px;color:var(--muted)}
 .notice{background:#fff8dc;border:1px solid #d9b84a;border-radius:12px;padding:14px 20px;margin:20px 0}
 .notice h2{margin:0 0 6px;padding:0;border:0;font-size:20px}
 .notice p{margin:4px 0}
 .notice li{margin:10px 0}
 .crumbs{font-size:15px;color:var(--muted)}
-@media (max-width:600px){body{font-size:17px}h1{font-size:24px}.apphead img{width:72px;height:72px}}
+@media (max-width:600px){header.site nav a{margin-right:10px;font-size:15.5px}.btn{font-size:16px;padding:14px}body{font-size:17px}h1{font-size:24px}.apphead img{width:72px;height:72px}}
