@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Batch convert Publisher files to PDF | Chiisana Dogubako</title>
+<meta name="description" content="A step-by-step way to turn years of church newsletters, school bulletins or company flyers made in Microsoft Publisher into PDFs, without opening each file by hand.">
+<link rel="canonical" href="https://chiisana-dogubako.github.io/en/articles/batch-convert-publisher-files-to-pdf.html">
+<meta property="og:title" content="Batch convert Publisher files to PDF | Chiisana Dogubako">
+<meta property="og:description" content="A step-by-step way to turn years of church newsletters, school bulletins or company flyers made in Microsoft Publisher into PDFs, without opening each file by hand.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chiisana-dogubako.github.io/en/articles/batch-convert-publisher-files-to-pdf.html">
+<link rel="stylesheet" href="../../style.css">
+<style>body{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Batch convert Publisher files to PDF", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "Chiisana Dogubako"}, "inLanguage": "en"}</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Chiisana Dogubako<small>Small, simple Windows apps</small></a>
+<nav><a href="../index.html#apps">Apps</a><a href="../articles/index.html">Guides</a><a href="../index.html#contact">Contact</a><a href="../../index.html" hreflang="ja" lang="ja">日本語</a></nav>
+</div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Guides</a></p>
+<h1>Batch convert Publisher files to PDF</h1>
+<p class="muted">Updated 2026-12-23</p>
+<p>A parish office with twelve years of weekly bulletins. A school that made every newsletter and permission slip in Publisher. A shop with a decade of seasonal flyers. Now that Microsoft has retired Publisher, these archives are hard to open, and converting them one at a time can take a whole weekend.</p>
+<p>This guide is about doing it in one pass. It works on Windows 10 and Windows 11.</p>
+<h2>1. Gather the files in one place</h2>
+<p>Search your PC, external drives and any shared folders for <code>*.pub</code>. Microsoft's own retirement notice suggests searching your PC, OneDrive and SharePoint the same way. Copy everything you find into a single working folder, for example <code>Publisher archive</code>. Keep the subfolders if they mean something (years, departments, events).</p>
+<p>Copy rather than move. The originals stay where they were until you are sure the conversion went well.</p>
+<h2>2. Make a list of what you have</h2>
+<p>Open the folder in File Explorer, switch to the <strong>Details</strong> view and sort by date. A quick look tells you how many files there are, how far back they go, and whether any are oddly small (often damaged or empty files). Write the total down: you'll compare it with the number of PDFs at the end.</p>
+<h2>3. Pick a way to convert</h2>
+<p><strong>If you still have Publisher installed</strong>, Microsoft provides a sample PowerShell script, linked from its <a href="https://support.microsoft.com/en-us/publisher">Publisher retirement page</a>, that converts a folder of <code>.pub</code> files to PDF. It drives Publisher itself, so it only works where a licensed copy is installed and still runs.</p>
+<p><strong>If you don't</strong>, you need something that reads <code>.pub</code> without Publisher. LibreOffice Draw is free and can open many of these files, but it converts them one at a time, so it suits a short list better than an archive of hundreds. For a large batch, use a converter that accepts many files at once and runs on your own PC, so that member lists and student names never leave the building.</p>
+<h2>4. Convert the whole folder</h2>
+<div class="cta">
+<p><strong>Easy PUB to PDF – Open Old Publisher Files</strong>: Open old Microsoft Publisher files (.pub) without Publisher: turn them into PDFs, page images and plain text. Works offline.</p>
+<p class="muted">Free to try. The unlimited version is a one-time purchase with no subscription.</p>
+<span class="btn disabled">Coming soon to the Microsoft Store</span> <a href="../apps/pub-to-pdf/index.html">Learn more</a>
+</div>
+<p>Here is how it goes with Easy PUB to PDF:</p>
+<ol>
+<li>Open the app and drag the working folder onto the window. The unlimited version takes whole folders, including subfolders. The free version takes individual files and converts the first two pages of each, with a watermark.</li>
+<li>Choose where the PDFs go. Saving them next to the originals keeps each PDF beside its <code>.pub</code>. Saving them to a separate folder keeps the archive tidy.</li>
+<li>If you also want each page as an image (handy for posting an old flyer online) or the plain text (handy for searching), tick those options.</li>
+<li>Press <strong>Convert to PDF</strong>. The first conversion takes about a minute longer while the app gets ready. After that, it moves through the list on its own.</li>
+</ol>
+<p>Existing files are never overwritten. If <code>Bulletin.pdf</code> already exists, the new one is saved as <code>Bulletin (2).pdf</code>, and the <code>.pub</code> files themselves are never changed.</p>
+<h2>5. Check the pages that need checking</h2>
+<p>You don't need to open every PDF. When the batch is done, the app lists the files with pages where text may overlap or hide behind a picture. That usually comes from linked text boxes or text wrapped around images in the original layout. Click a page in the list to see it with the suspicious areas framed in red, and decide whether it is good enough or needs a closer look.</p>
+<p>Files that could not be converted (damaged or password-protected) are marked with ✕ and the rest of the batch carries on.</p>
+<h2>6. Count, back up, and keep the originals</h2>
+<p>Compare the number of PDFs with the total you wrote down in step 2, and look into any file that is missing. Then back up the whole folder, <code>.pub</code> files and PDFs together, to a second drive or cloud storage you trust.</p>
+<p>Keep the <code>.pub</code> files even when the PDFs look right. They are the only version you could edit again, and some of them may be the only record of an event or a year.</p>
+<h2>Questions people ask</h2>
+<p><strong>Will fonts look the same?</strong> Fonts that are installed on your PC are used as they are. Fonts that aren't are replaced with a similar one, so a decorative headline may change shape. If a particular font matters, install it before converting.</p>
+<p><strong>Can I make the PDFs searchable?</strong> The PDFs keep the text from the original, so you can search inside them in most PDF readers. Saving the <code>.txt</code> files as well lets Windows search find words across the whole archive.</p>
+<p><strong>What about really old files?</strong> Files from older Publisher versions often convert fine, but there is no promise for every version. Try a few of your oldest files with the free version first.</p>
+</div></main>
+<footer><div class="wrap">
+© 2026 Chiisana Dogubako. The apps are available from the Microsoft Store. Microsoft and Windows are trademarks of Microsoft Corporation.<br>
+Contact: <a href="mailto:chiisanadogubako35@gmail.com">chiisanadogubako35@gmail.com</a>
+</div></footer>
+<script>
+(function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
+document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){if(a.href.indexOf("cid=")<0)a.href+=(a.href.indexOf("?")<0?"?":"&")+"cid="+s;});}catch(e){}})();
+</script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to open old Publisher (.pub) files now that Publisher is retired | Chiisana Dogubako</title>
+<meta name="description" content="Microsoft Publisher reached end of support in October 2026. Here is what still works for opening .pub files, from the copy of Publisher you may still have to free and offline options, and what to watch out for.">
+<link rel="canonical" href="https://chiisana-dogubako.github.io/en/articles/open-old-publisher-files-after-retirement.html">
+<meta property="og:title" content="How to open old Publisher (.pub) files now that Publisher is retired | Chiisana Dogubako">
+<meta property="og:description" content="Microsoft Publisher reached end of support in October 2026. Here is what still works for opening .pub files, from the copy of Publisher you may still have to free and offline options, and what to watch out for.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chiisana-dogubako.github.io/en/articles/open-old-publisher-files-after-retirement.html">
+<link rel="stylesheet" href="../../style.css">
+<style>body{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to open old Publisher (.pub) files now that Publisher is retired", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "Chiisana Dogubako"}, "inLanguage": "en"}</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Chiisana Dogubako<small>Small, simple Windows apps</small></a>
+<nav><a href="../index.html#apps">Apps</a><a href="../articles/index.html">Guides</a><a href="../index.html#contact">Contact</a><a href="../../index.html" hreflang="ja" lang="ja">日本語</a></nav>
+</div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Guides</a></p>
+<h1>How to open old Publisher (.pub) files now that Publisher is retired</h1>
+<p class="muted">Updated 2026-12-23</p>
+<p>Somewhere on an old laptop or a backup drive there is a folder of newsletters, event flyers or a family cookbook, all saved as <code>.pub</code>. Double-click one today and there is a good chance nothing opens it.</p>
+<p>That is because Microsoft retired Publisher. According to <a href="https://support.microsoft.com/en-us/publisher">Microsoft's own support page</a>, Publisher is no longer included in Microsoft 365, and subscribers lose access on or shortly after October 1, 2026. Support for the perpetual version (Publisher 2021 in Office 2021 and Office LTSC 2021) ended on October 13, 2026. Microsoft's advice was to convert files before the cutoff. If you didn't get to it in time, the files are still fine: the <code>.pub</code> format didn't change, only the app went away.</p>
+<p>What you should do depends on what you have and what you need the file for.</p>
+<h2>Do you still have a working copy of Publisher?</h2>
+<p>Check first. Microsoft says a perpetual copy of Publisher (one bought outright, not through a subscription) keeps installing and running after the end of support; it just gets no more updates. An old Office 2016 or 2019 on another PC may still have it too.</p>
+<p>If you find one, it is the most faithful way to make a PDF, because nothing has to interpret the layout. Open each file and use <strong>File › Save As › PDF</strong>. Microsoft also published a sample PowerShell script for converting a whole folder, but it needs a licensed, working Publisher to run.</p>
+<p>Make the PDFs now, even if you don't need them yet. That old PC won't be around forever.</p>
+<h2>If you only need to read or print it</h2>
+<p>Most people in this situation don't need to edit anything. They want to read last spring's newsletter, print a flyer again, or send a copy to someone. For that, a PDF is the right end point: it opens on any phone or computer and will keep doing so.</p>
+<p>Without Publisher you have three realistic routes:</p>
+<table>
+<thead>
+<tr>
+<th>Route</th>
+<th>Cost</th>
+<th>Good for</th>
+<th>Watch out for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LibreOffice Draw</td>
+<td>Free</td>
+<td>Opening a few files and exporting them as PDF</td>
+<td>It's a full office suite to install. Layout can shift on complex pages, and you convert files one by one</td>
+</tr>
+<tr>
+<td>Online converters</td>
+<td>Often free</td>
+<td>A single file that contains nothing private</td>
+<td>You are uploading the file to someone else's server</td>
+</tr>
+<tr>
+<td>A Windows app that converts locally</td>
+<td>Free trial, paid for full use</td>
+<td>Many files, or files you'd rather not upload</td>
+<td>Results still depend on how the original was built</td>
+</tr>
+</tbody>
+</table>
+<p>LibreOffice is open source and can import many Publisher files. Open the <code>.pub</code> in LibreOffice Draw, check each page, then use <strong>File › Export as PDF</strong>. For a handful of files it's a perfectly good answer.</p>
+<h2>Be careful with online converters</h2>
+<p>Church newsletters list members' names and phone numbers. School newsletters mention children. Small-business flyers sit next to price lists and invoices in the same folder. Before you drop any of that into a website, read who runs it and what they do with uploads. If you can't tell, don't upload it.</p>
+<h2>Converting on your own PC instead</h2>
+<div class="cta">
+<p><strong>Easy PUB to PDF – Open Old Publisher Files</strong>: Open old Microsoft Publisher files (.pub) without Publisher: turn them into PDFs, page images and plain text. Works offline.</p>
+<p class="muted">Free to try. The unlimited version is a one-time purchase with no subscription.</p>
+<span class="btn disabled">Coming soon to the Microsoft Store</span> <a href="../apps/pub-to-pdf/index.html">Learn more</a>
+</div>
+<p>We made Easy PUB to PDF for this situation. You drag <code>.pub</code> files onto the window, press one button, and a PDF appears next to each original. Nothing is uploaded. If you ask for them, it also saves each page as a PNG image and the text as a <code>.txt</code> file.</p>
+<p>Publisher files often use linked text boxes and text wrapped around pictures, and no converter except Publisher itself reproduces those perfectly. So after converting, the app lists pages where text may overlap or be hidden behind a picture, and marks those spots with red frames in the preview. Check those pages and you know the rest are fine.</p>
+<p>The free version converts the first two pages of each file with a watermark, so you can see how your own files come out before paying anything.</p>
+<h2>Whatever you use, keep the .pub files</h2>
+<p>A PDF is for reading. If you ever want to change the text, the original is still the best source, and conversion tools may get better. Copy the <code>.pub</code> files to a folder you back up, next to the new PDFs, and don't delete them just because the PDFs look right.</p>
+<p>If you need to edit the content going forward, Microsoft suggests rebuilding it in Word or PowerPoint. One way is to open the PDF in Word, which turns it into an editable document; expect the layout to need tidying, especially on picture-heavy pages.</p>
+</div></main>
+<footer><div class="wrap">
+© 2026 Chiisana Dogubako. The apps are available from the Microsoft Store. Microsoft and Windows are trademarks of Microsoft Corporation.<br>
+Contact: <a href="mailto:chiisanadogubako35@gmail.com">chiisanadogubako35@gmail.com</a>
+</div></footer>
+<script>
+(function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
+document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){if(a.href.indexOf("cid=")<0)a.href+=(a.href.indexOf("?")<0?"?":"&")+"cid="+s;});}catch(e){}})();
+</script>
+</body>
+</html>
