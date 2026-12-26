@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>檀家さんへのはがきの宛名を、Excelの名簿からWordで印刷する方法 | ちいさな道具箱</title>
+<meta name="description" content="Excelの檀家名簿を使い、Wordのはがき宛名の機能で、縦書きの宛名を続けて印刷する手順です。名簿の見出しの直し方と、住所が出ない、位置がずれるときの直し方も説明します。">
+<link rel="canonical" href="https://chiisana-dogubako.github.io/articles/danka-hagaki-atena-word.html">
+<meta property="og:title" content="檀家さんへのはがきの宛名を、Excelの名簿からWordで印刷する方法 | ちいさな道具箱">
+<meta property="og:description" content="Excelの檀家名簿を使い、Wordのはがき宛名の機能で、縦書きの宛名を続けて印刷する手順です。名簿の見出しの直し方と、住所が出ない、位置がずれるときの直し方も説明します。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chiisana-dogubako.github.io/articles/danka-hagaki-atena-word.html">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "檀家さんへのはがきの宛名を、Excelの名簿からWordで印刷する方法", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "author": {"@type": "Organization", "name": "Chiisana Dogubako"}}</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">ちいさな道具箱<small>Chiisana Dogubako</small></a>
+<nav><a href="../index.html#apps">アプリ一覧</a><a href="../articles/index.html">使い方の記事</a><a href="../about.html">お問い合わせ</a></nav>
+</div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="../index.html">ホーム</a> › <a href="index.html">使い方の記事</a></p>
+<h1>檀家さんへのはがきの宛名を、Excelの名簿からWordで印刷する方法</h1>
+<p class="muted">2026-12-26 更新</p>
+<p>年忌の案内や行事のお知らせを出すとき、WordとExcelがあれば、宛名の印刷に別のソフトは要りません。Wordに、はがきの宛名を作る機能が付いています。</p>
+<p>つまずくのは、たいてい名簿の側です。先にそこを直します。</p>
+<h2>1. 名簿を、Wordが読める形にする</h2>
+<p>名簿のExcelを開き、宛名用に別の名前で保存します。元の名簿は直しません。</p>
+<ol>
+<li>1行目を見出しだけにする。上に「檀家名簿 令和8年」のような題があれば、その行を消す</li>
+<li>見出しを、Wordが知っている名前にする</li>
+<li>途中の空いた行を消す</li>
+<li>今回送らない家の行を消す</li>
+</ol>
+<p>見出しは次のように直します。<a href="kakocho-excel-template.html">過去帳のひな形</a>の「檀家」のシートも、この形で使えます。</p>
+<table>
+<thead>
+<tr>
+<th>名簿の見出し</th>
+<th>直したあと</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>施主の名前</td>
+<td>氏名</td>
+</tr>
+<tr>
+<td>郵便番号</td>
+<td>郵便番号（そのまま）</td>
+</tr>
+<tr>
+<td>住所</td>
+<td>住所_1</td>
+</tr>
+<tr>
+<td>建物の名前など</td>
+<td>住所_2</td>
+</tr>
+</tbody>
+</table>
+<p>名前を合わせなくても、あとで画面から対応を選べます。先に合わせておくと、その手間が減ります。見出しの一覧は<a href="https://www.fmworld.net/cs/azbyclub/qanavi/jsp/qacontents.jsp?PID=3307-6075">富士通のサポートのページ</a>にあります。</p>
+<p>郵便番号が0から始まる地域では、「0600001」が「600001」になっていないかも見てください。消えていたら、列の表示形式を「文字列」にしてから入れ直します。</p>
+<p>保存したら、Excelは閉じておきます。</p>
+<h2>2. Wordで宛名の面を作る</h2>
+<ol>
+<li>Wordで白紙の文書を開く</li>
+<li>「差し込み文書」→「はがき印刷」→「宛名面の作成」を押す</li>
+<li>はがきの種類を選ぶ。年忌の案内なら、年賀ではなく普通のはがきにする</li>
+<li>「縦書き」を選ぶ</li>
+<li>字体を選ぶ。同じ画面で、番地の数字を漢数字に直すかも選べる</li>
+<li>お寺の名前、郵便番号、住所を入れる</li>
+<li>「既存の住所録ファイル」を選び、1で作ったExcelを指定する。敬称は「様」</li>
+<li>「完了」を押し、名簿のシートを選ぶ。「先頭行をタイトル行として使用する」の印は付けたままにする</li>
+</ol>
+<p>宛名の入ったはがきが1枚出ます。「結果のプレビュー」の矢印を押すと、次の家に移ります。</p>
+<h2>3. 1枚だけ、いらない紙に刷る</h2>
+<p>「完了と差し込み」→「文書の印刷」で「現在のレコード」を選ぶと、見えている1枚だけを印刷できます。</p>
+<p>はがきと同じ大きさに切った紙に刷り、本物のはがきと重ねて明かりに透かします。郵便番号が枠に入っていれば、残りを刷ります。</p>
+<h2>名前や住所が出ないとき</h2>
+<p>Excelの列と、Wordの欄の対応がずれています。「フィールドの対応」（出る場所は版によって違います）を開き、「住所_1」の相手を名簿の住所の列に、「氏名」の相手を名前の列に直します。会社や役職の欄に余計な字が出ていたら、そこは「対応なし」にします。</p>
+<p>くわしい画面は<a href="https://forest.watch.impress.co.jp/docs/serial/offitech/1375884.html">窓の杜の説明</a>にあります。</p>
+<p>「はがき印刷」が見当たらないときは、パソコンに入れて使う形（デスクトップ版）のWordかどうかを確かめてください。<a href="https://www.fmworld.net/cs/azbyclub/qanavi/jsp/qacontents.jsp?PID=8311-3868">この機能にはデスクトップ版が要ります</a>。</p>
+<h2>お寺の宛名で気をつけること</h2>
+<p><strong>代替わりした家。</strong> 亡くなった方の名前で届くのがいちばん失礼になります。名簿の施主の名前を直してから、宛名用のExcelを作り直してください。</p>
+<p><strong>旧字の名前。</strong> 「髙」や「﨑」は、選んだ字体によって形が変わったり、□になったりします。1枚刷って確かめます。</p>
+<p><strong>名簿の置き場所。</strong> 宛名用に作ったExcelも、檀家さんの名簿です。印刷が済んだら、置いたままにしないほうが安心です。</p>
+<h2>毎年同じ作業がつらくなったら</h2>
+<p>この方法では、年忌を迎える家だけを選ぶ作業を、毎回自分ですることになります。<a href="kakocho-excel-template.html">年忌の一覧が出る過去帳のひな形</a>を使えば、だれに送るかまでは自動で出ます。</p>
+<p>案内を送る家を選んだら、そのまま縦書きの宛名まで出したい方は、<a href="danka-kanri-soft-hikaku.html">檀家管理ソフトの比較</a>をご覧ください。</p>
+</div></main>
+<footer><div class="wrap">
+© 2026 Chiisana Dogubako（ちいさな道具箱）。アプリは Microsoft Store から入手できます。Microsoft、Windows は Microsoft Corporation の商標です。<br>
+<a href="../about.html">運営者とお問い合わせ</a>
+</div></footer>
+<script>
+/* 広告などから ?src=名前 で来た人がストアへ行くとき、ストアのリンクに cid を付けてパートナーセンターで数えられるようにする */
+(function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
+document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){a.href=a.href.replace(/([?&])cid=[^&]*/,"$1cid="+s);});}catch(e){}})();
+</script>
+</body>
+</html>

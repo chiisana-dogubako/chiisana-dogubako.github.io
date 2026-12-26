@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>攝影機的MTS影片在Windows 11沒有聲音，怎麼辦？ | Chiisana Dogubako</title>
+<meta name="description" content="換了新電腦，以前的.MTS影片有畫面卻沒聲音。原因多半是Windows 11 24H2不再內建AC-3音訊解碼器。介紹用VLC播放和轉成MP4的做法。">
+<link rel="canonical" href="https://chiisana-dogubako.github.io/zh-hant/articles/mts-yingpian-meiyou-shengyin.html">
+<meta property="og:title" content="攝影機的MTS影片在Windows 11沒有聲音，怎麼辦？ | Chiisana Dogubako">
+<meta property="og:description" content="換了新電腦，以前的.MTS影片有畫面卻沒聲音。原因多半是Windows 11 24H2不再內建AC-3音訊解碼器。介紹用VLC播放和轉成MP4的做法。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chiisana-dogubako.github.io/zh-hant/articles/mts-yingpian-meiyou-shengyin.html">
+<link rel="stylesheet" href="../../style.css">
+<style>body{font-family:"Microsoft JhengHei UI","Microsoft JhengHei","PingFang TC","Noto Sans TC",system-ui,sans-serif}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "攝影機的MTS影片在Windows 11沒有聲音，怎麼辦？", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "author": {"@type": "Organization", "name": "Chiisana Dogubako"}, "inLanguage": "zh-Hant"}</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">Chiisana Dogubako<small>小巧、簡單的Windows應用程式</small></a>
+<nav><a href="../index.html#apps">應用程式</a><a href="../articles/index.html">使用教學</a><a href="../index.html#contact">聯絡我們</a><a href="../../en/index.html" hreflang="en" lang="en">English</a><a href="../../index.html" hreflang="ja" lang="ja">日本語</a></nav>
+</div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="../index.html">首頁</a> › <a href="index.html">使用教學</a></p>
+<h1>攝影機的MTS影片在Windows 11沒有聲音，怎麼辦？</h1>
+<p class="muted">更新於 2026-12-27</p>
+<p>舊電腦上好好的影片，換了Windows 11的新電腦就只剩畫面。影片多半沒有壞，是新電腦缺了播放那種聲音的零件。</p>
+<p>Sony、Panasonic等攝影機拍的.MTS影片，聲音常用杜比的AC-3格式。從Windows 11 24H2開始，系統不再附帶AC-3的解碼器。</p>
+<p>同樣是24H2，有的電腦卻有聲音。依微軟的說明，從舊版升級上來的電腦會保留解碼器，許多電腦廠商也會預先裝好。自己重新安裝系統的電腦就可能沒有。所以朋友的電腦能播，不代表你的也能播。</p>
+<h2>先用VLC確認聲音還在</h2>
+<p>VLC是免費的播放器，本身就能處理AC-3。用它打開影片：</p>
+<ul>
+<li>有聲音：影片沒問題，照下面的方法選一個就好</li>
+<li>還是沒聲音：可能是當時沒收到音，或檔案損壞，轉檔也救不回聲音</li>
+</ul>
+<p>只有自己要在這台電腦上看的話，用VLC就夠了，不用轉檔，也不用花錢。</p>
+<h2>什麼時候該轉成MP4</h2>
+<table>
+<thead>
+<tr>
+<th>想做的事</th>
+<th>建議</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>只在自己的電腦看</td>
+<td>VLC</td>
+</tr>
+<tr>
+<td>傳給家人、放進手機</td>
+<td>轉成MP4</td>
+</tr>
+<tr>
+<td>自己調整畫質和格式</td>
+<td>HandBrake（免費）</td>
+</tr>
+<tr>
+<td>一大批舊影片，不想研究設定</td>
+<td>簡易舊影片轉檔</td>
+</tr>
+</tbody>
+</table>
+<p>HandBrake功能完整，設定也多。願意花時間的人，用它就可以做得很好。</p>
+<h2>不想研究設定：簡易舊影片轉檔</h2>
+<p>這是我們做的Windows應用程式。把.MTS檔案或整張SD卡拖進視窗，在現在的裝置上不好播的影片，它會列出原因，再一次轉成MP4。拍攝日期會寫在檔名開頭，所以會照時間排好。影片沒有日期記錄時，用的是檔案的修改日期。</p>
+<p>除了.MTS，也能處理JVC的.MOD、傳統手機的.3GP，以及自己燒的DVD裡的VIDEO_TS資料夾。有防拷保護的DVD不行。</p>
+<p>前3部影片免費，沒有浮水印，影片長短不限。先挑一部最想看的，轉完聽聽看有沒有聲音。之後的無限制版是台灣NT$339、香港HK$78，付一次就好。</p>
+<div class="cta">
+<p><strong>簡易舊影片轉檔</strong>：舊攝影機、DVD 或傳統手機拍的影片，在新電腦上沒有聲音？拖曳進來，一鍵轉成手機、電腦和電視都能播放的 MP4。</p>
+<p class="muted">可免費試用。無限制版為一次性購買，無訂閱。</p>
+<a class="btn" href="https://apps.microsoft.com/detail/9PP743ZZLXG9?hl=zh-Hant&amp;cid=zh-hant-articles-mts-yingpian-meiyou-shengyin" rel="noopener">在Microsoft Store免費試用</a> <a href="../apps/old-video/index.html">查看詳情</a>
+</div>
+<h2>轉檔前後要注意</h2>
+<ul>
+<li><strong>原本的檔案留著。</strong> 轉檔會讓畫質稍微下降，將來想重做，還是要從原檔開始。</li>
+<li><strong>從攝影機複製時，整個資料夾一起複製。</strong> AVCHD的影片放在很深的資料夾裡，只挑幾個檔案容易漏掉。</li>
+<li><strong>先確認硬碟空間。</strong> 轉出來的MP4會另外存一份。</li>
+</ul>
+<p>轉好的影片也可以做成光碟，請看<a href="shouji-yingpian-shaolu-dvd.html">手機影片怎麼燒成DVD</a>。</p>
+<p>資料來源：<a href="https://support.microsoft.com/en-us/windows/codecs-in-media-player-d5c2cdcd-83a2-4805-abb0-c6888138e456">微軟的媒體播放器轉碼器說明（英文）</a>、<a href="https://www.msi.com/faq/faq-10984">MSI的AC-3說明（英文）</a>。2026年12月27日確認。</p>
+</div></main>
+<footer><div class="wrap">
+© 2026 Chiisana Dogubako. 應用程式透過Microsoft Store提供。Microsoft和Windows是Microsoft Corporation的商標。<br>
+<a href="mailto:chiisanadogubako35@gmail.com">chiisanadogubako35@gmail.com</a>
+</div></footer>
+<script>
+(function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
+document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){if(a.href.indexOf("cid=")<0)a.href+=(a.href.indexOf("?")<0?"?":"&")+"cid="+s;});}catch(e){}})();
+</script>
+</body>
+</html>
