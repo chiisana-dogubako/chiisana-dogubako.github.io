@@ -1,6 +1,10 @@
 :root{--fg:#1f2328;--muted:#555;--bg:#fffdf8;--card:#fff;--line:#e4ddd0;--accent:#b4541a;--accent-bg:#fff1e6;--link:#0b57a3}
 *{box-sizing:border-box}
-body{margin:0;font-family:"BIZ UDPGothic","Yu Gothic UI","Meiryo",system-ui,sans-serif;font-size:18px;line-height:1.85;color:var(--fg);background:var(--bg)}
+body{margin:0;font-family:"BIZ UDPGothic","Yu Gothic UI","Meiryo","Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif;font-size:18px;line-height:1.85;color:var(--fg);background:var(--bg)}
+html[lang]:lang(ja) body,[lang]:lang(ja){font-family:"BIZ UDPGothic","Yu Gothic UI","Meiryo","Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif}
+html[lang]:lang(en) body,[lang]:lang(en){font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}
+html[lang]:lang(zh-Hans) body,[lang]:lang(zh-Hans){font-family:"Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans SC",system-ui,sans-serif}
+html[lang]:lang(zh-Hant) body,[lang]:lang(zh-Hant){font-family:"Microsoft JhengHei UI","Microsoft JhengHei","PingFang TC","Noto Sans TC",system-ui,sans-serif}
 a{color:var(--link)}
 header.site{background:#fff;border-bottom:1px solid var(--line)}
 header.site .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:14px 20px}
