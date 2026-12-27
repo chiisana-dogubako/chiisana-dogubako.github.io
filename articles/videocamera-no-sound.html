@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>昔のビデオカメラの動画が、新しいパソコンで音が出ないときの直し方 | ちいさな道具箱</title>
+<title>ビデオカメラの動画（MTS）の音が出ないときの直し方。Windows 11で映像だけ出る理由 | ちいさな道具箱</title>
 <meta name="description" content="ハンディカムやパナソニックのビデオカメラ（AVCHD・MTS）、DVDの動画を Windows 11 で開くと音が出ない。原因と、スマホやテレビでも見られるMP4に直す手順を説明します。">
 <link rel="canonical" href="https://chiisana-dogubako.github.io/articles/videocamera-no-sound.html">
-<meta property="og:title" content="昔のビデオカメラの動画が、新しいパソコンで音が出ないときの直し方 | ちいさな道具箱">
+<meta property="og:title" content="ビデオカメラの動画（MTS）の音が出ないときの直し方。Windows 11で映像だけ出る理由 | ちいさな道具箱">
 <meta property="og:description" content="ハンディカムやパナソニックのビデオカメラ（AVCHD・MTS）、DVDの動画を Windows 11 で開くと音が出ない。原因と、スマホやテレビでも見られるMP4に直す手順を説明します。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://chiisana-dogubako.github.io/articles/videocamera-no-sound.html">
 <link rel="stylesheet" href="../style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "昔のビデオカメラの動画が、新しいパソコンで音が出ないときの直し方", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "author": {"@type": "Organization", "name": "Chiisana Dogubako"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "ビデオカメラの動画（MTS）の音が出ないときの直し方。Windows 11で映像だけ出る理由", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "author": {"@type": "Organization", "name": "Chiisana Dogubako"}}</script>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -20,13 +20,49 @@
 </div></header>
 <main><div class="wrap">
 <p class="crumbs"><a href="../index.html">ホーム</a> › <a href="index.html">使い方の記事</a></p>
-<h1>昔のビデオカメラの動画が、新しいパソコンで音が出ないときの直し方</h1>
+<h1>ビデオカメラの動画（MTS）の音が出ないときの直し方。Windows 11で映像だけ出る理由</h1>
 <p class="muted">2026-12-15 更新</p>
 <p>昔のビデオカメラで撮った子どもの動画を、新しいパソコンで開いてみたら<strong>映像は出るのに音が出ない</strong>。動画が壊れたわけではありません。</p>
 <h2>原因: 新しい Windows に、昔の音声を読む部品が入っていない</h2>
 <p>ソニーやパナソニックなどのビデオカメラ（AVCHD 方式、ファイル名が <strong>.MTS</strong> や <strong>.M2TS</strong>）や、DVDに残した動画の多くは、音声が「ドルビーデジタル（AC-3）」という形式で記録されています。</p>
 <p>2024年の大型アップデート（Windows 11 バージョン 24H2）以降のパソコンでは、この音声を読む部品が入っていないことがあります。そのため、Windows に最初から入っている「メディア プレーヤー」や「フォト」で開くと、音だけが出なくなります。</p>
 <p>ガラケー（携帯電話）の動画（<strong>.3GP / .3G2</strong>）も、音声が携帯電話向けの特別な形式のことが多く、同じように音が出ない・開けないことがあります。</p>
+<h2>本当に音声の形式が原因か、確かめる</h2>
+<table>
+<thead>
+<tr>
+<th>試すこと</th>
+<th>結果</th>
+<th>分かること</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ほかの動画（YouTubeなど）を流す</td>
+<td>音が出ない</td>
+<td>パソコンの音量やスピーカーの問題</td>
+</tr>
+<tr>
+<td>スマホで撮った動画を開く</td>
+<td>音が出る</td>
+<td>パソコンは正常。ビデオカメラの動画の形式が原因らしい</td>
+</tr>
+<tr>
+<td>無料のVLCで同じ動画を開く</td>
+<td>音が出る</td>
+<td>動画は無事。MP4に直せば、ほかでも聞ける</td>
+</tr>
+<tr>
+<td>VLCでも、カメラ本体でも音が出ない</td>
+<td>音がない</td>
+<td>撮ったときに音が入っていなかった見込み。直せません</td>
+</tr>
+</tbody>
+</table>
+<h2>カードから写すときは、フォルダごと</h2>
+<p>ビデオカメラのカードの中では、動画は <code>PRIVATE</code>、<code>AVCHD</code>、<code>BDMV</code>、<code>STREAM</code> と進んだ深い場所に、<code>00001.MTS</code> のような名前で入っています。動画だけを抜き出さず、<code>PRIVATE</code> のフォルダをまるごとパソコンに写しておくと、あとで別のソフトを使うときにも困りません。</p>
+<p>長く撮った動画は、カメラが自動で何本かに分けて記録します。発表会の途中でぷつんと切れて見えても、続きが次の番号のファイルに入っていることがあります。順番に開いて確かめてください。</p>
+<p>カードではなくテープのビデオカメラなら、先に<a href="videotape-seiri-list-excel.html">ビデオテープの整理表</a>で、残す順番を決めておくと進めやすくなります。</p>
 <h2>直し方は2つ</h2>
 <h3>1. 対応したプレーヤーで見る</h3>
 <p>VLC メディアプレーヤーなど、音声の部品を自前で持っている無料のプレーヤーを入れると、パソコンで見るだけならできます。ただし、<strong>スマホに送ったり、LINEで家族に送ったりするとやはり再生できない</strong>ことがあります。</p>

@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Publisherが終わったあと、.pubファイルを開いてPDFにする方法 | ちいさな道具箱</title>
-<meta name="description" content="2026年10月にサポートが終わったMicrosoft Publisher。残った.pubファイルを開く方法を、買い切り版、無料のLibreOffice、変換アプリに分けて説明します。何十個もまとめてPDFにする手順も。">
+<title>.pubファイルの開き方。Publisherがないパソコンで開く方法と、まとめてPDFにする手順 | ちいさな道具箱</title>
+<meta name="description" content="Publisherのサポートは2026年10月に終わりました。無料のLibreOfficeとAffinity、変換アプリで、できることと崩れやすい所を比べ、残ったファイルの数に合わせて選べるようにしました。">
 <link rel="canonical" href="https://chiisana-dogubako.github.io/articles/pub-file-hirakikata.html">
-<meta property="og:title" content="Publisherが終わったあと、.pubファイルを開いてPDFにする方法 | ちいさな道具箱">
-<meta property="og:description" content="2026年10月にサポートが終わったMicrosoft Publisher。残った.pubファイルを開く方法を、買い切り版、無料のLibreOffice、変換アプリに分けて説明します。何十個もまとめてPDFにする手順も。">
+<meta property="og:title" content=".pubファイルの開き方。Publisherがないパソコンで開く方法と、まとめてPDFにする手順 | ちいさな道具箱">
+<meta property="og:description" content="Publisherのサポートは2026年10月に終わりました。無料のLibreOfficeとAffinity、変換アプリで、できることと崩れやすい所を比べ、残ったファイルの数に合わせて選べるようにしました。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://chiisana-dogubako.github.io/articles/pub-file-hirakikata.html">
 <link rel="stylesheet" href="../style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Publisherが終わったあと、.pubファイルを開いてPDFにする方法", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "author": {"@type": "Organization", "name": "Chiisana Dogubako"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": ".pubファイルの開き方。Publisherがないパソコンで開く方法と、まとめてPDFにする手順", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "author": {"@type": "Organization", "name": "Chiisana Dogubako"}}</script>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -20,7 +20,7 @@
 </div></header>
 <main><div class="wrap">
 <p class="crumbs"><a href="../index.html">ホーム</a> › <a href="index.html">使い方の記事</a></p>
-<h1>Publisherが終わったあと、.pubファイルを開いてPDFにする方法</h1>
+<h1>.pubファイルの開き方。Publisherがないパソコンで開く方法と、まとめてPDFにする手順</h1>
 <p class="muted">2026-12-26 更新</p>
 <p>町内会のお知らせや店のチラシを開こうとしたら、Publisherがなくなっていた。Microsoft 365をお使いなら、2026年10月から起きていることです。</p>
 <p>作った.pubのファイルが消えたわけではありません。開く道具がなくなっただけなので、別の道具で開いてPDFにしておけば、これからも見られます。</p>
@@ -65,6 +65,43 @@
 <pre style="overflow-x:auto;padding:12px;border:1px solid var(--line);border-radius:8px;background:#fff"><code>for %f in (*.pub) do "C:\Program Files\LibreOffice\program\soffice.exe" --headless --convert-to pdf "%f"</code></pre>
 
 <p>エクスプローラーのアドレス欄に「cmd」と打ってEnterを押すと、そのフォルダでコマンドプロンプトが開きます。できたPDFは同じフォルダに入ります。先にファイルを別のフォルダへコピーし、そこで試すと安心です。</p>
+<h2>編集もしたいなら、無料のAffinityも候補</h2>
+<p>デザイン用の無料ソフト「Affinity」も、.pubを直接開けます。<a href="https://affinity.studio/help/get-started-import-microsoft-publisher/">Affinityの説明</a>では、Publisher 97以降のファイルに対応しています。使うには、無料のCanvaのアカウントが要ります。</p>
+<p>開いたあとに崩れやすい所も、同じページに書いてあります。</p>
+<ul>
+<li>表は、ただの文字の枠になる</li>
+<li>箇条書き、リンク、グラデーションは、消えるか単純な形になる</li>
+<li>段組みは1段になる</li>
+<li>マスターページに置いたものは出てこない</li>
+</ul>
+<p>写真と文字を並べただけのチラシを、これからも直しながら使いたい方に向いています。表の多いお知らせや、何十個ものファイルをPDFにするだけの方には、手間が多くなります。</p>
+<h2>3つの方法の選び方</h2>
+<table>
+<thead>
+<tr>
+<th>やりたいこと</th>
+<th>合う方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1個か2個をPDFにする</td>
+<td>LibreOffice</td>
+</tr>
+<tr>
+<td>直しながら使い続ける</td>
+<td>LibreOfficeかAffinity</td>
+</tr>
+<tr>
+<td>何十個もPDFにする。コマンドは使える</td>
+<td>LibreOfficeのコマンド</td>
+</tr>
+<tr>
+<td>何十個もPDFにする。崩れたページも知りたい</td>
+<td>下の変換アプリ</td>
+</tr>
+</tbody>
+</table>
 <h2>コマンドを使いたくないなら、変換アプリ</h2>
 <p>このサイトでは、.pubをPDFにするWindowsアプリを作っています。ファイルを入れてボタンを押すだけで、Publisherもインターネットも要りません。文字が重なったり隠れたりしていそうなページには印が付くので、全部のページを目で追わなくても、見直す所が分かります。画像や文字だけの形でも取り出せます。</p>
 <p>無料版は、各ファイルの最初の2ページまでを透かし入りで変換します。きれいに出るかを手元のファイルで確かめてから、買い切りの無制限版にするか決められます。ストアで入手できるかどうかは、下の案内をご覧ください。</p>
