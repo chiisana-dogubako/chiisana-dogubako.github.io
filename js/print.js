@@ -33,7 +33,7 @@
     var t = document.getElementById("t").value, n = +document.getElementById("n").value, ans = document.getElementById("ans").checked, q = "", a = "", i, g;
     for (i = 1; i <= n; i++) {
       if (H[t]) {
-        g = hyaku(t); q += '<section class="sheet">' + head(L("百ます計算 ", "100 Squares: ") + H[t][0] + L("　その", " ") + i, 100) + grid(t, g) + "</section>";
+        g = hyaku(t); q += '<section class="sheet">' + head(L("ます目の計算 ", "100 Squares: ") + H[t][0] + L("　その", " ") + i, 100) + grid(t, g) + "</section>";
         a += (i % 2 ? '<section class="sheet"><h2>' + L("こたえ", "Answers") + "</h2>" : "") + "<h3>" + L("その", "Sheet ") + i + "</h3>" + grid(t, g, true) + (i % 2 && i < n ? "" : "</section>");
       } else {
         g = twenty(t); q += '<section class="sheet">' + head(K[t][0] + L("　その", ", sheet ") + i, 20) + '<ol class="q20">' + g.map(function (p) { return "<li><span>" + p[0] + " =</span><i></i></li>"; }).join("") + "</ol></section>";
