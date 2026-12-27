@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>百ます計算と計算プリントを作る。押すたびに新しい問題、大きな文字でそのまま印刷 | ちいさな道具箱</title>
+<meta name="description" content="百ます計算（たし算・ひき算・かけ算）と、1枚20問の計算プリントを、押すたびに新しい問題で作れます。文字は大きく、こたえのページつき。無料、登録なしで、そのまま印刷できます。">
+<link rel="canonical" href="https://chiisana-dogubako.github.io/print/tsukuru.html">
+<meta property="og:title" content="百ます計算と計算プリントを作る。押すたびに新しい問題、大きな文字でそのまま印刷 | ちいさな道具箱">
+<meta property="og:description" content="百ます計算（たし算・ひき算・かけ算）と、1枚20問の計算プリントを、押すたびに新しい問題で作れます。文字は大きく、こたえのページつき。無料、登録なしで、そのまま印刷できます。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chiisana-dogubako.github.io/print/tsukuru.html">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "問題を作って印刷", "url": "https://chiisana-dogubako.github.io/print/tsukuru.html", "description": "百ます計算（たし算・ひき算・かけ算）と、1枚20問の計算プリントを、押すたびに新しい問題で作れます。文字は大きく、こたえのページつき。無料、登録なしで、そのまま印刷できます。", "isAccessibleForFree": true, "inLanguage": "ja", "publisher": {"@type": "Organization", "name": "Chiisana Dogubako"}, "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}}</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">ちいさな道具箱<small>Chiisana Dogubako</small></a>
+<nav><a href="../index.html#apps">アプリ一覧</a><a href="../articles/index.html">使い方の記事</a><a href="../calc/index.html">無料の計算</a><a href="../print/index.html">無料プリント</a><a href="../about.html">お問い合わせ</a></nav>
+</div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="../index.html">ホーム</a> › <a href="index.html">無料プリント</a></p>
+<h1>百ます計算と計算プリントを作る。押すたびに新しい問題、大きな文字でそのまま印刷</h1>
+<div class="noprint">
+<p class="lead">種類と枚数を選んで「作る」を押すと、下に問題が出ます。「印刷する」でそのままA4に印刷できます。</p>
+<form class="calc" id="f">
+<label>種類<span><select id="t">
+<optgroup label="百ます計算"><option value="h+">たし算</option><option value="h-">ひき算</option><option value="hx">かけ算</option></optgroup>
+<optgroup label="1枚20問の計算"><option value="a1">1けたのたし算</option><option value="s1">1けたのひき算</option><option value="a2">2けた＋1けた</option><option value="s2">2けた−1けた</option><option value="a22">2けた＋2けた</option><option value="k">九九</option><option value="w">わり算（わりきれる）</option></optgroup></select></span></label>
+<label>枚数<span><select id="n"><option>1</option><option>2</option><option selected>3</option><option>5</option><option>7</option><option>10</option></select> 枚</span></label>
+<label><input type="checkbox" id="ans" checked> こたえも印刷する</label>
+<p><button class="btn" type="submit">作る</button> <button class="btn2" type="button" id="pr" hidden>印刷する</button></p>
+</form>
+<p class="muted">問題は、お使いのパソコンやスマホの中で作っています。もう一度「作る」を押すと、前の問題は消えます。</p>
+</div>
+<div id="sheets"></div>
+<div class="noprint">
+<h2>きれいに印刷するには</h2>
+<p>印刷の画面で、用紙をA4、向きをたて、余白を「既定」か「標準」にしてください。「ヘッダーとフッター」の印を外すと、上下の日付や住所が消えます。</p>
+<p>できあがった形のPDFがよければ、<a href="hyakumasu.html">百ます計算のPDF</a>と<a href="keisan.html">計算プリントのPDF</a>があります。</p>
+</div>
+<div class="books"><h2>続けたい方には、紙の本があります</h2><p>プリントと同じ作りの、書きこみ式の本です。B5判で、Amazon で買えます。</p><div class="bookbox"><img src="../books/img/book-hyakumasu.jpg" alt="「特大文字 百ます計算 60日」の表紙" loading="lazy" width="130"><div><h3>特大文字 百ます計算 60日</h3><p>大きなます目で、たし算・ひき算・かけ算</p><p>1日1枚、60日分。たし算20日、ひき算15日、かけ算25日の順に進みます。日付、時間、正解の数を書く欄と、巻末のこたえがあります。</p><p><a class="btn2" href="https://www.amazon.co.jp/s?i=stripbooks&amp;k=%E7%89%B9%E5%A4%A7%E6%96%87%E5%AD%97%20%E7%99%BE%E3%81%BE%E3%81%99%E8%A8%88%E7%AE%97%2060%E6%97%A5%20%E3%81%A1%E3%81%84%E3%81%95%E3%81%AA%E9%81%93%E5%85%B7%E7%AE%B1" rel="noopener">Amazon でさがす</a></p></div></div><div class="bookbox"><img src="../books/img/book-calc.jpg" alt="「特大文字 毎日の計算ドリル 60日」の表紙" loading="lazy" width="130"><div><h3>特大文字 毎日の計算ドリル 60日</h3><p>1日1ページ、大きな数字で頭の体操</p><p>1日20問、60日分。1けたのたし算から、九九、わり算、2けたのたし算へと少しずつ進みます。巻末にこたえがあります。</p><p><a class="btn2" href="https://www.amazon.co.jp/s?i=stripbooks&amp;k=%E7%89%B9%E5%A4%A7%E6%96%87%E5%AD%97%20%E6%AF%8E%E6%97%A5%E3%81%AE%E8%A8%88%E7%AE%97%E3%83%89%E3%83%AA%E3%83%AB%2060%E6%97%A5%20%E3%81%A1%E3%81%84%E3%81%95%E3%81%AA%E9%81%93%E5%85%B7%E7%AE%B1" rel="noopener">Amazon でさがす</a></p></div></div><p><a href="../books/index.html">7冊をまとめて見る</a></p></div>
+<script src="../js/print.js"></script>
+
+</div></main>
+<footer><div class="wrap">
+© 2026 Chiisana Dogubako（ちいさな道具箱）。アプリは Microsoft Store から入手できます。Microsoft、Windows は Microsoft Corporation の商標です。<br>
+<a href="../about.html">運営者とお問い合わせ</a>
+</div></footer>
+<script>
+/* 広告などから ?src=名前 で来た人がストアへ行くとき、ストアのリンクに cid を付けてパートナーセンターで数えられるようにする */
+(function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
+document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){a.href=a.href.replace(/([?&])cid=[^&]*/,"$1cid="+s);});}catch(e){}})();
+</script>
+</body>
+</html>

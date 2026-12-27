@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>貸家・アパートの減価償却の計算。中古の耐用年数と、毎年の経費の表が出ます | ちいさな道具箱</title>
+<meta name="description" content="建物の価格、構造、建てた年月、貸し始めた年月を入れると、中古の耐用年数（簡便法）と定額法の償却率、1年ごとの減価償却費を表にします。木造、鉄骨、RCに対応。無料、登録なし。">
+<link rel="canonical" href="https://chiisana-dogubako.github.io/calc/kashiya-genka-shokyaku.html">
+<meta property="og:title" content="貸家・アパートの減価償却の計算。中古の耐用年数と、毎年の経費の表が出ます | ちいさな道具箱">
+<meta property="og:description" content="建物の価格、構造、建てた年月、貸し始めた年月を入れると、中古の耐用年数（簡便法）と定額法の償却率、1年ごとの減価償却費を表にします。木造、鉄骨、RCに対応。無料、登録なし。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chiisana-dogubako.github.io/calc/kashiya-genka-shokyaku.html">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "貸家の減価償却", "url": "https://chiisana-dogubako.github.io/calc/kashiya-genka-shokyaku.html", "description": "建物の価格、構造、建てた年月、貸し始めた年月を入れると、中古の耐用年数（簡便法）と定額法の償却率、1年ごとの減価償却費を表にします。木造、鉄骨、RCに対応。無料、登録なし。", "isAccessibleForFree": true, "inLanguage": "ja", "publisher": {"@type": "Organization", "name": "Chiisana Dogubako"}, "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}}</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">ちいさな道具箱<small>Chiisana Dogubako</small></a>
+<nav><a href="../index.html#apps">アプリ一覧</a><a href="../articles/index.html">使い方の記事</a><a href="../calc/index.html">無料の計算</a><a href="../print/index.html">無料プリント</a><a href="../about.html">お問い合わせ</a></nav>
+</div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="../index.html">ホーム</a> › <a href="index.html">無料の計算</a></p>
+<h1>貸家・アパートの減価償却の計算。中古の耐用年数と、毎年の経費の表が出ます</h1>
+<p class="lead">貸している建物1つ分を計算します。土地の代金は入れません。</p>
+<form class="calc" id="f">
+<label>建物の取得価額（土地を除く）<span><input id="price" inputmode="numeric" placeholder="例: 600万"> 円</span></label>
+<label>構造（住宅用）<span><select id="life"><option value="22">木造・合成樹脂造（22年）</option><option value="20">木骨モルタル造（20年）</option><option value="19">鉄骨造 骨の厚さ3mm以下（19年）</option><option value="27">鉄骨造 3mmを超え4mm以下（27年）</option><option value="34">鉄骨造 4mmを超える（34年）</option><option value="38">れんが造・石造・ブロック造（38年）</option><option value="47">鉄筋コンクリート造・SRC造（47年）</option></select></span></label>
+<label>買ったとき<span><select id="used"><option value="1">中古</option><option value="0">新築</option></select></span></label>
+<label id="bl">建てた年月<span><input id="by" inputmode="numeric" placeholder="1998"> 年 <input id="bm" inputmode="numeric" placeholder="4"> 月</span></label>
+<label>貸し始めた年月<span><input id="sy" inputmode="numeric" placeholder="2026"> 年 <input id="sm" inputmode="numeric" placeholder="10"> 月</span></label>
+<button class="btn" type="submit">計算する</button>
+</form>
+<div class="calc-out" id="result" hidden aria-live="polite"></div>
+<script src="../js/calc.js"></script>
+<script>
+document.getElementById("used").addEventListener("change", function () { document.getElementById("bl").hidden = this.value === "0"; });
+document.getElementById("f").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var p = dg.num("price"), life = +dg.val("life"), used = dg.val("used") === "1", s = { y: dg.num("sy"), m: dg.num("sm") }, b = { y: dg.num("by"), m: dg.num("bm") };
+  function ok(x) { return x.y >= 1900 && x.y <= 2100 && x.m >= 1 && x.m <= 12; }
+  if (!(p >= 100000)) return dg.err("建物の価格を、10万円以上の数字で入れてください。「6000000」か「600万」の形です。");
+  if (!ok(s) || (used && !ok(b))) return dg.err("年は西暦で、月は1〜12で入れてください。");
+  if (s.y < 2007 || (s.y === 2007 && s.m < 4)) return dg.err("この計算は、2007年4月1日より後に手に入れた建物だけに使えます。それより前は計算のしかたが違います。");
+  var t = DogubakoCalc.taiyou(life, used, b, s);
+  if (!t) return dg.err("建てた年月が、貸し始めた年月より後になっています。");
+  var r = DogubakoCalc.shokyaku(p, t.years, s), h = "<h2>計算の結果</h2><table><tr><th>耐用年数</th><td><b>" + t.years + "年</b>" + (used ? "（建ててから" + Math.floor(t.elapsed / 12) + "年" + t.elapsed % 12 + "か月）" : "（新築）") + "</td></tr><tr><th>定額法の償却率</th><td><b>" + r.rate.toFixed(3) + "</b></td></tr></table><h3>1年ごとの減価償却費</h3><table><tr><th>年</th><th>月数</th><th>経費にする額</th><th>年末に残る額</th></tr>";
+  r.rows.forEach(function (x) { h += "<tr><td>" + x.year + "年</td><td>" + x.months + "</td><td>" + dg.yen(x.amount) + "</td><td>" + dg.yen(x.left) + "</td></tr>"; });
+  dg.show(h + "</table><p class='muted'>1円未満は切り上げています。最後の年は1円を残します。売ったり壊したりした年は、その年に貸していた月数で計算し直してください。</p>");
+});
+</script>
+<p class="muted">入れた数字は、お使いのパソコンやスマホの中だけで計算します。外へ送ったり、保存したりはしません。</p>
+<h2>中古の耐用年数の出し方（簡便法）</h2>
+<ul><li>法定の年数を過ぎた建物: 法定の年数 × 20%</li><li>まだ過ぎていない建物: 法定の年数 − 経った年数 ＋ 経った年数 × 20%</li></ul>
+<p>1年未満は切り捨て、2年より短くなるときは2年です。月まで数えて計算しています。築22年を過ぎた木造なら、22年×20%＝4.4年で、4年になります。</p>
+<h2>使う前に確かめること</h2>
+<ul>
+<li><strong>この年数を選べるのは、貸し始めた最初の年だけです。</strong> 申告したあとに、中古の年数へ変えることはできません。</li>
+<li>貸す前に、買った値段の50%を超える改良をした建物は、簡便法を使えません。</li>
+<li>土地と建物の代金が分かれていない契約書のときは、先に建物の分を分けてください。</li>
+<li>相続や贈与で受け継いだ建物は、前の持ち主の買った値段と時期を引き継ぐため、この計算は使えません。</li>
+<li>エアコンや給湯器のように、建物と別に数える設備は入っていません。</li>
+</ul>
+<div class="cta">
+<a class="shot" href="../apps/ooya-book/index.html"><img src="../apps/ooya-book/img/01_rent.png" alt="かんたん大家さん帳簿の画面。家賃の入金表。入金があった月をクリックするだけ。未収も一覧で" loading="lazy"></a>
+<p><strong>かんたん大家さん帳簿</strong>: アパート・貸家・駐車場の大家さんの帳簿。家賃の入金と未収、経費、減価償却を入れるだけで、収支内訳書（不動産所得用）に書き写す金額をPDFとExcelに。家賃の領収書も。</p>
+<p class="muted">無料（部屋・区画は3つまで）/有料版 <span class="nb">4,950円（買い切り）</span></p>
+<a class="btn" href="https://apps.microsoft.com/detail/9NVRVL9K1ZZ5?hl=ja-JP&amp;gl=JP&amp;cid=calc-kashiya-genka-shokyaku" rel="noopener">Microsoft Store で無料で試す</a> <a href="../apps/ooya-book/index.html">くわしい説明を見る</a>
+</div>
+<h2>もとにした資料</h2>
+<ul><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/hojin/5404.htm">国税庁 No.5404 中古資産の耐用年数</a></li><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2106.htm">国税庁 No.2106 定額法と定率法による減価償却</a></li><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2100.htm">国税庁 No.2100 減価償却のあらまし</a>（耐用年数と償却率の表）</li></ul>
+<p class="muted">2026年12月27日に確かめました。考え方は<a href="../articles/chuko-kashiya-genka-shokyaku.html">中古の貸家の減価償却の記事</a>で説明しています。</p>
+
+</div></main>
+<footer><div class="wrap">
+© 2026 Chiisana Dogubako（ちいさな道具箱）。アプリは Microsoft Store から入手できます。Microsoft、Windows は Microsoft Corporation の商標です。<br>
+<a href="../about.html">運営者とお問い合わせ</a>
+</div></footer>
+<script>
+/* 広告などから ?src=名前 で来た人がストアへ行くとき、ストアのリンクに cid を付けてパートナーセンターで数えられるようにする */
+(function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
+document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){a.href=a.href.replace(/([?&])cid=[^&]*/,"$1cid="+s);});}catch(e){}})();
+</script>
+</body>
+</html>

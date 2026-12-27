@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>工事請負契約書と不動産売買契約書の印紙税の計算。契約の金額を入れると、貼る印紙の額が出ます | ちいさな道具箱</title>
+<meta name="description" content="契約書に書く金額を入れると、工事の請負契約書か不動産の売買契約書に貼る収入印紙の額を、軽減後と本来の税額の両方で出します。2027年3月31日までの軽減に対応。無料、登録なし。">
+<link rel="canonical" href="https://chiisana-dogubako.github.io/calc/koji-inshi.html">
+<meta property="og:title" content="工事請負契約書と不動産売買契約書の印紙税の計算。契約の金額を入れると、貼る印紙の額が出ます | ちいさな道具箱">
+<meta property="og:description" content="契約書に書く金額を入れると、工事の請負契約書か不動産の売買契約書に貼る収入印紙の額を、軽減後と本来の税額の両方で出します。2027年3月31日までの軽減に対応。無料、登録なし。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chiisana-dogubako.github.io/calc/koji-inshi.html">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "契約書の印紙税", "url": "https://chiisana-dogubako.github.io/calc/koji-inshi.html", "description": "契約書に書く金額を入れると、工事の請負契約書か不動産の売買契約書に貼る収入印紙の額を、軽減後と本来の税額の両方で出します。2027年3月31日までの軽減に対応。無料、登録なし。", "isAccessibleForFree": true, "inLanguage": "ja", "publisher": {"@type": "Organization", "name": "Chiisana Dogubako"}, "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}}</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="../index.html">ちいさな道具箱<small>Chiisana Dogubako</small></a>
+<nav><a href="../index.html#apps">アプリ一覧</a><a href="../articles/index.html">使い方の記事</a><a href="../calc/index.html">無料の計算</a><a href="../print/index.html">無料プリント</a><a href="../about.html">お問い合わせ</a></nav>
+</div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="../index.html">ホーム</a> › <a href="index.html">無料の計算</a></p>
+<h1>工事請負契約書と不動産売買契約書の印紙税の計算。契約の金額を入れると、貼る印紙の額が出ます</h1>
+<p class="lead">消費税の額が契約書に分けて書いてあるときは、税抜きの金額を入れてください。「税込」とだけ書いた契約書と、消費税を納めていない免税事業者の契約書は、税込みの金額を入れます。</p>
+<form class="calc" id="f">
+<label>契約書の種類<span><select id="kind"><option value="koji">建設工事の請負契約書・注文請書</option><option value="baibai">不動産の売買契約書</option></select></span></label>
+<label>契約の金額<span><input id="a" inputmode="numeric" placeholder="例: 280万"> 円</span></label>
+<button class="btn" type="submit">計算する</button>
+</form>
+<div class="calc-out" id="result" hidden aria-live="polite"></div>
+<script src="../js/calc.js"></script>
+<script>
+document.getElementById("f").addEventListener("submit", function (e) {
+  e.preventDefault(); var a = dg.num("a");
+  if (a === null || !(a >= 0)) return dg.err("金額を数字で入れてください。「2800000」か「280万」の形です。金額を書かない契約書は、200円です。");
+  var r = DogubakoCalc.inshi(dg.val("kind"), a);
+  if (!r.base) return dg.show("<h2>印紙はいりません</h2><p>契約の金額が1万円より少ないため、非課税です。</p>");
+  dg.show("<h2>貼る収入印紙</h2><table><tr><th>2027年3月31日までに作る契約書</th><td><b>" + dg.yen(r.now) + "</b></td></tr><tr><th>軽減がないときの税額</th><td>" + dg.yen(r.base) + "</td></tr></table>" + (r.now === r.base ? "<p>この金額では、軽減があってもなくても同じ額です。</p>" : ""));
+});
+</script>
+<p class="muted">入れた数字は、お使いのパソコンやスマホの中だけで計算します。外へ送ったり、保存したりはしません。</p>
+<h2>軽減は3年延びる見込みです</h2>
+<p>軽くした税額が使えるのは、いまの法律では2027年3月31日までに作る契約書です。2026年12月25日に閣議決定された<a href="https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/20261225taikou.pdf">税制改正の大綱（PDF）</a>には、この期限を3年延ばす内容が入りました。法律が成立するのはこれからなので、4月に入ってから契約書を作る方は、国税庁のページで確かめてから貼ってください。</p>
+<h2>建設工事の請負契約書</h2>
+<table><tr><th>契約の金額</th><th>2027年3月31日まで</th><th>本来の税額</th></tr>
+<tr><td>1万円以上100万円以下</td><td>200円</td><td>200円</td></tr><tr><td>200万円以下</td><td>200円</td><td>400円</td></tr><tr><td>300万円以下</td><td>500円</td><td>1,000円</td></tr><tr><td>500万円以下</td><td>1,000円</td><td>2,000円</td></tr><tr><td>1,000万円以下</td><td>5,000円</td><td>1万円</td></tr><tr><td>5,000万円以下</td><td>1万円</td><td>2万円</td></tr><tr><td>1億円以下</td><td>3万円</td><td>6万円</td></tr></table>
+<p>紙で作らず、電子の契約やメールで送ったPDFだけで済ませた場合の扱いや、注文書・請求書・領収書のことは、<a href="../articles/koji-keiyakusho-inshi.html">工事の契約書と印紙の記事</a>にまとめました。</p>
+<h2>この計算で扱えないもの</h2>
+<ul><li>継続する取引の基本契約書</li><li>工事と関係のない請負（清掃や保守だけの契約には、軽減がありません）</li><li>いくつかの契約をまとめた書類、変更の契約書</li></ul>
+<div class="cta">
+<a class="shot" href="../apps/koji-mitsumori/index.html"><img src="../apps/koji-mitsumori/img/01_detail.png" alt="かんたん工事見積の画面。工種ごとに明細を入れるだけ。小計・消費税・合計は自動で計算します" loading="lazy"></a>
+<p><strong>かんたん工事見積</strong>: リフォーム・設備工事の見積書・請求書・納品書・領収書を、インボイス対応のPDFとExcelで。工種ごとの内訳明細、値引き、諸経費の%計算もかんたん。</p>
+<p class="muted">無料（書類に「見本」の透かし入り）/無制限版 <span class="nb">9,800円（買い切り）</span></p>
+<a class="btn" href="https://apps.microsoft.com/detail/9PFSJHJ8DXW4?hl=ja-JP&amp;gl=JP&amp;cid=calc-koji-inshi" rel="noopener">Microsoft Store で無料で試す</a> <a href="../apps/koji-mitsumori/index.html">くわしい説明を見る</a>
+</div>
+<h2>もとにした資料</h2>
+<ul><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7108.htm">国税庁 No.7108 印紙税の軽減措置</a></li><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7102.htm">国税庁 No.7102 請負に関する契約書</a></li><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7101.htm">国税庁 No.7101 不動産の譲渡などの契約書</a></li><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7124.htm">国税庁 No.7124 消費税の額を分けて書いた契約書</a></li></ul>
+<p class="muted">2026年12月27日に確かめました。</p>
+
+</div></main>
+<footer><div class="wrap">
+© 2026 Chiisana Dogubako（ちいさな道具箱）。アプリは Microsoft Store から入手できます。Microsoft、Windows は Microsoft Corporation の商標です。<br>
+<a href="../about.html">運営者とお問い合わせ</a>
+</div></footer>
+<script>
+/* 広告などから ?src=名前 で来た人がストアへ行くとき、ストアのリンクに cid を付けてパートナーセンターで数えられるようにする */
+(function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
+document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){a.href=a.href.replace(/([?&])cid=[^&]*/,"$1cid="+s);});}catch(e){}})();
+</script>
+</body>
+</html>
