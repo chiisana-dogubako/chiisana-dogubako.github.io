@@ -98,7 +98,7 @@
     num: function (id) {
       var e = document.getElementById(id), s = (e.value || "").replace(/[０-９．]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0xFEE0); }).replace(/[,，、円\s]/g, "");
       if (s === "") return null;
-      var man = /^(\d+(?:\.\d+)?)万$/.exec(s); if (man) return Math.round(parseFloat(man[1]) * 10000);
+      var man = /^(?:(\d+(?:\.\d+)?)億)?(?:(\d+(?:\.\d+)?)万)?$/.exec(s); if (man) return Math.round((+man[1] || 0) * 100000000 + (+man[2] || 0) * 10000);
       return /^\d+$/.test(s) ? parseInt(s, 10) : NaN;
     },
     yen: function (n) { return n.toLocaleString("ja-JP") + "円"; },

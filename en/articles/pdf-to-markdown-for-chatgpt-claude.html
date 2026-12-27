@@ -46,7 +46,7 @@
 <pre><code>pip install "markitdown[pdf]"
 markitdown report.pdf -o report.md
 </code></pre>
-<p>It runs locally and it's excellent for Office files. For PDFs it pulls out the text layer, but headings and tables tend to come out as plain lines of text, so expect some tidying. It has no OCR of its own for scanned PDFs. Microsoft's suggested route for those is the Azure Document Intelligence cloud service, which means uploading the file.</p>
+<p>It runs locally and it's excellent for Office files. For PDFs it pulls out the text layer, but headings and tables tend to come out as plain lines of text, so expect some tidying. The basic install has no OCR for scanned PDFs. You can add an OCR plugin that sends the images to an AI model you connect, or use one of Microsoft's Azure services. With a cloud model or Azure, the pages leave your PC.</p>
 <p><strong>Docling (IBM) and Marker.</strong> Both are open-source projects that use machine-learning models to understand page layout. They handle complex documents better than simple extractors, but setup is heavier: Python, large model downloads and, for reasonable speed, ideally a GPU. Check each project's license before using it for work.</p>
 <p><strong>Paste into the chat and ask it to clean up.</strong> It works for a few pages. For long documents, you pay for the messy text going in and the clean text coming out, and you still have to proofread.</p>
 <h2>A simpler route on Windows</h2>

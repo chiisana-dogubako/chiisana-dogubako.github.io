@@ -39,7 +39,7 @@ document.getElementById("f").addEventListener("submit", function (e) {
   if (!m) return dg.err("日付を選んでください。");
   var k = dg.val("kind"), h = "", rows = [["real", "その月の日数で割る"], ["30", "30日で割る"], ["31", "31日で割る"]], r;
   rows.forEach(function (x) { r = DogubakoCalc.hiwari(a + b, +m[1], +m[2], +m[3], k, x[0]); h += "<tr><td>" + x[1] + "</td><td>" + dg.yen(a + b) + " ÷ " + r.base + " × " + Math.min(r.days, r.base) + "日</td><td><b>" + dg.yen(r.floor) + "</b></td></tr>"; });
-  dg.show("<h2>" + (+m[2]) + "月分の日割りは" + r.days + "日分です</h2><table><tr><th>割り方</th><th>計算</th><th>金額</th></tr>" + h + "</table><p class='muted'>1円未満は切り捨てています。" + (r.dim !== 30 ? "" : "この月は30日なので、上の2つは同じになります。") + "</p>");
+  dg.show("<h2>" + (+m[2]) + "月分の日割りは" + r.days + "日分です</h2><table><tr><th>割り方</th><th>計算</th><th>金額</th></tr>" + h + "</table><p class='muted'>1円未満は切り捨てています。" + (r.dim === 30 ? "この月は30日なので、上の2つは同じになります。" : r.dim === 31 ? "この月は31日なので、1つめと3つめは同じになります。" : "") + "</p>");
 });
 </script>
 <p class="muted">入れた数字は、お使いのパソコンやスマホの中だけで計算します。外へ送ったり、保存したりはしません。</p>
