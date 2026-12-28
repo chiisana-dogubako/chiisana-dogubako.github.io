@@ -135,3 +135,16 @@ body{background:#fff;font-size:12pt}main{padding:0}.wrap{max-width:none;padding:
 .hm td,.hm th{height:15mm;font-size:20pt}.hm.small td,.hm.small th{height:8.3mm;font-size:12pt}.hm th{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .q20{font-size:22pt;columns:2}.q20 li{margin-bottom:9mm}.a20{font-size:13pt}.sheet h3{margin:4mm 0 1mm}}
 img{height:auto}
+
+/* easy_read */
+.skip{position:absolute;left:-9999px;top:0;z-index:9;background:#fff;color:var(--link);padding:12px 20px;font-weight:700}
+.skip:focus{left:8px;top:8px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #0b57a3;outline-offset:3px;border-radius:4px}
+header.site nav a{display:inline-block;padding:8px 0}
+footer a{display:inline-block;padding:8px 0}
+.btn.disabled{background:#666}
+tbody th[scope=row]{background:none;font-weight:inherit}
+thead td{background:var(--accent-bg)}
+main .calc select,main .calc input[inputmode],main .calc input[type=date]{min-height:44px}
+main .calc input[type=checkbox]{width:24px;height:24px}
+/* /easy_read */

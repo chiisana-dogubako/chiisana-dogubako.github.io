@@ -11,23 +11,24 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://chiisana-dogubako.github.io/articles/fudosan-shushi-excel-template.html">
 <link rel="stylesheet" href="../style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "家賃管理表のExcel（無料）。12部屋の入金表から、収支内訳書の集計まで", "datePublished": "2026-12-23", "dateModified": "2026-12-24", "author": {"@type": "Organization", "name": "Chiisana Dogubako"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "家賃管理表のExcel（無料）。12部屋の入金表から、収支内訳書の集計まで", "datePublished": "2026-12-23", "dateModified": "2026-12-31", "author": {"@type": "Organization", "name": "Chiisana Dogubako"}}</script>
 </head>
 <body>
+<a class="skip" href="#main">本文へ進む</a>
 <header class="site"><div class="wrap">
-<a class="brand" href="../index.html">ちいさな道具箱<small>Chiisana Dogubako</small></a>
-<nav><a href="../index.html#apps">アプリ一覧</a><a href="../articles/index.html">使い方の記事</a><a href="../calc/index.html">無料の計算</a><a href="../print/index.html">無料プリント</a><a href="../about.html">お問い合わせ</a></nav>
+<a class="brand" href="../">ちいさな道具箱<small>Windowsソフト・Chiisana Dogubako</small></a>
+<nav><a href="../#apps">アプリ一覧</a><a href="../articles/">使い方の記事</a><a href="../calc/">無料の計算</a><a href="../print/">無料プリント</a><a href="../about.html">お問い合わせ</a></nav>
 </div></header>
-<main><div class="wrap">
-<p class="crumbs"><a href="../index.html">ホーム</a> › <a href="index.html">使い方の記事</a></p>
+<main id="main" tabindex="-1"><div class="wrap">
+<p class="crumbs"><a href="../">ホーム</a> › <a href="./">使い方の記事</a></p>
 <h1>家賃管理表のExcel（無料）。12部屋の入金表から、収支内訳書の集計まで</h1>
-<p class="muted">2026-12-24 更新</p>
-<p>個人の大家さんが、毎月の家賃の入金と1年分の経費を付けるためのExcelです。4つのシートに入力すると、白色申告の収支内訳書（不動産所得用）に書き写す金額が、①から⑮までの欄の番号順に出ます。メールアドレスの登録はいりません。</p>
+<p class="muted">2026-12-31 更新（資料を確かめた日 2026-12-27）</p>
+<p>個人の大家さんが、毎月の家賃の入金と1年分の経費を付けるためのExcelです。5つのシートに入力すると、白色申告の収支内訳書（不動産所得用）に書き写す金額が、①から⑮までの欄の番号順に出ます。メールアドレスの登録はいりません。</p>
 <p><a class="btn" href="../downloads/fudosan-shushi-template.xlsx" download>Excelをダウンロード（無料）</a></p>
 
-<figure><img src="img/fudosan-shushi.png" alt="家賃管理表のExcelに5区画の家賃を記入した例。部屋ごとに予定と入金が2段に並び、入金のない月に色が付いている" width="1200" height="488" srcset="img/fudosan-shushi-800-619d2a21.webp 800w, img/fudosan-shushi-1200-619d2a21.webp 1200w" sizes="(max-width:920px) calc(100vw - 40px), 840px" loading="lazy" decoding="async"><figcaption>「家賃」に記入した例です。入金が予定より少ない月は、赤く色が付きます。</figcaption></figure>
+<figure><img src="img/fudosan-shushi-2.png" alt="家賃管理表のExcelに5区画の家賃を記入した例。月額から入った予定と、受け取った入金が2段に並び、入金の足りない月に色が付いている" width="1600" height="320" srcset="img/fudosan-shushi-2-800-cd7a992e.webp 800w, img/fudosan-shushi-2-1200-cd7a992e.webp 1200w" sizes="(max-width:920px) calc(100vw - 40px), 840px" loading="lazy" decoding="async"><figcaption>「家賃」に記入した例です。入金が予定より少ない月は、赤く色が付きます。</figcaption></figure>
 
-<p>欄の番号と名前は、国税庁の<a href="https://www.nta.go.jp/taxes/shiraberu/shinkoku/yoshiki/01/shinkokusho/pdf/r08/09.pdf">令和8年分以降用の様式</a>に合わせました。様式そのものではないので、出た金額を申告書等作成コーナーか用紙に書き写して使います。令和8年分の<a href="https://www.keisan.nta.go.jp/">作成コーナー</a>は、2027年1月上旬に公開される予定です。</p>
+<p>欄の番号と名前は、国税庁の<a href="https://www.nta.go.jp/taxes/shiraberu/shinkoku/yoshiki/01/shinkokusho/pdf/r08/09.pdf">令和8年分以降用の様式</a>に合わせました。様式そのものではないので、出た金額を申告書等作成コーナーか用紙に書き写して使います。令和8年分の<a href="https://www.keisan.nta.go.jp/">作成コーナー</a>は、2027年1月4日の午前8時30分ごろに公開される予定です。</p>
 <table>
 <thead>
 <tr>
@@ -37,47 +38,60 @@
 </thead>
 <tbody>
 <tr>
-<td>家賃</td>
-<td>部屋ごとに12か月の「予定」と「入金」。12部屋まで</td>
+<th scope="row">家賃</th>
+<td>部屋ごとの月額と、貸した月。「予定」が12か月分入るので、受け取った月に「入金」を入れる。12部屋まで</td>
 </tr>
 <tr>
-<td>その他の収入</td>
+<th scope="row">その他の収入</th>
 <td>礼金、更新料、返さないことになった敷金など</td>
 </tr>
 <tr>
-<td>経費</td>
+<th scope="row">部屋の内訳</th>
+<td>用途、所在地、契約の期間、敷金の残り。部屋の名前と家賃の年額は自動で入る</td>
+</tr>
+<tr>
+<th scope="row">経費</th>
 <td>日付、科目、支払先、金額。科目は一覧から選ぶ</td>
 </tr>
 <tr>
-<td>減価償却</td>
-<td>建物や設備の金額、償却率、使った月数</td>
+<th scope="row">減価償却</th>
+<td>建物や設備の金額、買った年月、耐用年数。償却率と月数は自動で入る。2年目からは去年の未償却残高も</td>
 </tr>
 <tr>
-<td>集計</td>
+<th scope="row">集計</th>
 <td>入力は専従者控除と、土地の借入金の利子だけ。ほかは自動で計算</td>
 </tr>
 </tbody>
 </table>
-<figure><img src="img/fudosan-shushi-shukei.png" alt="集計シートの例。収支内訳書の①から⑮までの欄の番号順に、賃貸料や経費、所得金額が並ぶ" width="1200" height="680" srcset="img/fudosan-shushi-shukei-800-b1f6c064.webp 800w, img/fudosan-shushi-shukei-1200-b1f6c064.webp 1200w" sizes="(max-width:920px) calc(100vw - 40px), 840px" loading="lazy" decoding="async"><figcaption>同じ例の「集計」です。左の番号が、収支内訳書の欄の番号です。</figcaption></figure>
+<figure><img src="img/fudosan-shushi-shukei-2.png" alt="集計シートの例。収支内訳書の①から⑮までの欄の番号順に、賃貸料や経費、所得金額が並び、下に書き写す前に確かめる4項目がある" width="1200" height="885" srcset="img/fudosan-shushi-shukei-2-800-16191abe.webp 800w" sizes="(max-width:920px) calc(100vw - 40px), 840px" loading="lazy" decoding="async"><figcaption>同じ例の「集計」です。左の番号が、収支内訳書の欄の番号です。</figcaption></figure>
 
+<p>使う順番は3つです。</p>
+<ol>
+<li>通帳と領収書を見て、「家賃」「その他の収入」「部屋の内訳」「経費」「減価償却」を埋める</li>
+<li>「集計」の下にある「書き写す前に確かめる」を見る</li>
+<li>「集計」「部屋の内訳」「減価償却」の金額を、<a href="sakusei-corner-fudosan-shotoku.html">国税庁の作成コーナー</a>に入れる</li>
+</ol>
+<p>この表は作り直したもので、以前の版とは列の並びが違います。前の版で付けはじめた年の分は、そのまま前の版で最後まで使ってください。</p>
 <h2>「予定」と「入金」を分けた理由</h2>
 <p>契約で支払日が決まっている家賃は、まだ振り込まれていなくても、支払日の年の収入に入れるのが原則です。通帳の入金だけを足すと、滞納の分が抜けてしまいます。</p>
-<p>そのため、集計の①賃貸料には「予定」の合計が入ります。予定と入金の差は未収として別に出るので、だれの何月分が残っているかを探すときに使ってください。空室の月は予定を空けておきます。</p>
+<p>そのため、集計の①賃貸料には「予定」の合計が入ります。予定と入金の差は未収として別に出るので、だれの何月分が残っているかを探すときに使ってください。空室の月や家賃が変わった月は、「予定」を打ち直します。</p>
 <p>翌月分を前の月に払う契約なら、支払日のある月の欄に入れます。12月末が支払日の1月分は、12月の欄です。</p>
 <h2>経費で間違えやすいところ</h2>
 <p>ローンの返済は、利息の分だけを「借入金利子」に入れます。元金は経費になりません。所得税と住民税も、租税公課には入れられません。</p>
-<p>減価償却のシートは、平成19年4月1日以後に取得した建物などの定額法を想定しています。償却率は<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/pdf/2100_02.pdf">国税庁の償却率表</a>で確かめて入れてください。償却が終わりに近い資産は、帳簿に1円を残す調整が必要です。それより前に取得した建物は計算が違うので、このシートでは計算できません。</p>
+<p>減価償却のシートは、平成19年4月1日以後に取得した建物などの定額法を想定しています。耐用年数を入れると、<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/pdf/2100_02.pdf">国税庁の償却率表</a>と同じ償却率が入ります。償却が終わりに近い資産は、帳簿に1円を残して止まります。去年より前に買った資産は、去年の申告書の控えにある未償却残高を「期首の未償却残高」に入れてください。空いたままだと、償却費が正しく出ないことがあります。平成19年3月31日以前に取得した建物は計算が違うので、このシートでは計算できません。</p>
 <p>家賃の計上時期や修繕費の線引きは、<a href="ooya-kakutei-shinkoku-junbi.html">大家さんの確定申告の準備</a>でくわしく説明しています。</p>
 <p>集計した金額を用紙のどの欄に写すかは<a href="shushi-uchiwakesho-fudosan-kakikata.html">収支内訳書の書き方</a>に、青色申告に変えたときの違いは<a href="ooya-aoiro-shiroiro.html">白色と青色の比べ方</a>にまとめました。</p>
 <h2>毎月付けるのが面倒になったら</h2>
-<p>Excelの表は自由に直せる代わりに、行を足したときに計算式がずれることがあります。部屋が増えてきた方や、償却率を調べるのが手間な方には、同じ考え方で作ったWindowsアプリもあります。入金のあった月をクリックするだけで済み、減価償却は取得した年月と耐用年数から計算します。部屋と駐車場の区画が合わせて3つまでなら無料です。</p>
+<p>部屋が数室で、家賃が毎月決まった日に入り、経費が年に数十件なら、このExcelで足ります。</p>
+<p>入居者の入れ替わりが多い方や、家賃の領収書も作りたい方には、同じ考え方で作ったWindowsアプリ「かんたん大家さん帳簿」もあります。入金のあった月をクリックするだけで済みます。部屋と駐車場の区画が合わせて3つまでなら無料、4つ以上は4,950円の買い切りです。</p>
+<p>青色申告で55万円か65万円の控除を受ける方は、貸借対照表も要るので、このExcelだけでは足りません。<a href="aoiro-65man-ooya-soft-hikaku.html">65万円に使えるソフトの比較</a>から選んでください。</p>
 <p>入居者に領収書を頼まれたときは、<a href="yachin-ryoushusho-kakikata.html">家賃の領収書の書き方</a>をどうぞ。</p>
 <p>経費に入れてよいか迷うものは、<a href="ooya-keihi-ichiran.html">大家さんの経費一覧</a>で確かめられます。</p>
 <div class="cta">
-<a class="shot" href="../apps/ooya-book/index.html"><img src="../apps/ooya-book/img/01_rent.png" alt="かんたん大家さん帳簿の画面。家賃の入金表。入金があった月をクリックするだけ。未収も一覧で" width="2704" height="1644" srcset="../apps/ooya-book/img/01_rent-800-a86a4ef5.webp 800w, ../apps/ooya-book/img/01_rent-1200-a86a4ef5.webp 1200w, ../apps/ooya-book/img/01_rent-1680-a86a4ef5.webp 1680w" sizes="(max-width:920px) calc(100vw - 40px), 840px" loading="lazy" decoding="async"></a>
+<a class="shot" href="../apps/ooya-book/"><img src="../apps/ooya-book/img/01_rent.png" alt="かんたん大家さん帳簿の画面。家賃の入金表。入金があった月をクリックするだけ。未収も一覧で" width="2704" height="1644" srcset="../apps/ooya-book/img/01_rent-800-a86a4ef5.webp 800w, ../apps/ooya-book/img/01_rent-1200-a86a4ef5.webp 1200w, ../apps/ooya-book/img/01_rent-1680-a86a4ef5.webp 1680w" sizes="(max-width:920px) calc(100vw - 40px), 840px" loading="lazy" decoding="async"></a>
 <p><strong>かんたん大家さん帳簿</strong>: アパート・貸家・駐車場の大家さんの帳簿。家賃の入金と未収、経費、減価償却を入れるだけで、収支内訳書や青色申告決算書（不動産所得用）に書き写す金額をPDFとExcelに。55万円・65万円控除の貸借対照表と家賃の領収書も。</p>
 <p class="muted">無料（部屋・区画は3つまで）/有料版 <span class="nb">4,950円（買い切り）</span></p>
-<a class="btn" href="https://apps.microsoft.com/detail/9NVRVL9K1ZZ5?hl=ja-JP&amp;gl=JP&amp;cid=articles-fudosan-shushi-excel-template" rel="noopener">3部屋まで無料で使う（Microsoft Store）</a><!--pn--><style>.pn{display:none}@media (hover:none) and (pointer:coarse){.pn{display:block;flex-basis:100%;margin:.6em 0;font-size:.9em;font-weight:normal;line-height:1.6}}</style><span class="pn">このアプリはWindowsのパソコン用です。スマホでご覧の方は、<a href="mailto:?subject=%E5%AE%B6%E8%B3%83%E7%AE%A1%E7%90%86%E8%A1%A8%E3%81%AEExcel%EF%BC%88%E7%84%A1%E6%96%99%EF%BC%89%E3%80%8212%E9%83%A8%E5%B1%8B%E3%81%AE%E5%85%A5%E9%87%91%E8%A1%A8%E3%81%8B%E3%82%89%E3%80%81%E5%8F%8E%E6%94%AF%E5%86%85%E8%A8%B3%E6%9B%B8%E3%81%AE%E9%9B%86%E8%A8%88%E3%81%BE%E3%81%A7%20%7C%20%E3%81%A1%E3%81%84%E3%81%95%E3%81%AA%E9%81%93%E5%85%B7%E7%AE%B1&amp;body=https%3A//chiisana-dogubako.github.io/articles/fudosan-shushi-excel-template.html">このページを自分にメールで送る</a>と、あとでパソコンから開けます。</span><!--/pn--> <a href="../apps/ooya-book/index.html">くわしい説明を見る</a>
+<a class="btn" href="https://apps.microsoft.com/detail/9NVRVL9K1ZZ5?hl=ja-JP&amp;gl=JP&amp;cid=articles-fudosan-shushi-excel-template" rel="noopener">3部屋まで無料で使う（Microsoft Store）</a><!--pn--><style>.pn{display:none}@media (hover:none) and (pointer:coarse){.pn{display:block;flex-basis:100%;margin:.8em 0;font-size:.95em;font-weight:normal;line-height:1.6}.pn a{display:block;margin:.4em 0;padding:14px 16px;border-radius:10px;background:var(--accent);color:#fff;font-size:1.1em;font-weight:700;text-align:center;text-decoration:none}.pn small{display:block;font-size:.9em}:has(>.pn)>.btn{background:#fff;color:var(--accent);border:2px solid var(--accent);padding:10px 20px;font-size:17px}}</style><span class="pn">このアプリはWindowsのパソコン用で、スマホには入りません。パソコンで開けるように、<a href="mailto:?subject=%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%E3%81%A7%E9%96%8B%E3%81%8F%EF%BC%9A%E3%81%8B%E3%82%93%E3%81%9F%E3%82%93%E5%A4%A7%E5%AE%B6%E3%81%95%E3%82%93%E5%B8%B3%E7%B0%BF&amp;body=%E3%81%8B%E3%82%93%E3%81%9F%E3%82%93%E5%A4%A7%E5%AE%B6%E3%81%95%E3%82%93%E5%B8%B3%E7%B0%BF%EF%BC%88Windows%E3%81%AE%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%E7%94%A8%EF%BC%89%E3%81%AE%E8%AA%AC%E6%98%8E%0D%0Ahttps%3A//chiisana-dogubako.github.io/apps/ooya-book/%3Fsrc%3Dmail%0D%0A%0D%0A%E8%AA%AD%E3%82%93%E3%81%A7%E3%81%84%E3%81%9F%E8%A8%98%E4%BA%8B%0D%0Ahttps%3A//chiisana-dogubako.github.io/articles/fudosan-shushi-excel-template.html%3Fsrc%3Dmail">自分にメールで送る</a><small>お使いのメールアプリが開きます。宛先や中身は、こちらには届きません。メールが開かないときは、パソコンのMicrosoft Storeで「かんたん大家さん帳簿」と探してください。</small></span><!--/pn--> <a href="../apps/ooya-book/">くわしい説明を見る</a>
 </div>
 <p>このExcelは自由に書き換えて使えます。ファイルそのものの再配布と販売はご遠慮ください。税額や扱いの最後の確認は、税務署か税理士にお願いします。</p>
 <!--lb--><h2>次に読むなら</h2><ul><li>無料の計算: <a href="../calc/kashiya-genka-shokyaku.html">貸家・アパートの減価償却の計算。中古の耐用年数と、毎年の経費の表が出ます</a></li><li><a href="yachin-kanri-soft-kaikiri.html">買い切りの家賃管理ソフト、個人の大家さんはどれを選ぶか。月額制との5年分の比較</a></li><li><a href="chuko-kashiya-genka-shokyaku.html">中古で買った貸家の減価償却。耐用年数の出し方と計算例（個人の大家さん向け）</a></li><li><a href="kaishain-ooya-20man-shinkoku.html">家賃収入が20万円以下なら確定申告は不要？ 会社員の大家さんの数え方と住民税</a></li><li><a href="shikikin-reikin-itsu-shunyu.html">敷金・礼金・更新料・前家賃は、いつの収入になるか。大家さんの年またぎと3月の退去</a></li><li><a href="ooya-choubo-soft-hikaku.html">小さな大家さんの帳簿ソフト選び。国税庁の無料サイト、やよいの白色申告、専用ソフトの違い</a></li></ul><!--/lb-->
@@ -89,7 +103,7 @@
 <script>
 /* 広告などから ?src=名前 で来た人がストアへ行くとき、ストアのリンクに cid を付けてパートナーセンターで数えられるようにする */
 (function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
-document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){a.href=a.href.replace(/([?&])cid=[^&]*/,"$1cid="+s);});}catch(e){}})();
+document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){a.href=a.href.replace(/([?&])cid=[^&]*/,"$1cid="+s);});if(s!=="mail")document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){a.href=a.href.replace(/src%3Dmail/g,"src%3D"+s.replace(/-mail$/,"").slice(0,35)+"-mail");});}catch(e){}})();
 </script>
 </body>
 </html>

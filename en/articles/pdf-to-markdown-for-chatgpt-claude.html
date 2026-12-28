@@ -15,12 +15,13 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to convert a PDF to Markdown for ChatGPT or Claude (offline, on Windows)", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "author": {"@type": "Organization", "name": "Chiisana Dogubako"}, "inLanguage": "en"}</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to main content</a>
 <header class="site"><div class="wrap">
-<a class="brand" href="../index.html">Chiisana Dogubako<small>Small, simple Windows apps</small></a>
-<nav><a href="../index.html#apps">Apps</a><a href="../articles/index.html">Guides</a><a href="../index.html#contact">Contact</a><a href="../../index.html" hreflang="ja" lang="ja">日本語</a></nav>
+<a class="brand" href="../">Chiisana Dogubako<small>Small, simple Windows apps</small></a>
+<nav><a href="../#apps">Apps</a><a href="../articles/">Guides</a><a href="../#contact">Contact</a><a href="../../" hreflang="ja" lang="ja">日本語</a></nav>
 </div></header>
-<main><div class="wrap">
-<p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Guides</a></p>
+<main id="main" tabindex="-1"><div class="wrap">
+<p class="crumbs"><a href="../">Home</a> › <a href="./">Guides</a></p>
 <h1>How to convert a PDF to Markdown for ChatGPT or Claude (offline, on Windows)</h1>
 <p class="muted">Updated 2026-12-23</p>
 <p>ChatGPT and Claude both accept PDF uploads, so the first question is fair: why convert at all?</p>
@@ -40,7 +41,7 @@
 <li>In two-column papers, the viewer may read straight across both columns, so line 1 of the left column is followed by line 1 of the right.</li>
 <li>Headings look like ordinary sentences, because the copied text has no idea that they were set in bigger, bold type.</li>
 </ul>
-<p>A model can often cope with this, but not always, and it spends effort (and your context window) untangling it. Good conversion fixes these before the text reaches the chat.</p>
+<p>A model can often cope with this, but not always, and it spends effort (and your context window) untangling it. Good conversion fixes most of these before the text reaches the chat.</p>
 <h2>Free options worth knowing</h2>
 <p><strong>MarkItDown (Microsoft, open source).</strong> A Python tool that converts many formats, including PDF, Word, PowerPoint and Excel, to Markdown. If you already have Python, it's two commands:</p>
 <pre><code>pip install "markitdown[pdf]"
@@ -61,27 +62,27 @@ markitdown report.pdf -o report.md
 </thead>
 <tbody>
 <tr>
-<td>Broken lines and hyphenated words</td>
+<th scope="row">Lines broken mid-sentence</th>
 <td>Joins them back into paragraphs</td>
 </tr>
 <tr>
-<td>Headers, footers, page numbers</td>
+<th scope="row">Headers, footers, page numbers</th>
 <td>Removes text that repeats in the same spot on every page</td>
 </tr>
 <tr>
-<td>Two columns</td>
+<th scope="row">Two columns</th>
 <td>Reads the left column, then the right</td>
 </tr>
 <tr>
-<td>Headings</td>
+<th scope="row">Headings</th>
 <td>Turns larger or bold text into <code>#</code>, <code>##</code> and <code>###</code></td>
 </tr>
 <tr>
-<td>Tables</td>
+<th scope="row">Tables</th>
 <td>Simple tables become Markdown tables</td>
 </tr>
 <tr>
-<td>Scanned pages</td>
+<th scope="row">Scanned pages</th>
 <td>Reads them with the OCR built into Windows</td>
 </tr>
 </tbody>
@@ -90,7 +91,7 @@ markitdown report.pdf -o report.md
 <div class="cta">
 <p><strong>Easy PDF to Markdown</strong>: Drop in PDFs and get clean Markdown files you can paste into ChatGPT, Claude, Notion or Obsidian. Works offline.</p>
 <p class="muted">Free to try. The unlimited version is a one-time purchase with no subscription.</p>
-<span class="btn disabled">Coming soon to the Microsoft Store</span> <a href="../apps/pdf-to-md/index.html">Learn more</a>
+<span class="btn disabled">Coming soon to the Microsoft Store</span> <a href="../apps/pdf-to-md/">Learn more</a>
 </div>
 <h2>Getting a better answer from the chatbot</h2>
 <p>Once you have the Markdown, a few habits help:</p>
@@ -100,7 +101,16 @@ markitdown report.pdf -o report.md
 <li><strong>Trim what you don't need.</strong> Reference lists, appendices and legal boilerplate can often go. A shorter input usually means a more focused answer.</li>
 <li><strong>Say what the text is.</strong> Something like "Below is a research paper converted from PDF; tables are in Markdown" helps the model read the tables as tables.</li>
 </ol>
-<p>No converter gets everything right. Magazine-style layouts, forms and tables with merged cells nearly always need a quick look afterwards, whichever tool you use. For the everyday reports, papers and manuals that most people feed to a chatbot, though, a clean Markdown file is noticeably easier for the model to read than the raw PDF text.</p>
+<p>No converter gets everything right. Magazine-style layouts, forms, tables with merged cells or no borders, footnotes and vertical Japanese text nearly always need a quick look afterwards, whichever tool you use. Words inside pictures are read only on scanned pages, and Easy PDF to Markdown skips text that is turned sideways. For the everyday reports, papers and manuals that most people feed to a chatbot, though, a clean Markdown file is noticeably easier for the model to read than the raw PDF text.</p>
+<h2>Questions people ask</h2>
+<h3>Why does the chatbot miss parts of my PDF?</h3>
+<p>Long PDFs may be cut short, two-column pages can be read straight across, and scanned pages have no text layer at all, so there may be nothing on them for the chatbot to read. Converting first lets you see exactly what text there is.</p>
+<h3>My PDF is too long for one chat. What can I do?</h3>
+<p>Check the token estimate after converting, then paste the parts you need. Page markers (<code>&lt;!-- page 14 --&gt;</code>) make it easy to split a long file and still ask which page says what.</p>
+<h3>Can I use the Markdown in Obsidian or Notion?</h3>
+<p>Yes. The result is an ordinary .md file. Images can be saved to a folder next to it and linked from the text.</p>
+<h3>What about tables, images and footnotes?</h3>
+<p>Simple tables become Markdown tables. Tables with merged cells or no borders, footnotes and vertical Japanese text may need fixing by hand. Words inside pictures are read only on scanned pages. Text turned sideways is skipped.</p>
 <!--lb--><h2>Read next</h2><ul><li><a href="scanned-pdf-to-text-windows-ocr.html">Convert scanned PDFs to text with Windows&#x27; built-in OCR</a></li><li><a href="open-old-publisher-files-after-retirement.html">How to open old Publisher (.pub) files now that Publisher is retired</a></li></ul><!--/lb-->
 </div></main>
 <footer><div class="wrap">
@@ -109,7 +119,7 @@ Contact: <a href="mailto:chiisanadogubako35@gmail.com">chiisanadogubako35@gmail.
 </div></footer>
 <script>
 (function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
-document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){if(a.href.indexOf("cid=")<0)a.href+=(a.href.indexOf("?")<0?"?":"&")+"cid="+s;});}catch(e){}})();
+document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){a.href=/[?&]cid=/.test(a.href)?a.href.replace(/([?&])cid=[^&]*/,"$1cid="+s):a.href+(a.href.indexOf("?")<0?"?":"&")+"cid="+s;});if(s!=="mail")document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){a.href=a.href.replace(/src%3Dmail/g,"src%3D"+s.replace(/-mail$/,"").slice(0,35)+"-mail");});}catch(e){}})();
 </script>
 </body>
 </html>

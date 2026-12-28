@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PDFをMarkdownに変換する方法。AIに読ませる前に直したい所と、無料の道具の選び方 | ちいさな道具箱</title>
+<meta name="description" content="PDFをChatGPTやClaudeに渡す前に、Markdownに直したほうがよい場合と、そのままでよい場合を分けました。無料のMarkItDownで日本語のPDFを試した結果と、スキャンしたPDFの扱い方も載せています。">
+<link rel="canonical" href="https://chiisana-dogubako.github.io/articles/pdf-markdown-henkan.html">
+<meta property="og:title" content="PDFをMarkdownに変換する方法。AIに読ませる前に直したい所と、無料の道具の選び方 | ちいさな道具箱">
+<meta property="og:description" content="PDFをChatGPTやClaudeに渡す前に、Markdownに直したほうがよい場合と、そのままでよい場合を分けました。無料のMarkItDownで日本語のPDFを試した結果と、スキャンしたPDFの扱い方も載せています。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chiisana-dogubako.github.io/articles/pdf-markdown-henkan.html">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "PDFをMarkdownに変換する方法。AIに読ませる前に直したい所と、無料の道具の選び方", "datePublished": "2026-12-28", "dateModified": "2026-12-28", "author": {"@type": "Organization", "name": "Chiisana Dogubako"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ進む</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="../">ちいさな道具箱<small>Windowsソフト・Chiisana Dogubako</small></a>
+<nav><a href="../#apps">アプリ一覧</a><a href="../articles/">使い方の記事</a><a href="../calc/">無料の計算</a><a href="../print/">無料プリント</a><a href="../about.html">お問い合わせ</a></nav>
+</div></header>
+<main id="main" tabindex="-1"><div class="wrap">
+<p class="crumbs"><a href="../">ホーム</a> › <a href="./">使い方の記事</a></p>
+<h1>PDFをMarkdownに変換する方法。AIに読ませる前に直したい所と、無料の道具の選び方</h1>
+<p class="muted">2026-12-28 更新</p>
+<p>短いPDFを1つ、AIに読ませたいだけなら、変換はいりません。PDFのまま渡して質問してください。</p>
+<p>Markdown（マークダウン）に直すと楽になるのは、次のような場合です。</p>
+<ul>
+<li>段組みや表が多く、AIの答えが元の文書と食い違う</li>
+<li>何百ページもある</li>
+<li>ObsidianやNotionに入れて、あとから何度も使う</li>
+<li>社外に出せない文書で、必要な段落だけを選んで渡したい</li>
+</ul>
+<h2>Markdownにすると、何が変わるか</h2>
+<p>Markdownは、見出しに「#」、箇条書きに「-」を付けて書く、ただの文字のファイルです。メモ帳でも開けます。</p>
+<p>PDFは、紙のどこに文字を置くかを記録した形式です。どれが見出しで、どこまでが1つの段落かは、書かれていないことがよくあります。そのままコピーすると、こうなります。</p>
+<table>
+<thead>
+<tr>
+<th>コピーしたとき</th>
+<th>直したあと</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">文が行の終わりで切れる</th>
+<td>1つの段落につながる</td>
+</tr>
+<tr>
+<th scope="row">ページ番号や、上下の決まった文字が文の途中に入る</th>
+<td>取り除かれる</td>
+</tr>
+<tr>
+<th scope="row">2段組みの左と右が混ざる</th>
+<td>左の段、右の段の順に並ぶ</td>
+</tr>
+<tr>
+<th scope="row">見出しが本文と同じ見た目になる</th>
+<td>「## 支出の内訳」のように印が付く</td>
+</tr>
+</tbody>
+</table>
+<h2>PDFのまま渡してよい大きさ</h2>
+<p>Claudeの場合、<a href="https://support.claude.com/en/articles/8241126-upload-files-to-claude">公式の説明</a>では、100ページまでのPDFは文字のほかに図やグラフも読みます。101ページから1,000ページまでは文字だけです。</p>
+<p>グラフや写真について聞きたいときは、PDFのまま渡すほうが向いています。Markdownにすると、図の中身は文章になりません。長いPDFなら、聞きたい章だけを100ページ以内に分けて渡す手もあります。</p>
+<h2>Pythonが使えるなら、無料のMarkItDown</h2>
+<p><a href="https://github.com/microsoft/markitdown">MarkItDown</a>は、Microsoftが公開している無料の道具です。PDFのほか、Word、Excel、PowerPointもMarkdownにできます。Python 3.10から3.14までが入ったパソコンで、コマンドプロンプトに次の2行を打ちます。</p>
+<pre style="overflow-x:auto;padding:12px;border:1px solid var(--line);border-radius:8px;background:#fff"><code>pip install "markitdown[pdf]"
+markitdown houkoku.pdf -o houkoku.md</code></pre>
+
+<p>「houkoku.pdf」は、自分のファイルの名前に替えてください。</p>
+<h3>日本語のPDFで試した結果</h3>
+<p>見出し2つと小さな表の入った、1ページの会計報告（架空のもの）を作って、版0.1.10で変換しました。出てきた文字はこうです。</p>
+<pre style="overflow-x:auto;padding:12px;border:1px solid var(--line);border-radius:8px;background:#fff"><code>自治会の会計報告
+
+今年度は集会所の屋根を直したため、修繕費が前の年より大きく増えました。積立金から二十万円を取
+りくずし、残りは会費でまかなっています。
+
+支出の内訳
+
+項目 金額
+
+修繕費 320,000
+
+電気代 48,000</code></pre>
+
+<p>文字は1つも欠けませんでした。ただ、見出しに「#」が付かず、文は「取」のところで切れ、表は行だけになっています。1枚なら手で直せます。何十ページもあると、直す時間のほうが長くなります。</p>
+<p>Wordの原稿が残っているなら、PDFではなくWordのファイルを変換してください。同じ会計報告をWordの形（.docx）で試すと、見出しに「#」が付き、文も切れず、表も表のまま出ました。Wordのファイルを読むには、上の「pdf」を「docx」に替えて入れます。</p>
+<h2>表や段組みが多いなら、Docling</h2>
+<p><a href="https://docling-project.github.io/docling/getting_started/installation/">Docling</a>も無料で、ページの形を見分けてから文字を取り出します。Windowsでも動き、「pip install docling」で入ります。入れる部品が多いので、パソコンの空きと、最初の準備の時間を見ておいてください。日本語のPDFでの出来は、この記事では試していません。</p>
+<h2>スキャンしたPDFは、先に文字を読み取る</h2>
+<p>PDFの文字を1語だけ選んでみてください。選べずにページ全体が青くなるなら、紙を写した画像です。文字を読み取る「OCR」が要ります。</p>
+<p>MarkItDownだけでは、画像の文字は読めません。追加の部品でAIにつなぐ方法はありますが、インターネットの向こうのAIを使うと、ページの画像がパソコンの外へ出ます。</p>
+<p>1ページか2ページなら、Windows 11の「Snipping Tool」で足ります。</p>
+<ol>
+<li>PDFを画面に出し、Windowsキー、Shift、Sを同時に押して、読みたい所を囲む</li>
+<li>切り取った画像を開き、「テキスト アクション」を選ぶ</li>
+<li>「すべてのテキストをコピー」を押して、メモ帳に貼り付ける</li>
+</ol>
+<p><a href="https://support.microsoft.com/ja-jp/windows/apps/use-snipping-tool-to-capture-screenshots">Microsoftの説明</a>によると、文字の読み取りはパソコンの中で行われます。</p>
+<h2>どれを使うか</h2>
+<table>
+<thead>
+<tr>
+<th>いまの状況</th>
+<th>合う方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">短いPDFについて質問したい</th>
+<td>PDFのまま渡す</td>
+</tr>
+<tr>
+<th scope="row">図やグラフについて聞きたい</th>
+<td>PDFのまま、必要なページだけ渡す</td>
+</tr>
+<tr>
+<th scope="row">Pythonを使える。文字が出れば足りる</th>
+<td>MarkItDown</td>
+</tr>
+<tr>
+<th scope="row">Pythonを使える。表や段組みが多い</th>
+<td>Docling</td>
+</tr>
+<tr>
+<th scope="row">スキャンが1〜2ページ</th>
+<td>Snipping Tool</td>
+</tr>
+<tr>
+<th scope="row">Pythonを入れずに、何本も変換したい</th>
+<td>下のアプリ</td>
+</tr>
+</tbody>
+</table>
+<h2>Pythonを入れたくないとき</h2>
+<p>このサイトでは、PDFをMarkdownにするWindowsアプリを作っています。PDFを窓に入れてボタンを押すと、同じフォルダに.mdのファイルができます。文字の大きさから見出しを付け、切れた行をつなぎ、2段組みは左から順に読みます。スキャンしたページは、Windowsに入っているOCRで読み取ります。変換はパソコンの中だけで行います。</p>
+<p>無料版は、それぞれのPDFの最初の10ページまでです。雑誌のような複雑な形や、セルをまとめた表は、変換したあとに手直しが要ることがあります。横に倒した（90度回した）文字は読み飛ばします。パスワードの付いたPDFは読めません。ストアで入手できるかどうかは、下の案内をご覧ください。</p>
+<div class="cta">
+<a class="shot" href="../apps/pdf-to-md/"><img src="../apps/pdf-to-md/img/01_start.png" alt="かんたんPDF→Markdown変換の画面。PDFを入れてボタンを押すだけ。元のPDFはそのままです。" width="1100" height="691" srcset="../apps/pdf-to-md/img/01_start-800-a92c473a.webp 800w, ../apps/pdf-to-md/img/01_start-1100-a92c473a.webp 1100w" sizes="(max-width:920px) calc(100vw - 40px), 840px" loading="lazy" decoding="async"></a>
+<p><strong>かんたんPDF→Markdown変換</strong>: PDFをドラッグするだけで、ChatGPTやClaude、Notion、Obsidianに貼り付けやすいMarkdownに変換します。ネット接続は不要です。</p>
+<p class="muted">無料（各PDFの最初の10ページまで）/無制限版（買い切り。価格はストアに表示）</p>
+<span class="btn disabled">近日公開（ストアの審査中）</span> <a href="../apps/pdf-to-md/">くわしい説明を見る</a>
+</div>
+<h2>AIに渡す前に見る3か所</h2>
+<ol>
+<li><strong>真ん中あたりの1段落。</strong> 元のPDFと並べて、文がつながっているかを読む</li>
+<li><strong>金額と日付。</strong> スキャンから読み取ったものは、0と6、1と7が入れ替わっていないか、元と照らす</li>
+<li><strong>表の列。</strong> 見出しと数字が、同じ列に並んでいるか</li>
+</ol>
+<p>渡すときは「PDFから変換した会計報告です。表はMarkdownで書いてあります」と一言添えると、何の文書かが伝わります。</p>
+<p>PDFを1つにまとめたいだけなら、<a href="pdf-ketsugo-soft-hikaku.html">PDFをまとめるソフトの比較</a>に無料の方法があります。</p>
+<h2>確かめた資料</h2>
+<p>2026年12月27日</p>
+<ul>
+<li>Claudeヘルプ「<a href="https://support.claude.com/en/articles/8241126-upload-files-to-claude">Upload files to Claude</a>」（英語）</li>
+<li>Microsoft「<a href="https://github.com/microsoft/markitdown">MarkItDown</a>」（英語）</li>
+<li>「<a href="https://docling-project.github.io/docling/getting_started/installation/">Doclingの入れ方</a>」（英語）</li>
+<li>Microsoft「<a href="https://support.microsoft.com/ja-jp/windows/apps/use-snipping-tool-to-capture-screenshots">Snipping Toolを使ってスクリーンショットをキャプチャする</a>」</li>
+</ul>
+<!--lb--><h2>次に読むなら</h2><ul><li><a href="pdf-ketsugo-soft-hikaku.html">PDFを1つにまとめるソフトの比較。無料のCubePDF Utility・PDFsamと、買い切りアプリの違い</a></li><li><a href="merge-pdf-windows.html">複数のPDFを1つにまとめる方法（Windows・無料・ネットに上げずに）</a></li><li><a href="word-shashin-pdf-hitotsu.html">Wordと写真とPDFを1つのPDFにまとめる方法。「書類は1つのファイルで」と言われたときの手順</a></li><li><a href="acrobat-iranai-pdf-ketsugo.html">PDFをまとめるだけならAcrobatは要らない。年23,760円と無料の方法を比べる</a></li></ul><!--/lb-->
+</div></main>
+<footer><div class="wrap">
+© 2026 Chiisana Dogubako（ちいさな道具箱）。アプリは Microsoft Store から入手できます。Microsoft、Windows は Microsoft Corporation の商標です。<br>
+<a href="../about.html">運営者とお問い合わせ</a>
+</div></footer>
+<script>
+/* 広告などから ?src=名前 で来た人がストアへ行くとき、ストアのリンクに cid を付けてパートナーセンターで数えられるようにする */
+(function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
+document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){a.href=a.href.replace(/([?&])cid=[^&]*/,"$1cid="+s);});}catch(e){}})();
+</script>
+</body>
+</html>
