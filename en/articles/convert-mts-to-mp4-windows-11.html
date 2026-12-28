@@ -30,7 +30,7 @@
 <h1>How to convert MTS to MP4 on Windows 11 (with the sound)</h1>
 <p class="muted">Updated 2026-12-29</p>
 <p>An .MTS file is the video format that AVCHD camcorders from Sony, Panasonic, Canon and others used from around 2006. If you copied the card or the camcorder's memory to your PC, you will find the clips in a folder like <code>PRIVATE\AVCHD\BDMV\STREAM</code>, named <code>00000.MTS</code>, <code>00001.MTS</code> and so on. Some camcorders save the same format as <code>.M2TS</code>.</p>
-<p>Two things usually go wrong on a new PC. Phones and many TVs won't play .MTS at all. And since the Windows 11 2024 Update (version 24H2), Windows no longer includes the decoder for Dolby Digital audio, the sound format most camcorders used, so the clips may play with picture but no sound. Converting to MP4 fixes both.</p>
+<p>Two things usually go wrong on a new PC. Many phones and TVs can't open .MTS files. And since the Windows 11 2024 Update (version 24H2), Windows no longer includes the decoder for Dolby Digital audio, the sound format most camcorders used, so the clips may play with picture but no sound. Converting to MP4 fixes both.</p>
 <h2>Before you start</h2>
 <ul>
 <li>Copy the whole <code>AVCHD</code> folder (or the whole card) to your PC first, and keep it. Don't convert straight from the camcorder.</li>
@@ -39,16 +39,19 @@
 </ul>
 <h2>Way 1: just watch them in VLC (free)</h2>
 <p>If you only want to watch, VLC media player plays .MTS with the sound, with no conversion. It doesn't help when you want to send the clip to a phone or a TV.</p>
+<h2>Already on your PC: Clipchamp</h2>
+<p>Windows 11 comes with Clipchamp, the video editor that replaced the editor in the Photos app. You import a clip, drag it to the timeline and export it as MP4. Microsoft says Clipchamp adds no watermark, and the free plan exports up to 1080p. You need to sign in with a Microsoft account.</p>
+<p>Microsoft's <a href="https://support.microsoft.com/en-us/Clipchamp/video-file-formats-supported-by-clipchamp">list of supported formats</a> doesn't mention .MTS, though it also says the list isn't complete. Try one clip first, and check that you get both picture and sound. It is an editor, not a converter, so it is slow going if you have hundreds of clips. Older camcorders recorded interlaced video, so look at a scene with movement for comb-like lines.</p>
 <h2>Way 2: convert with HandBrake (free)</h2>
 <p>HandBrake is free and open source and converts .MTS to MP4 well.</p>
 <ol>
-<li>Open HandBrake and drag in one .MTS file, or a folder to queue them all.</li>
+<li>Open HandBrake and drag in one .MTS file, or the folder that holds them.</li>
 <li>Pick a preset such as <strong>Fast 1080p30</strong>.</li>
 <li>On the <strong>Filters</strong> tab, check that Deinterlace is on (Yadif or Decomb).</li>
 <li>On the <strong>Audio</strong> tab, keep the track as AAC so phones can play it.</li>
-<li>Click <strong>Start Encode</strong>.</li>
+<li>For one file, click <strong>Start Encode</strong>. For a folder, open the <strong>Queue</strong> menu, add all the titles, then start the queue.</li>
 </ol>
-<p>HandBrake has many settings, and the file names stay as <code>00000.mp4</code>, so you will want to rename them by date yourself.</p>
+<p>HandBrake has many settings, and by default it doesn't put the recording date in the file name. Names based on <code>00000.MTS</code> say little, so you will want to rename the files by date yourself.</p>
 <h2>Way 3: Easy Old Video Converter (paid, with a free trial)</h2>
 <p>We make Easy Old Video Converter for people who would rather not touch settings. Drag the .MTS files or the whole card folder onto the window, and it saves MP4 files that play on today's phones, PCs and most TVs, with the sound.</p>
 <ul>
