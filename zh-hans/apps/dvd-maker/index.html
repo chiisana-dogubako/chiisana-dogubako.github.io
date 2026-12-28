@@ -17,6 +17,16 @@
 <link rel="alternate" hreflang="en" href="https://chiisana-dogubako.github.io/en/apps/dvd-maker/">
 <link rel="alternate" hreflang="zh-Hans" href="https://chiisana-dogubako.github.io/zh-hans/apps/dvd-maker/">
 <link rel="alternate" hreflang="zh-Hant" href="https://chiisana-dogubako.github.io/zh-hant/apps/dvd-maker/">
+<style id="fold-faq">
+.qa{margin:0;padding:0;border:0;border-bottom:1px solid var(--line)}
+.qa>summary{cursor:pointer;padding:12px 0;display:flex;gap:10px;align-items:baseline}
+.qa>summary::-webkit-details-marker{display:none}
+.qa>summary::before{content:"＋";flex:none;color:var(--accent);font-weight:700}
+.qa[open]>summary::before{content:"−"}
+.qa>summary h3{margin:0;font-size:1.05em}
+.qa>summary:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+@media print{.qa::details-content{content-visibility:visible;display:block}.qa>summary::before{content:""}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">跳到正文</a>
@@ -47,6 +57,12 @@
 <ul><li>不能复制市售 DVD、租赁 DVD、有版权保护的光盘或录有电视节目的光盘，也不会破解版权保护。本应用用于保存你自己拍摄的视频。</li><li>不能制作蓝光光盘。</li></ul>
 <h2>免费版与无限制版</h2>
 <ul><li>免费版：总长 5 分钟以内的光盘，张数不限。可以先用它确认你的播放机能否播放。</li><li>无限制版（应用内一次性购买）：可以做满整张光盘（约 4 小时）。</li></ul>
+<h2>购买前的常见问题</h2>
+<details class="qa" id="q1" open><summary><h3>免费版的光盘有水印吗</h3></summary><p>没有。总长5分钟以内的光盘，做几张都可以。</p></details>
+<details class="qa" id="q2" open><summary><h3>要选PAL还是NTSC</h3></summary><p>中国大陆和香港选PAL，日本、美国和台湾选NTSC。寄到别的地方时，选收件人那边的制式。</p></details>
+<details class="qa" id="q3"><summary><h3>能保证在我的播放机上播放吗</h3></summary><p>不能保证每一台都能播放。请先用免费版做一张短的光盘试试。</p></details>
+<details class="qa" id="q4" open><summary><h3>电脑没有DVD光驱也能用吗</h3></summary><p>可以先保存为ISO文件，再拿到有DVD刻录机的电脑上刻录。</p></details>
+<details class="qa" id="q5"><summary><h3>买了以后可以退款吗</h3></summary><p>按照<a href="https://support.microsoft.com/zh-cn/account-billing/get-a-refund-for-apps-and-games-purchased-from-microsoft-store-81629012-aa4f-f48b-2394-8596f415072b">微软的退款说明</a>，应用内的购买原则上不能退款，除非优惠条件或当地法律另有规定。请先用免费版做一张短的光盘，放进自己的播放机看看。</p></details>
 <details><summary>主要功能</summary><ul><li>排好视频，就能做成家用 DVD 播放机可播放的光盘</li><li>放入光盘即自动播放（无菜单画面）</li><li>每个视频一个章节，长视频每 5 分钟再加一个章节</li><li>根据总时长自动调整画质</li><li>显示光盘还能放多少分钟</li><li>竖屏视频和 4:3 视频加黑边，画面不变形</li><li>支持摄像机（AVCHD）的隔行扫描视频</li><li>支持 MP4、MOV、MTS、AVI、WMV、3GP 等多种格式</li><li>拖动即可调整顺序</li><li>使用 Windows 自带的刻录功能（IMAPI2），无需另装软件</li><li>刻录后回读校验</li><li>也可保存为 ISO 文件或 DVD 文件夹（VIDEO_TS）</li><li>擦除有数据的光盘前会先询问</li><li>不改动原视频</li><li>无需联网即可使用</li><li>无限制版为一次性购买</li><li>可按观看光盘的国家或地区选择 NTSC 或 PAL</li></ul></details>
 <div class="cta"><p>适用于Windows 10和Windows 11。建议先试用免费版。</p><a class="btn" href="https://apps.microsoft.com/detail/9P3RF56W69MC?hl=zh-CN&amp;cid=zh-hans-apps-dvd-maker--end" rel="noopener">在Microsoft Store免费试用</a></div>
 <!--rv--><p>欢迎在 Microsoft Store 的评价栏写下使用感想。不好用的地方也请告诉我们，改进时会参考。如需反馈故障，请发邮件到本页的邮箱。</p><!--/rv-->
@@ -61,5 +77,12 @@
 (function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
 document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){a.href=/[?&]cid=/.test(a.href)?a.href.replace(/([?&])cid=[^&]*/,"$1cid="+s):a.href+(a.href.indexOf("?")<0?"?":"&")+"cid="+s;});if(s!=="mail")document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){a.href=a.href.replace(/src%3Dmail/g,"src%3D"+s.replace(/-mail$/,"").slice(0,35)+"-mail");});}catch(e){}})();
 </script>
+<script id="fold-js">(function(){
+function go(){var t;try{t=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)))}catch(e){}
+if(!t)return;for(var d=t.closest("details");d;d=d.parentElement&&d.parentElement.closest("details"))d.open=true;t.scrollIntoView()}
+addEventListener("hashchange",go);go();
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash)go()});
+var o=[];addEventListener("beforeprint",function(){o=[].slice.call(document.querySelectorAll("details:not([open])"));o.forEach(function(d){d.open=true})});
+addEventListener("afterprint",function(){o.forEach(function(d){d.open=false});o=[]})})()</script>
 </body>
 </html>

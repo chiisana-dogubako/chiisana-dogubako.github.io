@@ -17,6 +17,16 @@
 <link rel="alternate" hreflang="en" href="https://chiisana-dogubako.github.io/en/apps/wlmp-to-mp4/">
 <link rel="alternate" hreflang="zh-Hans" href="https://chiisana-dogubako.github.io/zh-hans/apps/wlmp-to-mp4/">
 <link rel="alternate" hreflang="zh-Hant" href="https://chiisana-dogubako.github.io/zh-hant/apps/wlmp-to-mp4/">
+<style id="fold-faq">
+.qa{margin:0;padding:0;border:0;border-bottom:1px solid var(--line)}
+.qa>summary{cursor:pointer;padding:12px 0;display:flex;gap:10px;align-items:baseline}
+.qa>summary::-webkit-details-marker{display:none}
+.qa>summary::before{content:"＋";flex:none;color:var(--accent);font-weight:700}
+.qa[open]>summary::before{content:"−"}
+.qa>summary h3{margin:0;font-size:1.05em}
+.qa>summary:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+@media print{.qa::details-content{content-visibility:visible;display:block}.qa>summary::before{content:""}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">跳到正文</a>
@@ -45,6 +55,12 @@
 <h2>注意</h2>
 <ul><li>.wlmp檔裡沒有影片。專案用到的照片、影片和音樂必須還在電腦或硬碟上；如果已經刪除，任何軟體都無法重新做出影片。</li><li>找不到素材的場景會顯示為寫有檔名的黑色畫面，其他場景的時間不變。</li><li>不支援Windows XP / Vista時代舊版Movie Maker的專案（.mswmm）。</li><li>標題的字型可能與Movie Maker略有不同。</li></ul>
 <p>本應用程式並非由Microsoft製作，也與Microsoft無關。Microsoft、Windows和Windows Live是Microsoft Corporation的商標。</p>
+<h2>購買前的常見問題</h2>
+<details class="qa" id="q1" open><summary><h3>原來的相片和影片還要在嗎</h3></summary><p>要在。.wlmp檔只記錄順序、時間長度和文字，相片、影片和音樂必須還在電腦或硬碟上。免費版會列出專案用到的所有檔案，找不到的用紅字顯示，可以先確認再決定要不要買。</p></details>
+<details class="qa" id="q2" open><summary><h3>相片移到別的資料夾了，還能做嗎</h3></summary><p>可以。應用程式會在附近的資料夾裡尋找同名檔案，也可以自己指定資料夾。改過檔名的相片，請逐一選擇。</p></details>
+<details class="qa" id="q3"><summary><h3>做出來的影片和Movie Maker裡一樣嗎</h3></summary><p>不會完全一樣。順序、時間長度、剪輯、音樂、標題、交叉淡化和相片的平移縮放會保留。其他轉場改為直接切換，動態文字變成靜態，色彩效果、變速和聲音淡入淡出不會加入。</p></details>
+<details class="qa" id="q4"><summary><h3>換了新電腦，要再買一次嗎</h3></summary><p>不用。在新電腦的 Microsoft Store 登入購買時用的同一個 Microsoft 帳戶，再安裝應用程式就可以。依照<a href="https://support.microsoft.com/en-us/windows/apps/usage-rules-for-digital-goods-rules">微軟的規定（英文）</a>，一個帳戶最多可以在10台Windows裝置上安裝。</p></details>
+<details class="qa" id="q5"><summary><h3>買了以後可以退款嗎</h3></summary><p>依照<a href="https://support.microsoft.com/zh-tw/account-billing/get-a-refund-for-apps-and-games-purchased-from-microsoft-store-81629012-aa4f-f48b-2394-8596f415072b">微軟的退款說明</a>，應用程式內的購買原則上不能退款，除非優惠條件或當地法律另有規定。請先用免費版匯出前30秒，看看效果。</p></details>
 <details><summary>主要功能</summary><ul><li>無需Movie Maker，把.wlmp轉換為MP4</li><li>列出專案使用的所有相片、影片和音樂</li><li>在附近資料夾中依名稱尋找被移動的檔案；也可指定資料夾或手動選擇</li><li>保留剪輯、相片時間、旋轉、音量、背景音樂、標題和字幕</li><li>重現交叉淡化和相片的平移縮放；其他轉場效果改為直接切換（匯出前在畫面上提示）</li><li>720p或1080p的MP4（H.264 / AAC）</li><li>批次匯出多個專案</li><li>不修改原檔案，也不覆寫現有檔案</li><li>無需連網，不上傳任何內容</li><li>中文（繁體、簡體）、英語和日語介面</li></ul></details>
 <div class="cta"><p>適用於Windows 10和Windows 11。建議先試用免費版。</p><a class="btn" href="https://apps.microsoft.com/detail/9N52K05JVTZ7?hl=zh-TW&amp;cid=zh-hant-apps-wlmp-to-mp4--end" rel="noopener">在Microsoft Store免費試用</a></div>
 <!--rv--><p>歡迎在 Microsoft Store 的評論欄寫下使用感想。不好用的地方也請告訴我們，改進時會參考。如需回報問題，請寄信到本頁的電子信箱。</p><!--/rv-->
@@ -59,5 +75,12 @@
 (function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
 document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){a.href=/[?&]cid=/.test(a.href)?a.href.replace(/([?&])cid=[^&]*/,"$1cid="+s):a.href+(a.href.indexOf("?")<0?"?":"&")+"cid="+s;});if(s!=="mail")document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){a.href=a.href.replace(/src%3Dmail/g,"src%3D"+s.replace(/-mail$/,"").slice(0,35)+"-mail");});}catch(e){}})();
 </script>
+<script id="fold-js">(function(){
+function go(){var t;try{t=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)))}catch(e){}
+if(!t)return;for(var d=t.closest("details");d;d=d.parentElement&&d.parentElement.closest("details"))d.open=true;t.scrollIntoView()}
+addEventListener("hashchange",go);go();
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash)go()});
+var o=[];addEventListener("beforeprint",function(){o=[].slice.call(document.querySelectorAll("details:not([open])"));o.forEach(function(d){d.open=true})});
+addEventListener("afterprint",function(){o.forEach(function(d){d.open=false});o=[]})})()</script>
 </body>
 </html>

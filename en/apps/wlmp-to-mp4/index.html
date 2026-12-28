@@ -17,6 +17,16 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Easy WLMP to MP4 – Open Old Movie Maker Projects", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "UtilitiesApplication", "description": "Turn old Windows Live Movie Maker projects (.wlmp) into MP4 videos without Movie Maker, with crossfades and photo pan and zoom. Finds moved photos and music for you. Works offline.", "offers": {"@type": "Offer", "price": "0"}, "publisher": {"@type": "Organization", "name": "Chiisana Dogubako"}, "downloadUrl": "https://apps.microsoft.com/detail/9N52K05JVTZ7", "inLanguage": "en"}</script>
 <link rel="alternate" hreflang="zh-Hans" href="https://chiisana-dogubako.github.io/zh-hans/apps/wlmp-to-mp4/">
 <link rel="alternate" hreflang="zh-Hant" href="https://chiisana-dogubako.github.io/zh-hant/apps/wlmp-to-mp4/">
+<style id="fold-faq">
+.qa{margin:0;padding:0;border:0;border-bottom:1px solid var(--line)}
+.qa>summary{cursor:pointer;padding:12px 0;display:flex;gap:10px;align-items:baseline}
+.qa>summary::-webkit-details-marker{display:none}
+.qa>summary::before{content:"＋";flex:none;color:var(--accent);font-weight:700}
+.qa[open]>summary::before{content:"−"}
+.qa>summary h3{margin:0;font-size:1.05em}
+.qa>summary:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+@media print{.qa::details-content{content-visibility:visible;display:block}.qa>summary::before{content:""}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -46,6 +56,12 @@
 <h2>Good to know</h2>
 <ul><li>A .wlmp file holds no video. The photos, clips and music it uses must still be on your PC or a drive; if they are gone, no app can rebuild the movie.</li><li>Scenes whose files cannot be found are shown as a black screen with the file name, so the timing of the rest stays the same.</li><li>Projects from the older Movie Maker for Windows XP / Vista (.mswmm) are not supported.</li><li>Fonts in titles may look slightly different from Movie Maker.</li></ul>
 <p>This app is not made by or affiliated with Microsoft. Microsoft, Windows and Windows Live are trademarks of Microsoft Corporation.</p>
+<h2>Questions before you buy</h2>
+<details class="qa" id="q1" open><summary><h3>Do I still need the original photos and videos?</h3></summary><p>Yes. A .wlmp file only stores the order, timing and text. The photos, clips and music must still be on your PC or a drive. The free version lists every file the project uses and marks the missing ones in red, so you can check before paying.</p></details>
+<details class="qa" id="q2" open><summary><h3>I moved my photos to another folder. Will it still work?</h3></summary><p>Yes. The app looks for files with the same names in nearby folders, and you can point it to a folder yourself. If you renamed the photos, choose them one by one.</p></details>
+<details class="qa" id="q3"><summary><h3>Will the video look the same as in Movie Maker?</h3></summary><p>Not in every detail. The order, timing, trims, music, titles, crossfades and photo pan and zoom are kept. Other transitions become simple cuts, moving text stands still, and color effects, speed changes and audio fades are left out.</p></details>
+<details class="qa" id="q4"><summary><h3>Do I have to buy it again for a new PC?</h3></summary><p>No. Sign in to the Microsoft Store on the new PC with the same Microsoft account you used to buy it, then install the app. <a href="https://support.microsoft.com/en-us/windows/apps/usage-rules-for-digital-goods-rules">Microsoft's rules</a> allow apps on up to 10 Windows devices per account.</p></details>
+<details class="qa" id="q5"><summary><h3>Can I get a refund?</h3></summary><p>Microsoft's <a href="https://support.microsoft.com/en-us/account-billing/get-a-refund-for-apps-and-games-purchased-from-microsoft-store-81629012-aa4f-f48b-2394-8596f415072b">store policy</a> says in-app purchases are generally not refundable unless the offer or the law says otherwise. Export the first 30 seconds with the free version and look at the result first.</p></details>
 <details><summary>All features</summary><ul><li>Convert Windows Live Movie Maker projects (.wlmp) to MP4 without Movie Maker</li><li>Lists every photo, video and music file the project uses</li><li>Finds moved files by name in nearby folders; search a folder or locate files yourself</li><li>Keeps trims, photo durations, rotation, volume, background music, titles and captions</li><li>Crossfades and photo pan and zoom are reproduced; other transitions become simple cuts (shown on screen before you export)</li><li>720p or 1080p MP4 (H.264 / AAC)</li><li>Batch export of several projects</li><li>Original files are never changed or overwritten</li><li>Works offline; nothing is uploaded</li><li>English, Japanese and Chinese (Simplified and Traditional) screens</li></ul></details>
 <div class="cta"><p>Works on Windows 10 and Windows 11. Try the free version first.</p><a class="btn" href="https://apps.microsoft.com/detail/9N52K05JVTZ7?cid=en-apps-wlmp-to-mp4--end" rel="noopener">Try it free on the Microsoft Store</a></div>
 <!--rv--><p>Tell us what you think in a review on the Microsoft Store. If something was hard to use, we want to know that too. To report a bug, please email us at the address on this page.</p><!--/rv-->
@@ -60,5 +76,12 @@ Contact: <a href="mailto:chiisanadogubako35@gmail.com">chiisanadogubako35@gmail.
 (function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
 document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){a.href=/[?&]cid=/.test(a.href)?a.href.replace(/([?&])cid=[^&]*/,"$1cid="+s):a.href+(a.href.indexOf("?")<0?"?":"&")+"cid="+s;});if(s!=="mail")document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){a.href=a.href.replace(/src%3Dmail/g,"src%3D"+s.replace(/-mail$/,"").slice(0,35)+"-mail");});}catch(e){}})();
 </script>
+<script id="fold-js">(function(){
+function go(){var t;try{t=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)))}catch(e){}
+if(!t)return;for(var d=t.closest("details");d;d=d.parentElement&&d.parentElement.closest("details"))d.open=true;t.scrollIntoView()}
+addEventListener("hashchange",go);go();
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash)go()});
+var o=[];addEventListener("beforeprint",function(){o=[].slice.call(document.querySelectorAll("details:not([open])"));o.forEach(function(d){d.open=true})});
+addEventListener("afterprint",function(){o.forEach(function(d){d.open=false});o=[]})})()</script>
 </body>
 </html>
