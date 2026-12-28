@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>過去帳をExcelで管理する無料のひな形。その年の年忌を月日の順に出せます | ちいさな道具箱</title>
-<meta name="description" content="檀家300軒、故人1,000人まで入る過去帳のExcelです。没年を入れると和暦と、その年に年忌を迎える方の一覧が出ます。書いてはいけない項目と、見せる範囲の注意も説明します。">
+<meta name="description" content="没年は「昭和53」でも「1978」でも入ります。その年に年忌を迎える方の一覧と、家ごとの一覧が出ます。檀家300軒、故人1,000人まで。登録もマクロも要りません。">
 <link rel="canonical" href="https://chiisana-dogubako.github.io/articles/kakocho-excel-template.html">
 <meta property="og:title" content="過去帳をExcelで管理する無料のひな形。その年の年忌を月日の順に出せます | ちいさな道具箱">
-<meta property="og:description" content="檀家300軒、故人1,000人まで入る過去帳のExcelです。没年を入れると和暦と、その年に年忌を迎える方の一覧が出ます。書いてはいけない項目と、見せる範囲の注意も説明します。">
+<meta property="og:description" content="没年は「昭和53」でも「1978」でも入ります。その年に年忌を迎える方の一覧と、家ごとの一覧が出ます。檀家300軒、故人1,000人まで。登録もマクロも要りません。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://chiisana-dogubako.github.io/articles/kakocho-excel-template.html">
 <link rel="stylesheet" href="../style.css">
@@ -20,23 +20,56 @@
 <nav><a href="../#apps">アプリ一覧</a><a href="../articles/">使い方の記事</a><a href="../calc/">無料の計算</a><a href="../print/">無料プリント</a><a href="../about.html">お問い合わせ</a></nav>
 </div></header>
 <main id="main" tabindex="-1"><div class="wrap">
-<p class="crumbs"><a href="../">ホーム</a> › <a href="./">使い方の記事</a></p>
+<p class="crumbs"><a href="../">ホーム</a> › <a href="./">使い方の記事</a><!--ki--> › <a href="./#tera">お寺の名簿と年回</a><!--/ki--></p>
 <h1>過去帳をExcelで管理する無料のひな形。その年の年忌を月日の順に出せます</h1>
 <p class="muted">2026-12-26 更新</p>
-<p>没年と命日を入れておくと、指定した年に年忌を迎える方が月日の順に並ぶExcelです。マクロは使っていません。</p>
-<p><a href="../downloads/kakocho-template.xlsx">過去帳のExcelをダウンロード</a></p>
-<figure><img src="img/kakocho.png" alt="過去帳のシートの記入例。没年を西暦で入れると和暦が出る" width="1200" height="289" srcset="img/kakocho-800-e9c7d7cd.webp 800w, img/kakocho-1200-e9c7d7cd.webp 1200w" sizes="(max-width:920px) calc(100vw - 40px), 840px" loading="lazy" decoding="async"></figure>
+<p>没年と命日を入れておくと、指定した年に年忌を迎える方が月日の順に並ぶExcelです。マクロは使っていません。登録も要りません。</p>
+<p><a href="../downloads/kakocho-template.xlsx" download="過去帳_ちいさな道具箱.xlsx">過去帳のExcelをダウンロード</a></p>
+<p>お寺向けの無料Excelは、ほかに8本あります。<a href="tera-excel.html">お寺向けの一覧</a>から選べます。</p>
+<figure><img src="img/kakocho.png" alt="過去帳のシートの記入例。没年を平成27や文化3のように入れると、隣に西暦が出る" loading="lazy" width="1200" height="162"></figure>
 
 <p>入る数は、檀家300軒、故人1,000人までです。年忌の一覧は1年に100人まで出ます。</p>
 <h2>入れる順番</h2>
 <p>先に「檀家」のシートへ、檀家番号と施主の名前を入れます。次に「過去帳」のシートで、同じ檀家番号を使って故人を1人1行で入れます。施主の名前は番号から自動で出ます。</p>
-<p>没年は西暦の数字で入れてください。和暦は隣に出ます。元の過去帳が和暦で書かれているときは、昭和なら1925、平成なら1988、令和なら2018を足すと西暦になります。</p>
+<p>没年は、紙の過去帳に書いてあるとおりの年号で入れられます。</p>
+<table>
+<thead>
+<tr>
+<th>入れ方</th>
+<th>隣に出るもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">昭和53</th>
+<td>西暦1978年</td>
+</tr>
+<tr>
+<th scope="row">S53</th>
+<td>西暦1978年</td>
+</tr>
+<tr>
+<th scope="row">文化3</th>
+<td>西暦1806年</td>
+</tr>
+<tr>
+<th scope="row">1978</th>
+<td>昭和53年</td>
+</tr>
+</tbody>
+</table>
+<p>年号は慶長から令和まで入っています。「昭和65」のような無い年を入れると「読めません」と出るので、打ち間違いに気づけます。漢数字は読めないので、数字に直してください。</p>
 <p>「年忌の一覧」のシートで西暦の年を入れると、案内を出す相手がそろいます。右端は、予定や連絡の書き込みに使えます。</p>
 <figure><img src="img/kakocho-nenki.png" alt="年忌の一覧の記入例。令和9年に年忌を迎える方が月日の順に並ぶ" width="1200" height="455" srcset="img/kakocho-nenki-800-34851077.webp 800w, img/kakocho-nenki-1200-34851077.webp 1200w" sizes="(max-width:920px) calc(100vw - 40px), 840px" loading="lazy" decoding="async"></figure>
 
+<h2>お参りの前に、その家の分だけ見る</h2>
+<p>「家ごとの一覧」のシートで檀家番号を入れると、その家の故人が1枚に並びます。次に来る年忌と、その年も出ます。</p>
+<figure><img src="img/kakocho-ie.png" alt="家ごとの一覧の記入例。1軒の故人2人の亡くなられた日と、次の年忌の年が並ぶ" loading="lazy" width="1200" height="202"></figure>
+
+<p>施主さんから「うちの次の法事はいつですか」と聞かれたときも、ここで答えられます。1軒に40人まで出ます。</p>
 <h2>年や日が分からない方</h2>
 <p>古い過去帳には、月日だけが残っている方もいます。分からない欄は空けたままにしてください。月日が空の方は年忌の一覧の最後に「不明」と出ます。没年が空の方は一覧に出ません。</p>
-<p>明治5年（1872年）より前の月日は旧暦です。このひな形は新暦に直さず、書いたとおりに扱います。江戸時代の年号を西暦に直すときは、<a href="kakocho-nengou-seireki.html">年号の早見表</a>をお使いください。</p>
+<p>明治5年（1872年）より前の月日は旧暦です。このひな形は新暦に直さず、書いたとおりに扱います。干支と照らして年号の読み違いを探すときは、<a href="kakocho-nengou-seireki.html">年号の早見表</a>をお使いください。</p>
 <h2>書かないほうがよい項目</h2>
 <p>過去帳は、結婚や就職のときの身元調査に使われ、差別につながった歴史があります。そのため、書く項目を定めている宗派があります。</p>
 <p><a href="https://www.jitou.jp/yomimono/kakocho/">浄土真宗本願寺派の基準を紹介したページ</a>によると、書いてよいのは法名、俗名、死亡年月日、性別、年齢、施主との続柄、施主の現住所の7つです。本籍地、国籍、死因などは書いてはならないとされています。<a href="https://www.sotozen-net.or.jp/column/20260914_1.html">曹洞宗</a>も、死因、職業、旧身分の記載を禁じています。</p>
