@@ -16,6 +16,16 @@
 <link rel="alternate" hreflang="en" href="https://chiisana-dogubako.github.io/en/apps/dvd-maker/">
 <link rel="alternate" hreflang="zh-Hans" href="https://chiisana-dogubako.github.io/zh-hans/apps/dvd-maker/">
 <link rel="alternate" hreflang="zh-Hant" href="https://chiisana-dogubako.github.io/zh-hant/apps/dvd-maker/">
+<style id="fold-faq">
+.qa{margin:0;padding:0;border:0;border-bottom:1px solid var(--line)}
+.qa>summary{cursor:pointer;padding:12px 0;display:flex;gap:10px;align-items:baseline}
+.qa>summary::-webkit-details-marker{display:none}
+.qa>summary::before{content:"＋";flex:none;color:var(--accent);font-weight:700}
+.qa[open]>summary::before{content:"−"}
+.qa>summary h3{margin:0;font-size:1.05em}
+.qa>summary:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+@media print{.qa::details-content{content-visibility:visible;display:block}.qa>summary::before{content:""}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">本文へ進む</a>
@@ -98,26 +108,16 @@
 </ol>
 <p>本番の動画が2時間を超えるときは、2枚に分けるときれいに残ります。1,000円の無制限版は、何枚作っても追加のお金はかかりません。</p>
 <h2>買う前によくある質問</h2>
-<h3>無料版で作ったDVDに、見本の文字は入りますか</h3>
-<p>入りません。合計5分までのディスクなら、無料で何枚でも作れます。買う前に、見る予定のプレーヤーで映るか確かめてください。</p>
-<h3>1枚に何時間入りますか</h3>
-<p>約4時間まで入りますが、長くなるほど画質は下がります。きれいに入るのは約2時間までです。</p>
-<h3>メニュー画面やBGMは付けられますか</h3>
-<p>付けられません。ディスクを入れると、すぐに再生が始まります。動画ごとにチャプターが付くので、リモコンの「次へ」で移れます。</p>
-<h3>海外の家族に送るDVDも作れますか</h3>
-<p>作れます。テレビの方式を、NTSC（日本・米国・カナダ・韓国・台湾など）とPAL（ヨーロッパ・オーストラリア・中国・香港など）から選べます。はじめはWindowsの地域に合わせた方式になっているので、送る相手の国の方式に変えてから作ってください。相手のプレーヤーで映るかどうかは機種によって違います。先に短いディスクを送って確かめると安心です。</p>
-<h3>DVDドライブがないパソコンでも使えますか</h3>
-<p>ディスクに書き込むには、書き込みのできるDVDドライブが必要です。ドライブがないときはISOファイルに保存しておき、ドライブのあるパソコンで書き込めます。</p>
-<h3>市販のDVDやテレビの録画をコピーできますか</h3>
-<p>できません。自分で撮った動画をディスクにするためのアプリです。</p>
-<h3>ブルーレイは作れますか</h3>
-<p>作れません。作れるのはDVDだけです。</p>
-<h3>パソコンを買い替えたら、買い直しですか</h3>
-<p>買い直しは要りません。新しいパソコンのMicrosoft Storeに、買ったときと同じMicrosoftアカウントでサインインして、アプリを入れてください。<a href="https://support.microsoft.com/en-us/windows/apps/usage-rules-for-digital-goods-rules">Microsoftの決まり（英語）</a>では、1つのアカウントで10台までのWindowsパソコンに入れられます。</p>
-<h3>買ったあとで返金してもらえますか</h3>
-<p>アプリの中での購入は、<a href="https://support.microsoft.com/ja-jp/account-billing/microsoft-store-%E3%81%8B%E3%82%89%E8%B3%BC%E5%85%A5%E3%81%97%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A8%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%89%95%E3%81%84%E6%88%BB%E3%81%97%E3%82%92%E5%8F%97%E3%81%91%E3%82%8B-81629012-aa4f-f48b-2394-8596f415072b">Microsoft Storeの決まり</a>により、原則として返金されません。短いディスクを1枚作り、お使いのプレーヤーで映るかを、先に無料版で確かめてください。</p>
-<h3>支払いはどうしますか</h3>
-<p>アプリの中の購入ボタンから、Microsoft Storeの画面で支払います。Microsoftアカウントが必要です。一度払えば、毎月の料金はかかりません。</p>
+<details class="qa" id="q1" open><summary><h3>無料版で作ったDVDに、見本の文字は入りますか</h3></summary><p>入りません。合計5分までのディスクなら、無料で何枚でも作れます。買う前に、見る予定のプレーヤーで映るか確かめてください。</p></details>
+<details class="qa" id="q2" open><summary><h3>1枚に何時間入りますか</h3></summary><p>約4時間まで入りますが、長くなるほど画質は下がります。きれいに入るのは約2時間までです。</p></details>
+<details class="qa" id="q3" open><summary><h3>メニュー画面やBGMは付けられますか</h3></summary><p>付けられません。ディスクを入れると、すぐに再生が始まります。動画ごとにチャプターが付くので、リモコンの「次へ」で移れます。</p></details>
+<details class="qa" id="q4"><summary><h3>海外の家族に送るDVDも作れますか</h3></summary><p>作れます。テレビの方式を、NTSC（日本・米国・カナダ・韓国・台湾など）とPAL（ヨーロッパ・オーストラリア・中国・香港など）から選べます。はじめはWindowsの地域に合わせた方式になっているので、送る相手の国の方式に変えてから作ってください。相手のプレーヤーで映るかどうかは機種によって違います。先に短いディスクを送って確かめると安心です。</p></details>
+<details class="qa" id="q5" open><summary><h3>DVDドライブがないパソコンでも使えますか</h3></summary><p>ディスクに書き込むには、書き込みのできるDVDドライブが必要です。ドライブがないときはISOファイルに保存しておき、ドライブのあるパソコンで書き込めます。</p></details>
+<details class="qa" id="q6" open><summary><h3>市販のDVDやテレビの録画をコピーできますか</h3></summary><p>できません。自分で撮った動画をディスクにするためのアプリです。</p></details>
+<details class="qa" id="q7" open><summary><h3>ブルーレイは作れますか</h3></summary><p>作れません。作れるのはDVDだけです。</p></details>
+<details class="qa" id="kaikae"><summary><h3>パソコンを買い替えたら、買い直しですか</h3></summary><p>買い直しは要りません。新しいパソコンのMicrosoft Storeに、買ったときと同じMicrosoftアカウントでサインインして、アプリを入れてください。<a href="https://support.microsoft.com/en-us/windows/apps/usage-rules-for-digital-goods-rules">Microsoftの決まり（英語）</a>では、1つのアカウントで10台までのWindowsパソコンに入れられます。</p></details>
+<details class="qa" id="henkin"><summary><h3>買ったあとで返金してもらえますか</h3></summary><p>アプリの中での購入は、<a href="https://support.microsoft.com/ja-jp/account-billing/microsoft-store-%E3%81%8B%E3%82%89%E8%B3%BC%E5%85%A5%E3%81%97%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A8%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%89%95%E3%81%84%E6%88%BB%E3%81%97%E3%82%92%E5%8F%97%E3%81%91%E3%82%8B-81629012-aa4f-f48b-2394-8596f415072b">Microsoft Storeの決まり</a>により、原則として返金されません。短いディスクを1枚作り、お使いのプレーヤーで映るかを、先に無料版で確かめてください。</p></details>
+<details class="qa" id="shiharai"><summary><h3>支払いはどうしますか</h3></summary><p>アプリの中の購入ボタンから、Microsoft Storeの画面で支払います。Microsoftアカウントが必要です。一度払えば、毎月の料金はかかりません。</p></details>
 <details><summary>機能の一覧</summary><ul><li>動画を並べるだけで、DVDプレーヤーで再生できるディスクを作成</li><li>入れると自動で再生（メニュー画面なし）</li><li>動画ごと・5分ごとにチャプター</li><li>1枚に入る長さに合わせて画質を自動で調整</li><li>「あと何分入ります」を表示</li><li>縦の動画・4:3の動画も黒帯で形を崩さずに</li><li>ビデオカメラ（AVCHD）のインターレース映像に対応</li><li>MP4・MOV・MTS・AVI・WMV・3GP など多くの形式に対応</li><li>ドラッグで順番を入れ替え</li><li>Windows の機能（IMAPI2）でそのまま書き込み</li><li>書き込んだあとに読み直して確認</li><li>ISOファイル・DVDフォルダ（VIDEO_TS）にも保存できる</li><li>中身のあるディスクは確認してから消す</li><li>元の動画は変更しない</li><li>インターネット接続なしで動作</li><li>無制限版は買い切り</li><li>ディスクを見る国に合わせて、NTSC と PAL を選べる</li></ul></details>
 
 <!--lb--><p><a class="btn" href="https://apps.microsoft.com/detail/9P3RF56W69MC?hl=ja-JP&amp;gl=JP&amp;cid=apps-dvd-maker--mid" rel="noopener">5分までのDVDを無料で作る（Microsoft Store）</a></p><!--/lb--><h2>使い方の記事</h2><ul><li><a href="../../articles/douga-dvd-mise-hiyou.html">スマホの動画をDVDにする費用。カメラのキタムラ、ネットの店、自分で焼く場合を比べる</a></li><li><a href="../../articles/dvd-sakusei-soft-hikaku.html">買い切りのDVD作成ソフト比較。「動画×DVD×メーカー 3」の販売終了後に選べるもの</a></li><li><a href="../../articles/dvd-jacket-template.html">DVDケースのジャケットのテンプレート（無料）。WordとPDF、背幅14mmと7mm</a></li><li><a href="../../articles/dvd-drive-nai-yakikata.html">DVDドライブのないパソコンでDVDを焼く方法。外付けドライブ、ISOファイル、お店に頼む場合の違い</a></li><li><a href="../../articles/dvd-nanpun-hairu.html">DVD1枚に動画は何分入る？ 時間と画質の早見表、入りきらないときの分け方</a></li><li><a href="../../articles/dvd-tv-saisei-dekinai.html">焼いたDVDがテレビで見られない。ディスクを調べて原因を見分ける方法と、焼き直し方</a></li><li><a href="../../articles/smartphone-video-to-dvd.html">スマホの動画をDVDにして、テレビのDVDプレーヤーで見る方法（Windows）</a></li></ul>
@@ -136,5 +136,12 @@
 (function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
 document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){a.href=a.href.replace(/([?&])cid=[^&]*/,"$1cid="+s);});if(s!=="mail")document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){a.href=a.href.replace(/src%3Dmail/g,"src%3D"+s.replace(/-mail$/,"").slice(0,35)+"-mail");});}catch(e){}})();
 </script>
+<script id="fold-js">(function(){
+function go(){var t;try{t=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)))}catch(e){}
+if(!t)return;for(var d=t.closest("details");d;d=d.parentElement&&d.parentElement.closest("details"))d.open=true;t.scrollIntoView()}
+addEventListener("hashchange",go);go();
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash)go()});
+var o=[];addEventListener("beforeprint",function(){o=[].slice.call(document.querySelectorAll("details:not([open])"));o.forEach(function(d){d.open=true})});
+addEventListener("afterprint",function(){o.forEach(function(d){d.open=false});o=[]})})()</script>
 </body>
 </html>

@@ -16,6 +16,16 @@
 <link rel="alternate" hreflang="en" href="https://chiisana-dogubako.github.io/en/apps/photo-shrink/">
 <link rel="alternate" hreflang="zh-Hans" href="https://chiisana-dogubako.github.io/zh-hans/apps/photo-shrink/">
 <link rel="alternate" hreflang="zh-Hant" href="https://chiisana-dogubako.github.io/zh-hant/apps/photo-shrink/">
+<style id="fold-faq">
+.qa{margin:0;padding:0;border:0;border-bottom:1px solid var(--line)}
+.qa>summary{cursor:pointer;padding:12px 0;display:flex;gap:10px;align-items:baseline}
+.qa>summary::-webkit-details-marker{display:none}
+.qa>summary::before{content:"＋";flex:none;color:var(--accent);font-weight:700}
+.qa[open]>summary::before{content:"−"}
+.qa>summary h3{margin:0;font-size:1.05em}
+.qa>summary:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+@media print{.qa::details-content{content-visibility:visible;display:block}.qa>summary::before{content:""}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">本文へ進む</a>
@@ -88,24 +98,15 @@
 </ul>
 <p>240円の無制限版が役に立つのは、旅行や行事の写真を、何十枚もまとめて縮めたいときです。まず10枚で試し、できた写真の大きさと見え方を確かめてください。</p>
 <h2>買う前によくある質問</h2>
-<h3>元の写真も小さくなってしまいませんか</h3>
-<p>なりません。元の写真には手を付けず、同じ場所の「縮小済み」フォルダに、小さくした写真を別に作ります。</p>
-<h3>無料版は10枚で終わりですか</h3>
-<p>1回に10枚までなので、10枚ずつ分ければ、続けて何度でも使えます。フォルダごと一度に済ませたい方のための無制限版です。</p>
-<h3>どのくらいの大きさになりますか</h3>
-<p>使いみちを3つから選びます。長いほうの辺が、メール・LINE用は1,280、SNS・ブログ用は1,920、印刷・保存用は2,560ピクセルまで小さくなります。もともとそれより小さい写真は、大きさを変えません。</p>
-<h3>「何KB以下に」と決めて縮められますか</h3>
-<p>できません。「500KB以下」のような決まりがある応募や申請では、できあがった写真の容量を確かめてください。</p>
-<h3>撮った日付や場所の記録は残りますか</h3>
-<p>残りません。撮った日付、カメラやスマホの機種、場所の記録を、できあがる写真から外します。縮める必要のなかった小さい写真も同じです（1.1.9.0から）。日付の順に整理しておきたい写真は、元のほうを残してください。元の写真の記録はそのままです。</p>
-<h3>iPhoneの写真（HEIC）も使えますか</h3>
-<p>Windowsに「HEIF画像拡張機能」が入っていれば使えます。できあがりはJPEGになるので、送った相手もそのまま開けます。</p>
-<h3>パソコンを買い替えたら、買い直しですか</h3>
-<p>買い直しは要りません。新しいパソコンのMicrosoft Storeに、買ったときと同じMicrosoftアカウントでサインインして、アプリを入れてください。<a href="https://support.microsoft.com/en-us/windows/apps/usage-rules-for-digital-goods-rules">Microsoftの決まり（英語）</a>では、1つのアカウントで10台までのWindowsパソコンに入れられます。</p>
-<h3>買ったあとで返金してもらえますか</h3>
-<p>アプリの中での購入は、<a href="https://support.microsoft.com/ja-jp/account-billing/microsoft-store-%E3%81%8B%E3%82%89%E8%B3%BC%E5%85%A5%E3%81%97%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A8%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%89%95%E3%81%84%E6%88%BB%E3%81%97%E3%82%92%E5%8F%97%E3%81%91%E3%82%8B-81629012-aa4f-f48b-2394-8596f415072b">Microsoft Storeの決まり</a>により、原則として返金されません。10枚までの写真で、できあがりを、先に無料版で確かめてください。</p>
-<h3>支払いはどうしますか</h3>
-<p>アプリの中の購入ボタンから、Microsoft Storeの画面で支払います。Microsoftアカウントが必要です。一度払えば、毎月の料金はかかりません。</p>
+<details class="qa" id="q1" open><summary><h3>元の写真も小さくなってしまいませんか</h3></summary><p>なりません。元の写真には手を付けず、同じ場所の「縮小済み」フォルダに、小さくした写真を別に作ります。</p></details>
+<details class="qa" id="q2" open><summary><h3>無料版は10枚で終わりですか</h3></summary><p>1回に10枚までなので、10枚ずつ分ければ、続けて何度でも使えます。フォルダごと一度に済ませたい方のための無制限版です。</p></details>
+<details class="qa" id="q3"><summary><h3>どのくらいの大きさになりますか</h3></summary><p>使いみちを3つから選びます。長いほうの辺が、メール・LINE用は1,280、SNS・ブログ用は1,920、印刷・保存用は2,560ピクセルまで小さくなります。もともとそれより小さい写真は、大きさを変えません。</p></details>
+<details class="qa" id="q4" open><summary><h3>「何KB以下に」と決めて縮められますか</h3></summary><p>できません。「500KB以下」のような決まりがある応募や申請では、できあがった写真の容量を確かめてください。</p></details>
+<details class="qa" id="q5" open><summary><h3>撮った日付や場所の記録は残りますか</h3></summary><p>残りません。撮った日付、カメラやスマホの機種、場所の記録を、できあがる写真から外します。縮める必要のなかった小さい写真も同じです（1.1.9.0から）。日付の順に整理しておきたい写真は、元のほうを残してください。元の写真の記録はそのままです。</p></details>
+<details class="qa" id="q6" open><summary><h3>iPhoneの写真（HEIC）も使えますか</h3></summary><p>Windowsに「HEIF画像拡張機能」が入っていれば使えます。できあがりはJPEGになるので、送った相手もそのまま開けます。</p></details>
+<details class="qa" id="kaikae"><summary><h3>パソコンを買い替えたら、買い直しですか</h3></summary><p>買い直しは要りません。新しいパソコンのMicrosoft Storeに、買ったときと同じMicrosoftアカウントでサインインして、アプリを入れてください。<a href="https://support.microsoft.com/en-us/windows/apps/usage-rules-for-digital-goods-rules">Microsoftの決まり（英語）</a>では、1つのアカウントで10台までのWindowsパソコンに入れられます。</p></details>
+<details class="qa" id="henkin"><summary><h3>買ったあとで返金してもらえますか</h3></summary><p>アプリの中での購入は、<a href="https://support.microsoft.com/ja-jp/account-billing/microsoft-store-%E3%81%8B%E3%82%89%E8%B3%BC%E5%85%A5%E3%81%97%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A8%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%89%95%E3%81%84%E6%88%BB%E3%81%97%E3%82%92%E5%8F%97%E3%81%91%E3%82%8B-81629012-aa4f-f48b-2394-8596f415072b">Microsoft Storeの決まり</a>により、原則として返金されません。10枚までの写真で、できあがりを、先に無料版で確かめてください。</p></details>
+<details class="qa" id="shiharai"><summary><h3>支払いはどうしますか</h3></summary><p>アプリの中の購入ボタンから、Microsoft Storeの画面で支払います。Microsoftアカウントが必要です。一度払えば、毎月の料金はかかりません。</p></details>
 <details><summary>機能の一覧</summary><ul><li>ドラッグするだけで写真をまとめて縮小</li><li>使いみちを3つから選ぶだけ（メール・LINE用、SNS・ブログ用、印刷・保存用）</li><li>フォルダごとまとめて処理（サブフォルダも対象）</li><li>元の写真は変更せず、別フォルダに保存</li><li>スマホ写真の向きを自動で補正</li><li>インターネット接続なしで動作</li></ul></details>
 
 <!--lb--><p><a class="btn" href="https://apps.microsoft.com/detail/9P9RDBXX4NQH?hl=ja-JP&amp;gl=JP&amp;cid=apps-photo-shrink--mid" rel="noopener">10枚まで無料で縮小する（Microsoft Store）</a></p><!--/lb--><h2>使い方の記事</h2><ul><li><a href="../../articles/shashin-shukusho-soft-hikaku.html">写真をまとめて縮小するソフトの比較。PowerToys、縮小革命、かんたん写真縮小はどれが合うか</a></li><li><a href="../../articles/shashin-daishi-template.html">写真を貼る台紙のテンプレート（無料のPDFとExcel）。L判とはがき大、A4に2枚</a></li><li><a href="../../articles/iphone-heic-jpeg-windows.html">iPhoneの写真（HEIC）がパソコンで開けない、送れないとき。JPEGにまとめて直す方法</a></li><li><a href="../../articles/shrink-photos-for-email.html">写真の容量を小さくして、メールやLINEで送る方法（Windows・まとめて一括）</a></li></ul>
@@ -124,5 +125,12 @@
 (function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
 document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){a.href=a.href.replace(/([?&])cid=[^&]*/,"$1cid="+s);});if(s!=="mail")document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){a.href=a.href.replace(/src%3Dmail/g,"src%3D"+s.replace(/-mail$/,"").slice(0,35)+"-mail");});}catch(e){}})();
 </script>
+<script id="fold-js">(function(){
+function go(){var t;try{t=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)))}catch(e){}
+if(!t)return;for(var d=t.closest("details");d;d=d.parentElement&&d.parentElement.closest("details"))d.open=true;t.scrollIntoView()}
+addEventListener("hashchange",go);go();
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash)go()});
+var o=[];addEventListener("beforeprint",function(){o=[].slice.call(document.querySelectorAll("details:not([open])"));o.forEach(function(d){d.open=true})});
+addEventListener("afterprint",function(){o.forEach(function(d){d.open=false});o=[]})})()</script>
 </body>
 </html>

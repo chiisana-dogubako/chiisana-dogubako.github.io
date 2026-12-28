@@ -16,6 +16,16 @@
 <link rel="alternate" hreflang="en" href="https://chiisana-dogubako.github.io/en/apps/wlmp-to-mp4/">
 <link rel="alternate" hreflang="zh-Hans" href="https://chiisana-dogubako.github.io/zh-hans/apps/wlmp-to-mp4/">
 <link rel="alternate" hreflang="zh-Hant" href="https://chiisana-dogubako.github.io/zh-hant/apps/wlmp-to-mp4/">
+<style id="fold-faq">
+.qa{margin:0;padding:0;border:0;border-bottom:1px solid var(--line)}
+.qa>summary{cursor:pointer;padding:12px 0;display:flex;gap:10px;align-items:baseline}
+.qa>summary::-webkit-details-marker{display:none}
+.qa>summary::before{content:"＋";flex:none;color:var(--accent);font-weight:700}
+.qa[open]>summary::before{content:"−"}
+.qa>summary h3{margin:0;font-size:1.05em}
+.qa>summary:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+@media print{.qa::details-content{content-visibility:visible;display:block}.qa>summary::before{content:""}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">本文へ進む</a>
@@ -65,22 +75,14 @@
 </ol>
 <p>ここまでで問題がなければ、続きを書き出すときだけ無制限版が要ります。</p>
 <h2>買う前によくある質問</h2>
-<h3>写真や動画を別のフォルダに移していても、作れますか</h3>
-<p>作れます。近くのフォルダから同じ名前のファイルをさがします。見つからないときは、フォルダかファイルを自分で選べます。名前を変えた写真は、1つずつ選んでください。</p>
-<h3>見つからない写真があると、動画は作れませんか</h3>
-<p>作れます。その場面は、ファイル名を書いた黒い画面になります。ほかの場面の長さと、曲の位置は変わりません。</p>
-<h3>元と同じ仕上がりになりますか</h3>
-<p>並び順、長さ、切り取り、音量、曲、文字、クロスフェード、写真のパンとズームは引き継ぎます。モザイクや帯のような切り替えは、すぐ次の場面に変わる形になります。色の効果、速さの変更、音のフェードは付きません。動く文字は止まった文字になります。</p>
-<h3>元のファイルは変わりませんか</h3>
-<p>変わりません。.wlmpも、写真も、曲も、読むだけです。できた動画は、新しいMP4として保存します。</p>
-<h3>市販の曲を入れた動画も作れますか</h3>
-<p>曲のファイルが残っていて、Windowsで再生できるものなら使えます。買った曲や配信の曲を入れた動画をネットに出すと、権利の問題になることがあります。家で見る分だけにしてください。</p>
-<h3>パソコンを買い替えたら、買い直しですか</h3>
-<p>買い直しは要りません。新しいパソコンのMicrosoft Storeに、買ったときと同じMicrosoftアカウントでサインインして、アプリを入れてください。<a href="https://support.microsoft.com/en-us/windows/apps/usage-rules-for-digital-goods-rules">Microsoftの決まり（英語）</a>では、1つのアカウントで10台までのWindowsパソコンに入れられます。</p>
-<h3>買ったあとで返金してもらえますか</h3>
-<p>アプリの中での購入は、<a href="https://support.microsoft.com/ja-jp/account-billing/microsoft-store-%E3%81%8B%E3%82%89%E8%B3%BC%E5%85%A5%E3%81%97%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A8%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%89%95%E3%81%84%E6%88%BB%E3%81%97%E3%82%92%E5%8F%97%E3%81%91%E3%82%8B-81629012-aa4f-f48b-2394-8596f415072b">Microsoft Storeの決まり</a>により、原則として返金されません。先に無料版で、先頭の30秒の仕上がりを確かめてください。</p>
-<h3>支払いはどうしますか</h3>
-<p>アプリの中の購入ボタンから、Microsoft Storeの画面で支払います。値段は、その画面に出ます。一度払えば、毎月の料金はかかりません。</p>
+<details class="qa" id="q1" open><summary><h3>写真や動画を別のフォルダに移していても、作れますか</h3></summary><p>作れます。近くのフォルダから同じ名前のファイルをさがします。見つからないときは、フォルダかファイルを自分で選べます。名前を変えた写真は、1つずつ選んでください。</p></details>
+<details class="qa" id="q2" open><summary><h3>見つからない写真があると、動画は作れませんか</h3></summary><p>作れます。その場面は、ファイル名を書いた黒い画面になります。ほかの場面の長さと、曲の位置は変わりません。</p></details>
+<details class="qa" id="q3" open><summary><h3>元と同じ仕上がりになりますか</h3></summary><p>並び順、長さ、切り取り、音量、曲、文字、クロスフェード、写真のパンとズームは引き継ぎます。モザイクや帯のような切り替えは、すぐ次の場面に変わる形になります。色の効果、速さの変更、音のフェードは付きません。動く文字は止まった文字になります。</p></details>
+<details class="qa" id="q4"><summary><h3>元のファイルは変わりませんか</h3></summary><p>変わりません。.wlmpも、写真も、曲も、読むだけです。できた動画は、新しいMP4として保存します。</p></details>
+<details class="qa" id="q5"><summary><h3>市販の曲を入れた動画も作れますか</h3></summary><p>曲のファイルが残っていて、Windowsで再生できるものなら使えます。買った曲や配信の曲を入れた動画をネットに出すと、権利の問題になることがあります。家で見る分だけにしてください。</p></details>
+<details class="qa" id="kaikae"><summary><h3>パソコンを買い替えたら、買い直しですか</h3></summary><p>買い直しは要りません。新しいパソコンのMicrosoft Storeに、買ったときと同じMicrosoftアカウントでサインインして、アプリを入れてください。<a href="https://support.microsoft.com/en-us/windows/apps/usage-rules-for-digital-goods-rules">Microsoftの決まり（英語）</a>では、1つのアカウントで10台までのWindowsパソコンに入れられます。</p></details>
+<details class="qa" id="henkin"><summary><h3>買ったあとで返金してもらえますか</h3></summary><p>アプリの中での購入は、<a href="https://support.microsoft.com/ja-jp/account-billing/microsoft-store-%E3%81%8B%E3%82%89%E8%B3%BC%E5%85%A5%E3%81%97%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A8%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%89%95%E3%81%84%E6%88%BB%E3%81%97%E3%82%92%E5%8F%97%E3%81%91%E3%82%8B-81629012-aa4f-f48b-2394-8596f415072b">Microsoft Storeの決まり</a>により、原則として返金されません。先に無料版で、先頭の30秒の仕上がりを確かめてください。</p></details>
+<details class="qa" id="shiharai"><summary><h3>支払いはどうしますか</h3></summary><p>アプリの中の購入ボタンから、Microsoft Storeの画面で支払います。値段は、その画面に出ます。一度払えば、毎月の料金はかかりません。</p></details>
 <details><summary>機能の一覧</summary><ul><li>ムービーメーカーがなくても .wlmp を MP4 に変換</li><li>プロジェクトが使う写真・動画・音楽をすべて一覧表示</li><li>移動したファイルを近くのフォルダから名前でさがす。フォルダ指定・手動指定も可</li><li>切り取り・写真の長さ・回転・音量・BGM・タイトル・キャプションを引き継ぐ</li><li>クロスフェードと写真のパン・ズームを再現。ほかの切り替え効果はカットに置き換え（書き出す前に画面でお知らせ）</li><li>720p / 1080p の MP4（H.264 / AAC）</li><li>複数のプロジェクトをまとめて書き出し</li><li>元のファイルは変更せず、既存のファイルも上書きしない</li><li>ネット接続不要、ファイルを外部に送らない</li><li>日本語・英語・中国語（簡体字・繁体字）の画面</li></ul></details>
 
 <!--lb--><p><a class="btn" href="https://apps.microsoft.com/detail/9N52K05JVTZ7?hl=ja-JP&amp;gl=JP&amp;cid=apps-wlmp-to-mp4--mid" rel="noopener">最初の30秒を無料で変換する（Microsoft Store）</a></p><!--/lb--><h2>使い方の記事</h2><ul><li><a href="../../articles/wlmp-mp4-henkan.html">ムービーメーカーの.wlmpをMP4にする方法。Windows 11で開けないときに確かめること</a></li></ul>
@@ -98,5 +100,12 @@
 (function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
 document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){a.href=a.href.replace(/([?&])cid=[^&]*/,"$1cid="+s);});if(s!=="mail")document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){a.href=a.href.replace(/src%3Dmail/g,"src%3D"+s.replace(/-mail$/,"").slice(0,35)+"-mail");});}catch(e){}})();
 </script>
+<script id="fold-js">(function(){
+function go(){var t;try{t=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)))}catch(e){}
+if(!t)return;for(var d=t.closest("details");d;d=d.parentElement&&d.parentElement.closest("details"))d.open=true;t.scrollIntoView()}
+addEventListener("hashchange",go);go();
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash)go()});
+var o=[];addEventListener("beforeprint",function(){o=[].slice.call(document.querySelectorAll("details:not([open])"));o.forEach(function(d){d.open=true})});
+addEventListener("afterprint",function(){o.forEach(function(d){d.open=false});o=[]})})()</script>
 </body>
 </html>

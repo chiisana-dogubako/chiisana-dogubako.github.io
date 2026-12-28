@@ -16,6 +16,16 @@
 <link rel="alternate" hreflang="en" href="https://chiisana-dogubako.github.io/en/apps/old-video/">
 <link rel="alternate" hreflang="zh-Hans" href="https://chiisana-dogubako.github.io/zh-hans/apps/old-video/">
 <link rel="alternate" hreflang="zh-Hant" href="https://chiisana-dogubako.github.io/zh-hant/apps/old-video/">
+<style id="fold-faq">
+.qa{margin:0;padding:0;border:0;border-bottom:1px solid var(--line)}
+.qa>summary{cursor:pointer;padding:12px 0;display:flex;gap:10px;align-items:baseline}
+.qa>summary::-webkit-details-marker{display:none}
+.qa>summary::before{content:"＋";flex:none;color:var(--accent);font-weight:700}
+.qa[open]>summary::before{content:"−"}
+.qa>summary h3{margin:0;font-size:1.05em}
+.qa>summary:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+@media print{.qa::details-content{content-visibility:visible;display:block}.qa>summary::before{content:""}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">本文へ進む</a>
@@ -96,26 +106,16 @@
 </ol>
 <p>3本とも問題がなく、ほかにも動画が残っているときに、1,000円の無制限版にします。長い動画を選んでも、無料版の仕上がりは同じです。</p>
 <h2>買う前によくある質問</h2>
-<h3>無料版で変換した動画に、見本の文字は入りますか</h3>
-<p>入りません。最初の3本は、無制限版と同じ仕上がりで変換できます。長さの制限もありません。変換する動画は✓で選べるので、いちばん直したい動画で試してください。</p>
-<h3>どんな動画を変換できますか</h3>
-<p>ビデオカメラのMTS、M2TS、MOD、TOD、DVDのVOB、ガラケーの3GP、3G2、昔のデジカメのAVIやMOVなどです。自分で撮った動画が対象で、市販やレンタルのDVDは変換できません。</p>
-<h3>元の動画は消えたり変わったりしませんか</h3>
-<p>変わりません。できた動画は「ビデオ」フォルダの「スマホで見られる動画」に、別のファイルとして保存します。</p>
-<h3>画質は落ちますか</h3>
-<p>作り直すので少しだけ落ちます。普通に見て気になるほどではありませんが、元の動画も残しておいてください。</p>
-<h3>いらない場面を切ったり、つないだりできますか</h3>
-<p>できません。DVDの中で細切れになったファイルだけは、自動で1本につなぎます。</p>
-<h3>横長で撮った動画が、細くつぶれることはありませんか</h3>
-<p>ビデオカメラの.MODファイルでは、起きることがあります。横長で撮ったという記録が別の.MOIファイルにだけ入っている場合で、このアプリは.MOIを読みません。形を手で直す欄もありません。.MODをお持ちの方は、横長で撮った動画を無料の3本に入れて確かめてください。つぶれるときは、形を自分で決められる<a href="../../articles/mod-tod-video-mp4.html">HandBrakeで直す方法</a>があります。</p>
-<h3>ビデオテープの映像も変換できますか</h3>
-<p>テープからは取り込めません。すでにパソコンに入っている動画ファイルが対象です。</p>
-<h3>パソコンを買い替えたら、買い直しですか</h3>
-<p>買い直しは要りません。新しいパソコンのMicrosoft Storeに、買ったときと同じMicrosoftアカウントでサインインして、アプリを入れてください。<a href="https://support.microsoft.com/en-us/windows/apps/usage-rules-for-digital-goods-rules">Microsoftの決まり（英語）</a>では、1つのアカウントで10台までのWindowsパソコンに入れられます。</p>
-<h3>買ったあとで返金してもらえますか</h3>
-<p>アプリの中での購入は、<a href="https://support.microsoft.com/ja-jp/account-billing/microsoft-store-%E3%81%8B%E3%82%89%E8%B3%BC%E5%85%A5%E3%81%97%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A8%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%89%95%E3%81%84%E6%88%BB%E3%81%97%E3%82%92%E5%8F%97%E3%81%91%E3%82%8B-81629012-aa4f-f48b-2394-8596f415072b">Microsoft Storeの決まり</a>により、原則として返金されません。3本を変換して、音と映りを、先に無料版で確かめてください。</p>
-<h3>支払いはどうしますか</h3>
-<p>アプリの中の購入ボタンから、Microsoft Storeの画面で支払います。Microsoftアカウントが必要です。一度払えば、毎月の料金はかかりません。</p>
+<details class="qa" id="q1" open><summary><h3>無料版で変換した動画に、見本の文字は入りますか</h3></summary><p>入りません。最初の3本は、無制限版と同じ仕上がりで変換できます。長さの制限もありません。変換する動画は✓で選べるので、いちばん直したい動画で試してください。</p></details>
+<details class="qa" id="q2" open><summary><h3>どんな動画を変換できますか</h3></summary><p>ビデオカメラのMTS、M2TS、MOD、TOD、DVDのVOB、ガラケーの3GP、3G2、昔のデジカメのAVIやMOVなどです。自分で撮った動画が対象で、市販やレンタルのDVDは変換できません。</p></details>
+<details class="qa" id="q3"><summary><h3>元の動画は消えたり変わったりしませんか</h3></summary><p>変わりません。できた動画は「ビデオ」フォルダの「スマホで見られる動画」に、別のファイルとして保存します。</p></details>
+<details class="qa" id="q4"><summary><h3>画質は落ちますか</h3></summary><p>作り直すので少しだけ落ちます。普通に見て気になるほどではありませんが、元の動画も残しておいてください。</p></details>
+<details class="qa" id="q5" open><summary><h3>いらない場面を切ったり、つないだりできますか</h3></summary><p>できません。DVDの中で細切れになったファイルだけは、自動で1本につなぎます。</p></details>
+<details class="qa" id="q6" open><summary><h3>横長で撮った動画が、細くつぶれることはありませんか</h3></summary><p>ビデオカメラの.MODファイルでは、起きることがあります。横長で撮ったという記録が別の.MOIファイルにだけ入っている場合で、このアプリは.MOIを読みません。形を手で直す欄もありません。.MODをお持ちの方は、横長で撮った動画を無料の3本に入れて確かめてください。つぶれるときは、形を自分で決められる<a href="../../articles/mod-tod-video-mp4.html">HandBrakeで直す方法</a>があります。</p></details>
+<details class="qa" id="q7" open><summary><h3>ビデオテープの映像も変換できますか</h3></summary><p>テープからは取り込めません。すでにパソコンに入っている動画ファイルが対象です。</p></details>
+<details class="qa" id="kaikae"><summary><h3>パソコンを買い替えたら、買い直しですか</h3></summary><p>買い直しは要りません。新しいパソコンのMicrosoft Storeに、買ったときと同じMicrosoftアカウントでサインインして、アプリを入れてください。<a href="https://support.microsoft.com/en-us/windows/apps/usage-rules-for-digital-goods-rules">Microsoftの決まり（英語）</a>では、1つのアカウントで10台までのWindowsパソコンに入れられます。</p></details>
+<details class="qa" id="henkin"><summary><h3>買ったあとで返金してもらえますか</h3></summary><p>アプリの中での購入は、<a href="https://support.microsoft.com/ja-jp/account-billing/microsoft-store-%E3%81%8B%E3%82%89%E8%B3%BC%E5%85%A5%E3%81%97%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A8%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%89%95%E3%81%84%E6%88%BB%E3%81%97%E3%82%92%E5%8F%97%E3%81%91%E3%82%8B-81629012-aa4f-f48b-2394-8596f415072b">Microsoft Storeの決まり</a>により、原則として返金されません。3本を変換して、音と映りを、先に無料版で確かめてください。</p></details>
+<details class="qa" id="shiharai"><summary><h3>支払いはどうしますか</h3></summary><p>アプリの中の購入ボタンから、Microsoft Storeの画面で支払います。Microsoftアカウントが必要です。一度払えば、毎月の料金はかかりません。</p></details>
 <details><summary>機能の一覧</summary><ul><li>古い動画をスマホ・パソコン・テレビで見られるMP4に変換</li><li>新しいWindowsで音が出ないビデオカメラ・DVDの動画に対応（ドルビー音声）</li><li>ガラケーの動画（3GP/3G2）の音声も変換</li><li>動画ごとに「なぜ見られないのか」をやさしい言葉で表示</li><li>SDカードやDVDのフォルダごとドラッグできる</li><li>DVDの細切れのファイルを1本につなぐ</li><li>撮った日付をファイル名とファイルの日付に入れる</li><li>古い順に並べて表示</li><li>横縞（インターレース）を自動で取る</li><li>横長の画面の比率を自動で直す</li><li>元の動画は変更しない・上書きしない</li><li>インターネット接続なしで動作</li></ul></details>
 
 <!--lb--><p><a class="btn" href="https://apps.microsoft.com/detail/9PP743ZZLXG9?hl=ja-JP&amp;gl=JP&amp;cid=apps-old-video--mid" rel="noopener">3本まで無料で変換する（Microsoft Store）</a></p><!--/lb--><h2>使い方の記事</h2><ul><li><a href="../../articles/video-henkan-soft-hikaku.html">ビデオカメラの動画（MTS）をMP4にするソフト比較。無料と買い切りの5つ</a></li><li><a href="../../articles/videotape-seiri-list-excel.html">ビデオテープの整理表（無料のExcelとPDF）。何本あって、どれから残すかを決める</a></li><li><a href="../../articles/dvd-video-ts-vob-mp4.html">DVDの動画をスマホで見られるようにする方法。VIDEO_TSとVOBをMP4に直す手順と、できないディスク</a></li><li><a href="../../articles/garake-douga-3gp-mirenai.html">ガラケーで撮った動画（3GP・3G2）がパソコンやスマホで見られないときの直し方</a></li><li><a href="../../articles/mod-tod-video-mp4.html">ビデオカメラの.MOD・.TODファイルが開けない。Everioなどの動画をMP4にする方法と、横につぶれるときの直し方</a></li><li><a href="../../articles/videocamera-no-sound.html">ビデオカメラの動画（MTS）の音が出ないときの直し方。Windows 11で映像だけ出る理由</a></li></ul>
@@ -134,5 +134,12 @@
 (function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
 document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){a.href=a.href.replace(/([?&])cid=[^&]*/,"$1cid="+s);});if(s!=="mail")document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){a.href=a.href.replace(/src%3Dmail/g,"src%3D"+s.replace(/-mail$/,"").slice(0,35)+"-mail");});}catch(e){}})();
 </script>
+<script id="fold-js">(function(){
+function go(){var t;try{t=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)))}catch(e){}
+if(!t)return;for(var d=t.closest("details");d;d=d.parentElement&&d.parentElement.closest("details"))d.open=true;t.scrollIntoView()}
+addEventListener("hashchange",go);go();
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash)go()});
+var o=[];addEventListener("beforeprint",function(){o=[].slice.call(document.querySelectorAll("details:not([open])"));o.forEach(function(d){d.open=true})});
+addEventListener("afterprint",function(){o.forEach(function(d){d.open=false});o=[]})})()</script>
 </body>
 </html>

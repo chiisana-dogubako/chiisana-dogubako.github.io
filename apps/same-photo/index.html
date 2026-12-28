@@ -16,6 +16,16 @@
 <link rel="alternate" hreflang="en" href="https://chiisana-dogubako.github.io/en/apps/same-photo/">
 <link rel="alternate" hreflang="zh-Hans" href="https://chiisana-dogubako.github.io/zh-hans/apps/same-photo/">
 <link rel="alternate" hreflang="zh-Hant" href="https://chiisana-dogubako.github.io/zh-hant/apps/same-photo/">
+<style id="fold-faq">
+.qa{margin:0;padding:0;border:0;border-bottom:1px solid var(--line)}
+.qa>summary{cursor:pointer;padding:12px 0;display:flex;gap:10px;align-items:baseline}
+.qa>summary::-webkit-details-marker{display:none}
+.qa>summary::before{content:"＋";flex:none;color:var(--accent);font-weight:700}
+.qa[open]>summary::before{content:"−"}
+.qa>summary h3{margin:0;font-size:1.05em}
+.qa>summary:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+@media print{.qa::details-content{content-visibility:visible;display:block}.qa>summary::before{content:""}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">本文へ進む</a>
@@ -98,24 +108,15 @@
 </ol>
 <p>片づけたい写真が31枚以上あるときに、480円の無制限版にします。</p>
 <h2>買う前によくある質問</h2>
-<h3>「片づける」を押すと、写真は消えますか</h3>
-<p>消えません。同じ場所の「同じ写真さがしで片づけた写真」というフォルダへ移すだけです。「元に戻す」を押すと、元の場所に戻ります。</p>
-<h3>移すだけなら、空き容量は増えないのではありませんか</h3>
-<p>そのとおりで、移しただけでは増えません。中身を確かめて要らなければ、そのフォルダをごみ箱に入れて、ごみ箱を空にしてください。そのときに容量が空きます。</p>
-<h3>無料でどこまで使えますか</h3>
-<p>さがすのと見るのは、何度でも無料です。片づけは合計30枚まで無料で、31枚目からは480円の無制限版が必要です。</p>
-<h3>似ているだけの別の写真まで片づけてしまいませんか</h3>
-<p>そっくりな写真には、最初は✓が付いていません。並べて見くらべて、ご自分で選んだものだけを片づけます。</p>
-<h3>iPhoneの写真（HEIC）もさがせますか</h3>
-<p>まったく同じ写真なら、そのままさがせます。大きさ違いなどのそっくりな写真もさがすには、Windowsに「HEIF画像拡張機能」が入っている必要があります。</p>
-<h3>外付けのディスクやUSBメモリの写真もさがせますか</h3>
-<p>さがせます。さがす場所に、そのフォルダを追加してください。スマホの中の写真は、先にパソコンへ取り込む必要があります。</p>
-<h3>パソコンを買い替えたら、買い直しですか</h3>
-<p>買い直しは要りません。新しいパソコンのMicrosoft Storeに、買ったときと同じMicrosoftアカウントでサインインして、アプリを入れてください。<a href="https://support.microsoft.com/en-us/windows/apps/usage-rules-for-digital-goods-rules">Microsoftの決まり（英語）</a>では、1つのアカウントで10台までのWindowsパソコンに入れられます。</p>
-<h3>買ったあとで返金してもらえますか</h3>
-<p>アプリの中での購入は、<a href="https://support.microsoft.com/ja-jp/account-billing/microsoft-store-%E3%81%8B%E3%82%89%E8%B3%BC%E5%85%A5%E3%81%97%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A8%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%89%95%E3%81%84%E6%88%BB%E3%81%97%E3%82%92%E5%8F%97%E3%81%91%E3%82%8B-81629012-aa4f-f48b-2394-8596f415072b">Microsoft Storeの決まり</a>により、原則として返金されません。同じ写真が何枚見つかるかを、先に無料版で確かめてください。</p>
-<h3>支払いはどうしますか</h3>
-<p>アプリの中の購入ボタンから、Microsoft Storeの画面で支払います。Microsoftアカウントが必要です。一度払えば、毎月の料金はかかりません。</p>
+<details class="qa" id="q1" open><summary><h3>「片づける」を押すと、写真は消えますか</h3></summary><p>消えません。同じ場所の「同じ写真さがしで片づけた写真」というフォルダへ移すだけです。「元に戻す」を押すと、元の場所に戻ります。</p></details>
+<details class="qa" id="q2" open><summary><h3>移すだけなら、空き容量は増えないのではありませんか</h3></summary><p>そのとおりで、移しただけでは増えません。中身を確かめて要らなければ、そのフォルダをごみ箱に入れて、ごみ箱を空にしてください。そのときに容量が空きます。</p></details>
+<details class="qa" id="q3" open><summary><h3>無料でどこまで使えますか</h3></summary><p>さがすのと見るのは、何度でも無料です。片づけは合計30枚まで無料で、31枚目からは480円の無制限版が必要です。</p></details>
+<details class="qa" id="q4"><summary><h3>似ているだけの別の写真まで片づけてしまいませんか</h3></summary><p>そっくりな写真には、最初は✓が付いていません。並べて見くらべて、ご自分で選んだものだけを片づけます。</p></details>
+<details class="qa" id="q5" open><summary><h3>iPhoneの写真（HEIC）もさがせますか</h3></summary><p>まったく同じ写真なら、そのままさがせます。大きさ違いなどのそっくりな写真もさがすには、Windowsに「HEIF画像拡張機能」が入っている必要があります。</p></details>
+<details class="qa" id="q6"><summary><h3>外付けのディスクやUSBメモリの写真もさがせますか</h3></summary><p>さがせます。さがす場所に、そのフォルダを追加してください。スマホの中の写真は、先にパソコンへ取り込む必要があります。</p></details>
+<details class="qa" id="kaikae"><summary><h3>パソコンを買い替えたら、買い直しですか</h3></summary><p>買い直しは要りません。新しいパソコンのMicrosoft Storeに、買ったときと同じMicrosoftアカウントでサインインして、アプリを入れてください。<a href="https://support.microsoft.com/en-us/windows/apps/usage-rules-for-digital-goods-rules">Microsoftの決まり（英語）</a>では、1つのアカウントで10台までのWindowsパソコンに入れられます。</p></details>
+<details class="qa" id="henkin"><summary><h3>買ったあとで返金してもらえますか</h3></summary><p>アプリの中での購入は、<a href="https://support.microsoft.com/ja-jp/account-billing/microsoft-store-%E3%81%8B%E3%82%89%E8%B3%BC%E5%85%A5%E3%81%97%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A8%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%89%95%E3%81%84%E6%88%BB%E3%81%97%E3%82%92%E5%8F%97%E3%81%91%E3%82%8B-81629012-aa4f-f48b-2394-8596f415072b">Microsoft Storeの決まり</a>により、原則として返金されません。同じ写真が何枚見つかるかを、先に無料版で確かめてください。</p></details>
+<details class="qa" id="shiharai"><summary><h3>支払いはどうしますか</h3></summary><p>アプリの中の購入ボタンから、Microsoft Storeの画面で支払います。Microsoftアカウントが必要です。一度払えば、毎月の料金はかかりません。</p></details>
 <details><summary>機能の一覧</summary><ul><li>同じ写真・同じ動画をまとめて見つける</li><li>大きさ違い・保存し直しのそっくりな写真も見つける</li><li>組ごとにサムネイルで並べて、見くらべられる</li><li>残す1枚をおすすめ（大きい・元の名前・古いものを優先）</li><li>まったく同じコピーには、あらかじめ✓</li><li>重なっている分が何GBあるか表示</li><li>消さずに「片づけた写真」フォルダへ移すだけ</li><li>「元に戻す」で元の場所に戻せる</li><li>1つの組を全部片づけてしまうことはない</li><li>ピクチャ・USBメモリ・外付けディスクのフォルダに対応</li><li>ダブルクリックで大きく表示</li><li>JPEG・PNG・HEIC・MP4・MOV・AVCHD などに対応</li><li>さがす・見るは無料で回数無制限</li><li>写真はパソコンの外に出ない</li><li>管理者の権限・アカウント登録は不要</li><li>無制限版は買い切り（月額なし）</li></ul></details>
 
 <!--lb--><p><a class="btn" href="https://apps.microsoft.com/detail/9PLRTZZ2B2BZ?hl=ja-JP&amp;gl=JP&amp;cid=apps-same-photo--mid" rel="noopener">同じ写真を無料でさがす（Microsoft Store）</a></p><!--/lb--><h2>使い方の記事</h2><ul><li><a href="../../articles/onaji-shashin-soft-hikaku.html">パソコンの重複写真を片づけるソフト比較。無料と買い切り、消す前に確かめられるもの</a></li><li><a href="../../articles/shashin-hozon-basho-excel.html">写真の保存場所の一覧表（無料のExcelとPDF）。控えが1つしかない年が分かります</a></li><li><a href="../../articles/find-duplicate-photos.html">パソコンの同じ写真（重複写真）をさがして、消さずに片づける方法</a></li><li><a href="../../articles/shashin-nijuu-torikomi.html">スマホの写真がパソコンで二重になる5つの原因と、同じ写真を増やさない取り込み方</a></li></ul>
@@ -134,5 +135,12 @@
 (function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
 document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){a.href=a.href.replace(/([?&])cid=[^&]*/,"$1cid="+s);});if(s!=="mail")document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){a.href=a.href.replace(/src%3Dmail/g,"src%3D"+s.replace(/-mail$/,"").slice(0,35)+"-mail");});}catch(e){}})();
 </script>
+<script id="fold-js">(function(){
+function go(){var t;try{t=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)))}catch(e){}
+if(!t)return;for(var d=t.closest("details");d;d=d.parentElement&&d.parentElement.closest("details"))d.open=true;t.scrollIntoView()}
+addEventListener("hashchange",go);go();
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash)go()});
+var o=[];addEventListener("beforeprint",function(){o=[].slice.call(document.querySelectorAll("details:not([open])"));o.forEach(function(d){d.open=true})});
+addEventListener("afterprint",function(){o.forEach(function(d){d.open=false});o=[]})})()</script>
 </body>
 </html>

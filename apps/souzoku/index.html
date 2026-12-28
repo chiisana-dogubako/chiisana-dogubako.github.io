@@ -21,6 +21,16 @@
 .facts dd{margin:0}
 @media (max-width:600px){.facts dt{flex-basis:4.2em}.facts div{gap:10px;padding:7px 0;line-height:1.6}.apphead+.lead{font-size:17px;line-height:1.65}}
 </style>
+<style id="fold-faq">
+.qa{margin:0;padding:0;border:0;border-bottom:1px solid var(--line)}
+.qa>summary{cursor:pointer;padding:12px 0;display:flex;gap:10px;align-items:baseline}
+.qa>summary::-webkit-details-marker{display:none}
+.qa>summary::before{content:"＋";flex:none;color:var(--accent);font-weight:700}
+.qa[open]>summary::before{content:"−"}
+.qa>summary h3{margin:0;font-size:1.05em}
+.qa>summary:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+@media print{.qa::details-content{content-visibility:visible;display:block}.qa>summary::before{content:""}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">本文へ進む</a>
@@ -117,36 +127,22 @@
 </ol>
 <p>ここまで料金はかかりません。アプリの中での購入は、原則として返金されないので、先に最後まで作ってみてください。</p>
 <h2>買う前によくある質問</h2>
-<h3>無料版でどこまで分かりますか</h3>
-<p>家族を入れて、だれが相続人か、法定相続分がいくつかを見るところまでは制限がありません。書類はどれもPDFで作れて、「見本」の文字が入ります。有料版では、遺産分割協議書などをWordでも作れます。法定相続情報一覧図と相続関係説明図、チェックリストは、有料版でもPDFだけです。自分の家の内容で仕上がりを見てから、買うかどうかを決めてください。</p>
-<h3>家族版の「3件」とは何ですか</h3>
-<p>亡くなった方1人で1件です。同じ方の書類は、何度作り直しても、何種類作っても1件のままです。お父さまとお母さまの相続を1件ずつ済ませると、残りは1件になります。</p>
-<p>書類を作ったあとに、亡くなった方の名前や亡くなった日を直しても、1件のままです。</p>
-<h3>法務局にそのまま出せますか</h3>
-<p>書類は法務局の記載例をもとにしていますが、受け付けられることをお約束するものではありません。戸籍と登記事項証明書に合わせて確かめ、押印や添付書類をそろえてから提出してください。提出前に迷うところは、法務局の窓口で確認できます。</p>
-<h3>使えないのはどんな相続ですか</h3>
-<p>相続人が、亡くなった方のあとに続けて亡くなっている場合（数次相続）と、1980年以前に亡くなった方の相続は扱えません。相続税の申告書も作れません。該当するかどうかは、無料版に家族を入れると分かります。</p>
-<h3>代償金を払う分け方でも使えますか</h3>
-<p>使えます。払う人、受け取る人、金額、支払期限、振込先を入れると、遺産分割協議書に代償金の条文が入ります。分割で払う場合と、お金の代わりに不動産などを渡す場合には対応していません。</p>
-<h3>入れた内容はどこかに送られますか</h3>
-<p>送りません。家族の名前も財産の金額も、お使いのパソコンの中にだけ保存されます。</p>
-<h3>パソコンを買い替えたら、買い直しですか</h3>
-<p>買い直しは要りません。新しいパソコンのMicrosoft Storeに、買ったときと同じMicrosoftアカウントでサインインして、アプリを入れてください。<a href="https://support.microsoft.com/en-us/windows/apps/usage-rules-for-digital-goods-rules">Microsoftの決まり（英語）</a>では、1つのアカウントで10台までのWindowsパソコンに入れられます。何人かで同じファイルを同時に書き換える使い方には向きません。誰か1人が入力してください。入力した内容は自動では移りません。「ドキュメント」の中に保存されているファイル（.souzoku）を写し、新しいパソコンのアプリの「開く」で選んでください。</p>
-<h3>買ったあとで返金してもらえますか</h3>
-<p>アプリの中での購入は、<a href="https://support.microsoft.com/ja-jp/account-billing/microsoft-store-%E3%81%8B%E3%82%89%E8%B3%BC%E5%85%A5%E3%81%97%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A8%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%89%95%E3%81%84%E6%88%BB%E3%81%97%E3%82%92%E5%8F%97%E3%81%91%E3%82%8B-81629012-aa4f-f48b-2394-8596f415072b">Microsoft Storeの決まり</a>により、原則として返金されません。「見本」の文字が入った書類で、仕上がりを、先に無料版で確かめてください。</p>
-<h3>使い方が分からないとき、聞けますか</h3>
-<p>メールで聞けます。宛先は<a href="../../about.html">お問い合わせのページ</a>にあります。電話の受け付けはありません。1人で作っているため、お返事に数日いただくことがあります。提出の期限が近いときは、返事を待たずに法務局や専門家へ相談してください。ご家族の名前や財産の内容は、メールに書かないでください。</p>
-<h3>作者がこのアプリをやめたら、データはどうなりますか</h3>
-<p>入れた内容と作った書類は、お使いのパソコンの中のファイルです。作者がやめても消えません。PDFとWordは、このアプリがなくても開けます。入力のファイル（.souzoku）はこのアプリでしか開けないので、できた書類はPDFでも残してください。Windowsの設定で「ドキュメント」をOneDriveと同期しているときは、写しがOneDriveにも置かれます。</p>
-<p>いつまで続けるかの約束はできません。やめたあとは、直しも新しい版も出なくなります。<a href="https://learn.microsoft.com/en-us/windows/apps/publish/publish-your-app/msix/visibility-options">Microsoftの説明（英語）</a>では、作者が新しい入手を止めても、前に入手した人はアプリをダウンロードできます。有料版の扱いまでは書かれていません。</p>
-<h3>支払いはどうしますか</h3>
-<p>アプリの中の「家族版」のボタンから、Microsoft Storeの画面で支払います。Microsoftアカウントが必要です。一度払えば、毎月の料金はかかりません。</p>
-<h3>領収書は出ますか</h3>
-<p>Microsoft Storeでは、領収書は出ません。買ったときのMicrosoftアカウントで<a href="https://account.microsoft.com/billing/orders">注文履歴</a>を開き、「注文の詳細」を印刷してお使いください。会社名の宛名を入れられるかは、<a href="https://www.microsoft.com/ja-jp/store/b/shopping-guide">Microsoftの説明</a>に書かれていません。宛名が要る場合は、買う前に経理の方へお確かめください。</p>
-<h3>請求書払いや銀行振込で買えますか</h3>
-<p>買えません。Microsoft Storeが<a href="https://www.microsoft.com/ja-jp/store/b/shopping-guide">請求書払いと銀行振込に対応していない</a>ためです。クレジットカードか、Microsoftのギフトカードを登録した残高などでお支払いください。作者から直接の販売はしていません。</p>
-<h3>スマホやMacで使えますか</h3>
-<p>使えません。Windows 10か11のパソコンが必要です。スマホだけで進めたい方には、ネットの相続登記サービスのほうが合います。</p>
+<details class="qa" id="q1" open><summary><h3>無料版でどこまで分かりますか</h3></summary><p>家族を入れて、だれが相続人か、法定相続分がいくつかを見るところまでは制限がありません。書類はどれもPDFで作れて、「見本」の文字が入ります。有料版では、遺産分割協議書などをWordでも作れます。法定相続情報一覧図と相続関係説明図、チェックリストは、有料版でもPDFだけです。自分の家の内容で仕上がりを見てから、買うかどうかを決めてください。</p></details>
+<details class="qa" id="q2" open><summary><h3>家族版の「3件」とは何ですか</h3></summary><p>亡くなった方1人で1件です。同じ方の書類は、何度作り直しても、何種類作っても1件のままです。お父さまとお母さまの相続を1件ずつ済ませると、残りは1件になります。</p>
+<p>書類を作ったあとに、亡くなった方の名前や亡くなった日を直しても、1件のままです。</p></details>
+<details class="qa" id="q3" open><summary><h3>法務局にそのまま出せますか</h3></summary><p>書類は法務局の記載例をもとにしていますが、受け付けられることをお約束するものではありません。戸籍と登記事項証明書に合わせて確かめ、押印や添付書類をそろえてから提出してください。提出前に迷うところは、法務局の窓口で確認できます。</p></details>
+<details class="qa" id="q4" open><summary><h3>使えないのはどんな相続ですか</h3></summary><p>相続人が、亡くなった方のあとに続けて亡くなっている場合（数次相続）と、1980年以前に亡くなった方の相続は扱えません。相続税の申告書も作れません。該当するかどうかは、無料版に家族を入れると分かります。</p></details>
+<details class="qa" id="q5"><summary><h3>代償金を払う分け方でも使えますか</h3></summary><p>使えます。払う人、受け取る人、金額、支払期限、振込先を入れると、遺産分割協議書に代償金の条文が入ります。分割で払う場合と、お金の代わりに不動産などを渡す場合には対応していません。</p></details>
+<details class="qa" id="q6"><summary><h3>入れた内容はどこかに送られますか</h3></summary><p>送りません。家族の名前も財産の金額も、お使いのパソコンの中にだけ保存されます。</p></details>
+<details class="qa" id="kaikae"><summary><h3>パソコンを買い替えたら、買い直しですか</h3></summary><p>買い直しは要りません。新しいパソコンのMicrosoft Storeに、買ったときと同じMicrosoftアカウントでサインインして、アプリを入れてください。<a href="https://support.microsoft.com/en-us/windows/apps/usage-rules-for-digital-goods-rules">Microsoftの決まり（英語）</a>では、1つのアカウントで10台までのWindowsパソコンに入れられます。何人かで同じファイルを同時に書き換える使い方には向きません。誰か1人が入力してください。入力した内容は自動では移りません。「ドキュメント」の中に保存されているファイル（.souzoku）を写し、新しいパソコンのアプリの「開く」で選んでください。</p></details>
+<details class="qa" id="henkin"><summary><h3>買ったあとで返金してもらえますか</h3></summary><p>アプリの中での購入は、<a href="https://support.microsoft.com/ja-jp/account-billing/microsoft-store-%E3%81%8B%E3%82%89%E8%B3%BC%E5%85%A5%E3%81%97%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A8%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%89%95%E3%81%84%E6%88%BB%E3%81%97%E3%82%92%E5%8F%97%E3%81%91%E3%82%8B-81629012-aa4f-f48b-2394-8596f415072b">Microsoft Storeの決まり</a>により、原則として返金されません。「見本」の文字が入った書類で、仕上がりを、先に無料版で確かめてください。</p></details>
+<details class="qa" id="toiawase"><summary><h3>使い方が分からないとき、聞けますか</h3></summary><p>メールで聞けます。宛先は<a href="../../about.html">お問い合わせのページ</a>にあります。電話の受け付けはありません。1人で作っているため、お返事に数日いただくことがあります。提出の期限が近いときは、返事を待たずに法務局や専門家へ相談してください。ご家族の名前や財産の内容は、メールに書かないでください。</p></details>
+<details class="qa" id="yametara"><summary><h3>作者がこのアプリをやめたら、データはどうなりますか</h3></summary><p>入れた内容と作った書類は、お使いのパソコンの中のファイルです。作者がやめても消えません。PDFとWordは、このアプリがなくても開けます。入力のファイル（.souzoku）はこのアプリでしか開けないので、できた書類はPDFでも残してください。Windowsの設定で「ドキュメント」をOneDriveと同期しているときは、写しがOneDriveにも置かれます。</p>
+<p>いつまで続けるかの約束はできません。やめたあとは、直しも新しい版も出なくなります。<a href="https://learn.microsoft.com/en-us/windows/apps/publish/publish-your-app/msix/visibility-options">Microsoftの説明（英語）</a>では、作者が新しい入手を止めても、前に入手した人はアプリをダウンロードできます。有料版の扱いまでは書かれていません。</p></details>
+<details class="qa" id="shiharai"><summary><h3>支払いはどうしますか</h3></summary><p>アプリの中の「家族版」のボタンから、Microsoft Storeの画面で支払います。Microsoftアカウントが必要です。一度払えば、毎月の料金はかかりません。</p></details>
+<details class="qa" id="ryoshusho"><summary><h3>領収書は出ますか</h3></summary><p>Microsoft Storeでは、領収書は出ません。買ったときのMicrosoftアカウントで<a href="https://account.microsoft.com/billing/orders">注文履歴</a>を開き、「注文の詳細」を印刷してお使いください。会社名の宛名を入れられるかは、<a href="https://www.microsoft.com/ja-jp/store/b/shopping-guide">Microsoftの説明</a>に書かれていません。宛名が要る場合は、買う前に経理の方へお確かめください。</p></details>
+<details class="qa" id="seikyushobarai"><summary><h3>請求書払いや銀行振込で買えますか</h3></summary><p>買えません。Microsoft Storeが<a href="https://www.microsoft.com/ja-jp/store/b/shopping-guide">請求書払いと銀行振込に対応していない</a>ためです。クレジットカードか、Microsoftのギフトカードを登録した残高などでお支払いください。作者から直接の販売はしていません。</p></details>
+<details class="qa" id="taio" open><summary><h3>スマホやMacで使えますか</h3></summary><p>使えません。Windows 10か11のパソコンが必要です。スマホだけで進めたい方には、ネットの相続登記サービスのほうが合います。</p></details>
 <details><summary>機能の一覧</summary><ul><li>家族を入れると相続人と法定相続分を自動で表示</li><li>相続人になる理由を民法の条文とあわせて表示</li><li>子の相続と、孫・ひ孫の代襲相続に対応</li><li>父母・祖父母、兄弟姉妹と甥・姪の相続に対応</li><li>相続放棄・養子・父母の一方だけが同じ兄弟姉妹に対応</li><li>数次相続など扱えない事情は書類を作らずにお知らせ</li><li>法定相続情報一覧図（図の形・列挙形式）をPDFで作成</li><li>一覧図の申出書のひな形</li><li>相続関係説明図</li><li>財産目録（PDF・Word）</li><li>遺産分割協議書（PDF・Word）</li><li>相続登記の申請書のひな形と登録免許税の計算</li><li>集める戸籍と期限の目安のチェックリスト</li><li>日付は和暦でも西暦でも入力可</li><li>入力した内容はパソコンの中だけに保存</li><li>作った書類は上書きしない</li><li>月額なしの買い切り</li></ul></details>
 
 <!--lb--><p><a class="btn" href="https://apps.microsoft.com/detail/9NB603QNV98M?hl=ja-JP&amp;gl=JP&amp;cid=apps-souzoku--mid" rel="noopener">相続人と相続分を無料で調べる（Microsoft Store）</a></p><!--/lb--><h2>使い方の記事</h2><ul><li><a href="../../articles/houtei-souzoku-ichiranzu-hitsuyou.html">法定相続情報一覧図は必要か。戸籍の束のままで済む人、作ったほうが早い人</a></li><li><a href="../../articles/houtei-souzoku-ichiranzu-soft-hikaku.html">法定相続情報一覧図を作れる無料ツールとソフトの比較。一覧図だけなら無料で足ります</a></li><li><a href="../../articles/isan-bunkatsu-kyougisho-soft-hikaku.html">遺産分割協議書を作れる無料ツールとアプリの比較。協議書1枚だけなら、無料で足ります</a></li><li><a href="../../articles/souzoku-dareni-tanomu.html">相続の手続きはだれに頼むか。司法書士・行政書士・税理士・弁護士・銀行の違いと費用</a></li><li><a href="../../articles/souzoku-touki-hikaku.html">相続登記は自分でやるか、頼むか。法務局のひな形・アプリ・ネットサービス・司法書士の費用の違い</a></li><li><a href="../../articles/souzoku-touki-online-yuso-madoguchi.html">相続登記は窓口・郵送・オンラインのどれで出すか。自分で申請する人向けの比べ方</a></li><li><a href="../../articles/souzoku-zaisan-mokuroku-excel-template.html">相続の財産目録 Excelテンプレート（無料・自動計算・借金や保険金の欄つき）</a></li><li><a href="../../articles/houtei-souzoku-jouhou-ichiranzu.html">法定相続情報一覧図の作り方と書き方（手数料無料・自分で申し出る手順）</a></li><li><a href="../../articles/houtei-souzokubun-keisan.html">法定相続分の計算方法（配偶者と子・親・兄弟姉妹の組み合わせ別の早見表と計算例）</a></li><li><a href="../../articles/isan-bunkatsu-kyougisho.html">遺産分割協議書の書き方（ひな形の項目と、銀行・法務局で困らないための注意点）</a></li><li><a href="../../articles/koseki-kouiki-koufu-souzoku.html">相続の戸籍を近くの役所でまとめて取る方法。広域交付で取れる人・取れない戸籍と、窓口で言う言葉</a></li><li><a href="../../articles/koseki-tarinai-souzoku.html">相続の戸籍が足りないと言われたら。抜けている1通の見つけ方と、日付のつなげ方</a></li><li><a href="../../articles/kyougisho-yuusou-enpou-kaigai.html">遺産分割協議書を遠くの兄弟と郵送で作る方法。1人1枚に分ける書き方と、海外の相続人</a></li><li><a href="../../articles/souzoku-fudosan-shirabekata.html">亡くなった親の不動産をもれなく調べる方法。所有不動産記録証明、名寄帳、納税通知書の違い</a></li><li><a href="../../articles/souzoku-kankei-setsumeizu.html">相続関係説明図の書き方（法定相続情報一覧図との違い、書く項目、相続登記での使い方）</a></li><li><a href="../../articles/souzoku-tetsuzuki-junban.html">相続の手続きの順番。亡くなった直後から登記まで、いま困っていることから選べる一覧</a></li><li><a href="../../articles/souzoku-touki-2027-4gatsu.html">相続登記の税金は2027年4月からどう変わる？ 100万円以下の土地の「0円」と、延びない申請の期限</a></li><li><a href="../../articles/souzoku-touki-3gatsu-nittei.html">相続登記を2027年3月31日までに自分で終える日程表。1月から始める場合の順番と、あきらめる目安</a></li><li><a href="../../articles/souzoku-touki-gimuka.html">相続登記の義務化、昔の相続も2027年3月31日までに。自分で準備する書類と流れ</a></li><li><a href="../../articles/souzoku-touki-hosei-renraku.html">相続登記の補正の電話が来たら。直し方、持ち物、取下げになる場合と印紙の扱い</a></li><li><a href="../../articles/souzoku-touki-menkyozei-keisan.html">相続登記の登録免許税の計算。評価額の見かた、端数、100万円以下の土地の非課税</a></li><li><a href="../../articles/souzoku-touki-shinseisho-kakikata.html">相続登記の申請書の書き方。遺産分割で1人が受け継ぐ場合の記入例と、とじ方・郵送のしかた</a></li><li><a href="../../articles/souzokunin-shinkoku-touki.html">相続登記が2027年3月31日に間に合わないとき。相続人申告登記の出し方と、できないこと</a></li><li><a href="../../articles/suuji-souzoku-touki.html">父の名義のまま母も亡くなった家の相続登記。数次相続で1回にまとめられる場合と税金</a></li><li><a href="../../articles/touki-jusho-chigau-souzoku.html">相続登記で、登記の住所と亡くなった方の住所が違うとき。除票、附票、権利証の使い方</a></li></ul>
@@ -164,5 +160,12 @@
 (function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
 document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){a.href=a.href.replace(/([?&])cid=[^&]*/,"$1cid="+s);});if(s!=="mail")document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){a.href=a.href.replace(/src%3Dmail/g,"src%3D"+s.replace(/-mail$/,"").slice(0,35)+"-mail");});}catch(e){}})();
 </script>
+<script id="fold-js">(function(){
+function go(){var t;try{t=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)))}catch(e){}
+if(!t)return;for(var d=t.closest("details");d;d=d.parentElement&&d.parentElement.closest("details"))d.open=true;t.scrollIntoView()}
+addEventListener("hashchange",go);go();
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash)go()});
+var o=[];addEventListener("beforeprint",function(){o=[].slice.call(document.querySelectorAll("details:not([open])"));o.forEach(function(d){d.open=true})});
+addEventListener("afterprint",function(){o.forEach(function(d){d.open=false});o=[]})})()</script>
 </body>
 </html>

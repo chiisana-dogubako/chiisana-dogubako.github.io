@@ -21,6 +21,16 @@
 .facts dd{margin:0}
 @media (max-width:600px){.facts dt{flex-basis:4.2em}.facts div{gap:10px;padding:7px 0;line-height:1.6}.apphead+.lead{font-size:17px;line-height:1.65}}
 </style>
+<style id="fold-faq">
+.qa{margin:0;padding:0;border:0;border-bottom:1px solid var(--line)}
+.qa>summary{cursor:pointer;padding:12px 0;display:flex;gap:10px;align-items:baseline}
+.qa>summary::-webkit-details-marker{display:none}
+.qa>summary::before{content:"＋";flex:none;color:var(--accent);font-weight:700}
+.qa[open]>summary::before{content:"−"}
+.qa>summary h3{margin:0;font-size:1.05em}
+.qa>summary:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+@media print{.qa::details-content{content-visibility:visible;display:block}.qa>summary::before{content:""}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">本文へ進む</a>
@@ -115,33 +125,20 @@
 </ol>
 <p>無料版の書類には「見本」の文字が入ります。機能も期限も制限はないので、買う前に最後まで試せます。</p>
 <h2>買う前によくある質問</h2>
-<h3>無料版でどこまで試せますか</h3>
-<p>機能はすべて使え、期限もありません。できたPDFとExcelに「見本」の文字が入ります。お客様に渡す書類を作るときに、9,800円の無制限版が必要になります。</p>
-<h3>インボイスに対応していますか</h3>
-<p>対応しています。登録番号を入れておくと、請求書と領収書に、税率ごとの合計や消費税など必要な項目が入ります。消費税の端数は、1つの書類につき税率ごとに1回だけ処理します。</p>
-<h3>Excelで渡せますか</h3>
-<p>渡せます。見積書、請求書、納品書、領収書を、PDFとExcelのどちらでも保存できます。</p>
-<h3>原価や粗利も管理できますか</h3>
-<p>できません。書類を作るためのアプリで、原価や入金の管理はほかの方法が必要です。</p>
-<h3>公共工事の積算に使えますか</h3>
-<p>使えません。公共工事の積算基準や、建設業法の書式には対応していません。</p>
-<h3>パソコンを買い替えたら、買い直しですか</h3>
-<p>買い直しは要りません。新しいパソコンのMicrosoft Storeに、買ったときと同じMicrosoftアカウントでサインインして、アプリを入れてください。<a href="https://support.microsoft.com/en-us/windows/apps/usage-rules-for-digital-goods-rules">Microsoftの決まり（英語）</a>では、1つのアカウントで10台までのWindowsパソコンに入れられます。何人かで同じファイルを同時に書き換える使い方には向きません。誰か1人が入力してください。作った見積や請求書のファイルは自動では移らないので、USBメモリーなどで写してください。自社の情報、角印、品目の一覧は、新しいパソコンで入れ直しになります。見積番号も、前の続きになっているかを確かめてください。</p>
-<h3>買ったあとで返金してもらえますか</h3>
-<p>アプリの中での購入は、<a href="https://support.microsoft.com/ja-jp/account-billing/microsoft-store-%E3%81%8B%E3%82%89%E8%B3%BC%E5%85%A5%E3%81%97%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A8%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%89%95%E3%81%84%E6%88%BB%E3%81%97%E3%82%92%E5%8F%97%E3%81%91%E3%82%8B-81629012-aa4f-f48b-2394-8596f415072b">Microsoft Storeの決まり</a>により、原則として返金されません。「見本」の文字が入った見積書で、仕上がりを、先に無料版で確かめてください。</p>
-<h3>使い方が分からないとき、聞けますか</h3>
-<p>メールで聞けます。宛先は<a href="../../about.html">お問い合わせのページ</a>にあります。電話の受け付けはありません。1人で作っているため、お返事に数日いただくことがあります。お客様の名前や金額は、メールに書かないでください。</p>
-<h3>作者がこのアプリをやめたら、データはどうなりますか</h3>
-<p>見積書や請求書は、お使いのパソコンの中のファイルです。作者がやめても消えません。PDFとExcelは、このアプリがなくても開けます。案件のファイル（.kmitsu）はこのアプリでしか開けないので、出した書類はPDFかExcelでも残してください。</p>
-<p>いつまで続けるかの約束はできません。やめたあとは、直しも新しい版も出なくなります。<a href="https://learn.microsoft.com/en-us/windows/apps/publish/publish-your-app/msix/visibility-options">Microsoftの説明（英語）</a>では、作者が新しい入手を止めても、前に入手した人はアプリをダウンロードできます。有料版の扱いまでは書かれていません。</p>
-<h3>支払いはどうしますか</h3>
-<p>アプリの中の購入ボタンから、Microsoft Storeの画面で支払います。Microsoftアカウントが必要です。一度払えば、毎月の料金はかかりません。</p>
-<h3>領収書は出ますか</h3>
-<p>Microsoft Storeでは、領収書は出ません。買ったときのMicrosoftアカウントで<a href="https://account.microsoft.com/billing/orders">注文履歴</a>を開き、「注文の詳細」を印刷してお使いください。会社名の宛名を入れられるかは、<a href="https://www.microsoft.com/ja-jp/store/b/shopping-guide">Microsoftの説明</a>に書かれていません。宛名が要る場合は、買う前に経理の方へお確かめください。</p>
-<h3>請求書払いや銀行振込で買えますか</h3>
-<p>買えません。Microsoft Storeが<a href="https://www.microsoft.com/ja-jp/store/b/shopping-guide">請求書払いと銀行振込に対応していない</a>ためです。クレジットカードか、Microsoftのギフトカードを登録した残高などでお支払いください。作者から直接の販売はしていません。</p>
-<h3>スマホやMacで使えますか</h3>
-<p>使えません。Windows 10か11のパソコンが必要です。</p>
+<details class="qa" id="q1" open><summary><h3>無料版でどこまで試せますか</h3></summary><p>機能はすべて使え、期限もありません。できたPDFとExcelに「見本」の文字が入ります。お客様に渡す書類を作るときに、9,800円の無制限版が必要になります。</p></details>
+<details class="qa" id="q2" open><summary><h3>インボイスに対応していますか</h3></summary><p>対応しています。登録番号を入れておくと、請求書と領収書に、税率ごとの合計や消費税など必要な項目が入ります。消費税の端数は、1つの書類につき税率ごとに1回だけ処理します。</p></details>
+<details class="qa" id="q3"><summary><h3>Excelで渡せますか</h3></summary><p>渡せます。見積書、請求書、納品書、領収書を、PDFとExcelのどちらでも保存できます。</p></details>
+<details class="qa" id="q4" open><summary><h3>原価や粗利も管理できますか</h3></summary><p>できません。書類を作るためのアプリで、原価や入金の管理はほかの方法が必要です。</p></details>
+<details class="qa" id="q5" open><summary><h3>公共工事の積算に使えますか</h3></summary><p>使えません。公共工事の積算基準や、建設業法の書式には対応していません。</p></details>
+<details class="qa" id="kaikae"><summary><h3>パソコンを買い替えたら、買い直しですか</h3></summary><p>買い直しは要りません。新しいパソコンのMicrosoft Storeに、買ったときと同じMicrosoftアカウントでサインインして、アプリを入れてください。<a href="https://support.microsoft.com/en-us/windows/apps/usage-rules-for-digital-goods-rules">Microsoftの決まり（英語）</a>では、1つのアカウントで10台までのWindowsパソコンに入れられます。何人かで同じファイルを同時に書き換える使い方には向きません。誰か1人が入力してください。作った見積や請求書のファイルは自動では移らないので、USBメモリーなどで写してください。自社の情報、角印、品目の一覧は、新しいパソコンで入れ直しになります。見積番号も、前の続きになっているかを確かめてください。</p></details>
+<details class="qa" id="henkin"><summary><h3>買ったあとで返金してもらえますか</h3></summary><p>アプリの中での購入は、<a href="https://support.microsoft.com/ja-jp/account-billing/microsoft-store-%E3%81%8B%E3%82%89%E8%B3%BC%E5%85%A5%E3%81%97%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A8%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%89%95%E3%81%84%E6%88%BB%E3%81%97%E3%82%92%E5%8F%97%E3%81%91%E3%82%8B-81629012-aa4f-f48b-2394-8596f415072b">Microsoft Storeの決まり</a>により、原則として返金されません。「見本」の文字が入った見積書で、仕上がりを、先に無料版で確かめてください。</p></details>
+<details class="qa" id="toiawase"><summary><h3>使い方が分からないとき、聞けますか</h3></summary><p>メールで聞けます。宛先は<a href="../../about.html">お問い合わせのページ</a>にあります。電話の受け付けはありません。1人で作っているため、お返事に数日いただくことがあります。お客様の名前や金額は、メールに書かないでください。</p></details>
+<details class="qa" id="yametara"><summary><h3>作者がこのアプリをやめたら、データはどうなりますか</h3></summary><p>見積書や請求書は、お使いのパソコンの中のファイルです。作者がやめても消えません。PDFとExcelは、このアプリがなくても開けます。案件のファイル（.kmitsu）はこのアプリでしか開けないので、出した書類はPDFかExcelでも残してください。</p>
+<p>いつまで続けるかの約束はできません。やめたあとは、直しも新しい版も出なくなります。<a href="https://learn.microsoft.com/en-us/windows/apps/publish/publish-your-app/msix/visibility-options">Microsoftの説明（英語）</a>では、作者が新しい入手を止めても、前に入手した人はアプリをダウンロードできます。有料版の扱いまでは書かれていません。</p></details>
+<details class="qa" id="shiharai"><summary><h3>支払いはどうしますか</h3></summary><p>アプリの中の購入ボタンから、Microsoft Storeの画面で支払います。Microsoftアカウントが必要です。一度払えば、毎月の料金はかかりません。</p></details>
+<details class="qa" id="ryoshusho"><summary><h3>領収書は出ますか</h3></summary><p>Microsoft Storeでは、領収書は出ません。買ったときのMicrosoftアカウントで<a href="https://account.microsoft.com/billing/orders">注文履歴</a>を開き、「注文の詳細」を印刷してお使いください。会社名の宛名を入れられるかは、<a href="https://www.microsoft.com/ja-jp/store/b/shopping-guide">Microsoftの説明</a>に書かれていません。宛名が要る場合は、買う前に経理の方へお確かめください。</p></details>
+<details class="qa" id="seikyushobarai"><summary><h3>請求書払いや銀行振込で買えますか</h3></summary><p>買えません。Microsoft Storeが<a href="https://www.microsoft.com/ja-jp/store/b/shopping-guide">請求書払いと銀行振込に対応していない</a>ためです。クレジットカードか、Microsoftのギフトカードを登録した残高などでお支払いください。作者から直接の販売はしていません。</p></details>
+<details class="qa" id="taio" open><summary><h3>スマホやMacで使えますか</h3></summary><p>使えません。Windows 10か11のパソコンが必要です。</p></details>
 <details><summary>機能の一覧</summary><ul><li>見積書・請求書・納品書・領収書をPDFで作成</li><li>Excel（.xlsx）にも書き出し</li><li>見積書から、同じ内容の請求書・納品書・領収書をそのまま作成</li><li>インボイス（適格請求書）の記載事項に対応</li><li>消費税は税率ごとに1回だけ端数処理</li><li>端数は切り捨て・四捨五入・切り上げから選択</li><li>税抜入力・税込入力を選択</li><li>軽減税率8%と10%の混在に対応</li><li>登録番号の形式をその場でチェック</li><li>工種ごとの小計と内訳明細書</li><li>値引きの行と、諸経費（○%）の行</li><li>数量は小数も可、金額は1円未満切り捨て</li><li>よく使う品目の登録と呼び出し</li><li>見積番号・請求番号を自動で採番</li><li>自社情報・振込先・角印を保存して使い回し</li><li>案件をファイルで保存して続きから</li><li>作った書類は上書きしない</li><li>データはパソコンの外に送らない</li><li>月額なしの買い切り</li></ul></details>
 
 <!--lb--><p><a class="btn" href="https://apps.microsoft.com/detail/9PFSJHJ8DXW4?hl=ja-JP&amp;gl=JP&amp;cid=apps-koji-mitsumori--mid" rel="noopener">無料で見積書を作ってみる（Microsoft Store）</a></p><!--/lb--><h2>使い方の記事</h2><ul><li><a href="../../articles/koji-mitsumori-kaikiri-getsugaku.html">工事の見積ソフトは買い切りか月額か。5年使ったときの合計で比べる</a></li><li><a href="../../articles/koji-mitsumori-soft-hikaku.html">買い切りの工事見積ソフト比較。一人親方が8万円のソフトを買わなくてもよい場合</a></li><li><a href="../../articles/koji-mitsumorisho-excel-template.html">工事見積書のExcelテンプレート（無料・自動計算・諸経費と値引き対応）</a></li><li><a href="../../articles/seikyusho-invoice-excel-template.html">インボイス対応の請求書 Excelテンプレート（無料・税率ごとの自動計算・登録番号欄つき）</a></li><li><a href="../../articles/shobo-tenken-furyo-kaishu.html">消防設備点検で不良が出たとき。報告の書き方、改修計画書、見積までの進め方</a></li><li><a href="../../articles/gaisan-mitsumori-honmitsumori-chigai.html">工事の概算見積と本見積の違い。概算に書いておく一文と金額の出し方</a></li><li><a href="../../articles/hitori-oyakata-seikyusho-kakikata.html">一人親方の請求書の書き方。人工と材料の分け方、インボイス登録なしの消費税、源泉徴収の答え</a></li><li><a href="../../articles/invoice-seikyusho-kisaijiko.html">インボイス（適格請求書）の書き方。請求書に必要な6つの項目と、消費税の端数処理の注意点</a></li><li><a href="../../articles/koji-keiyakusho-inshi.html">工事の契約書・注文請書・領収書に貼る収入印紙はいくら？ 金額の早見表と、消費税の書き方</a></li><li><a href="../../articles/koji-mitsumori-roumuhi-uchiwake.html">工事の見積書、労務費の内訳は必要？一人親方と小さな工務店の書き方（2025年12月の法改正）</a></li><li><a href="../../articles/mitsumori-nebiki-kakikata.html">見積書の値引きの書き方。出精値引き、端数の切り方、税込をぴったりにする計算</a></li><li><a href="../../articles/mitsumori-seikyusho-pdf-hozon.html">電子帳簿保存法と小さな工事店。PDFで送った見積書・請求書を保存する3つのやり方</a></li><li><a href="../../articles/mitsumori-shokeihi-kakikata.html">見積書の諸経費はいくらにするか。小さな工事で率だけに頼ると足りなくなる理由</a></li><li><a href="../../articles/mitsumori-yukokigen-neagari.html">工事の見積書の有効期限は何日にするか。材料の値上がりに備える書き方と文例</a></li><li><a href="../../articles/ninku-tanka-mitsumori.html">人工の単価はいくらで見積もるか。国の労務単価の読み方と自分の単価の決め方</a></li><li><a href="../../articles/reform-mitsumorisho-kakikata.html">リフォーム・設備工事の見積書の書き方（工種の分け方、諸経費・法定福利費、値引きの書き方）</a></li><li><a href="../../articles/shobo-tenken-mitsumori-kakikata.html">消防設備点検の見積書の作り方。設備の数から点検料金を出す計算例</a></li><li><a href="../../articles/tsuika-koji-mitsumorisho.html">追加工事の見積書の書き方。工事中に増えた分を、あとでもめずに請求する手順と例文</a></li></ul>
@@ -159,5 +156,12 @@
 (function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
 document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){a.href=a.href.replace(/([?&])cid=[^&]*/,"$1cid="+s);});if(s!=="mail")document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){a.href=a.href.replace(/src%3Dmail/g,"src%3D"+s.replace(/-mail$/,"").slice(0,35)+"-mail");});}catch(e){}})();
 </script>
+<script id="fold-js">(function(){
+function go(){var t;try{t=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)))}catch(e){}
+if(!t)return;for(var d=t.closest("details");d;d=d.parentElement&&d.parentElement.closest("details"))d.open=true;t.scrollIntoView()}
+addEventListener("hashchange",go);go();
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash)go()});
+var o=[];addEventListener("beforeprint",function(){o=[].slice.call(document.querySelectorAll("details:not([open])"));o.forEach(function(d){d.open=true})});
+addEventListener("afterprint",function(){o.forEach(function(d){d.open=false});o=[]})})()</script>
 </body>
 </html>

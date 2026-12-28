@@ -16,6 +16,16 @@
 <link rel="alternate" hreflang="en" href="https://chiisana-dogubako.github.io/en/apps/pdf-join/">
 <link rel="alternate" hreflang="zh-Hans" href="https://chiisana-dogubako.github.io/zh-hans/apps/pdf-join/">
 <link rel="alternate" hreflang="zh-Hant" href="https://chiisana-dogubako.github.io/zh-hant/apps/pdf-join/">
+<style id="fold-faq">
+.qa{margin:0;padding:0;border:0;border-bottom:1px solid var(--line)}
+.qa>summary{cursor:pointer;padding:12px 0;display:flex;gap:10px;align-items:baseline}
+.qa>summary::-webkit-details-marker{display:none}
+.qa>summary::before{content:"＋";flex:none;color:var(--accent);font-weight:700}
+.qa[open]>summary::before{content:"−"}
+.qa>summary h3{margin:0;font-size:1.05em}
+.qa>summary:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+@media print{.qa::details-content{content-visibility:visible;display:block}.qa>summary::before{content:""}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">本文へ進む</a>
@@ -86,26 +96,16 @@
 </ul>
 <p>240円の無制限版が役に立つのは、領収書や資料が4個以上あるときです。まず3個でつなぎ、順番とページの向きを確かめてください。</p>
 <h2>買う前によくある質問</h2>
-<h3>書類がインターネットに送られることはありませんか</h3>
-<p>ありません。パソコンの中だけでまとめます。請求書や契約書のように、外に出したくない書類にも使えます。</p>
-<h3>無料版でどこまでできますか</h3>
-<p>1回に3個までのPDFを、何度でもまとめられます。ページ数の制限や、見本の文字はありません。</p>
-<h3>ページごとに並べ替えたり、いらないページを抜いたりできますか</h3>
-<p>できません。並べ替えられるのは、ファイルの順番だけです。それぞれのPDFは、最初のページから最後のページまで全部入ります。</p>
-<h3>パスワードの付いたPDFもまとめられますか</h3>
-<p>まとめられません。一覧に ✕ が付き、その書類だけ飛ばします。</p>
-<h3>写真やWordの書類も一緒に入れられますか</h3>
-<p>PDFだけです。Wordの書類は、Wordの「名前を付けて保存」で先にPDFにしてから入れてください。</p>
-<h3>電子署名の付いたPDFもまとめられますか</h3>
-<p>まとめられますが、できたPDFでは元の電子署名が無効になります。署名の付いたPDFを入れると、一覧にそのことが出ます（1.1.10.0から）。元のPDFは残ります。署名済みの契約書は、まとめずに別々に送ってください。</p>
-<h3>まとめると容量は小さくなりますか</h3>
-<p>小さくはなりません。元のPDFを合わせたくらいの大きさになります。</p>
-<h3>パソコンを買い替えたら、買い直しですか</h3>
-<p>買い直しは要りません。新しいパソコンのMicrosoft Storeに、買ったときと同じMicrosoftアカウントでサインインして、アプリを入れてください。<a href="https://support.microsoft.com/en-us/windows/apps/usage-rules-for-digital-goods-rules">Microsoftの決まり（英語）</a>では、1つのアカウントで10台までのWindowsパソコンに入れられます。</p>
-<h3>買ったあとで返金してもらえますか</h3>
-<p>アプリの中での購入は、<a href="https://support.microsoft.com/ja-jp/account-billing/microsoft-store-%E3%81%8B%E3%82%89%E8%B3%BC%E5%85%A5%E3%81%97%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A8%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%89%95%E3%81%84%E6%88%BB%E3%81%97%E3%82%92%E5%8F%97%E3%81%91%E3%82%8B-81629012-aa4f-f48b-2394-8596f415072b">Microsoft Storeの決まり</a>により、原則として返金されません。3個までのPDFで、できあがりを、先に無料版で確かめてください。</p>
-<h3>支払いはどうしますか</h3>
-<p>アプリの中の購入ボタンから、Microsoft Storeの画面で支払います。Microsoftアカウントが必要です。一度払えば、毎月の料金はかかりません。</p>
+<details class="qa" id="q1" open><summary><h3>書類がインターネットに送られることはありませんか</h3></summary><p>ありません。パソコンの中だけでまとめます。請求書や契約書のように、外に出したくない書類にも使えます。</p></details>
+<details class="qa" id="q2" open><summary><h3>無料版でどこまでできますか</h3></summary><p>1回に3個までのPDFを、何度でもまとめられます。ページ数の制限や、見本の文字はありません。</p></details>
+<details class="qa" id="q3" open><summary><h3>ページごとに並べ替えたり、いらないページを抜いたりできますか</h3></summary><p>できません。並べ替えられるのは、ファイルの順番だけです。それぞれのPDFは、最初のページから最後のページまで全部入ります。</p></details>
+<details class="qa" id="q4" open><summary><h3>パスワードの付いたPDFもまとめられますか</h3></summary><p>まとめられません。一覧に ✕ が付き、その書類だけ飛ばします。</p></details>
+<details class="qa" id="q5" open><summary><h3>写真やWordの書類も一緒に入れられますか</h3></summary><p>PDFだけです。Wordの書類は、Wordの「名前を付けて保存」で先にPDFにしてから入れてください。</p></details>
+<details class="qa" id="q6" open><summary><h3>電子署名の付いたPDFもまとめられますか</h3></summary><p>まとめられますが、できたPDFでは元の電子署名が無効になります。署名の付いたPDFを入れると、一覧にそのことが出ます（1.1.10.0から）。元のPDFは残ります。署名済みの契約書は、まとめずに別々に送ってください。</p></details>
+<details class="qa" id="q7"><summary><h3>まとめると容量は小さくなりますか</h3></summary><p>小さくはなりません。元のPDFを合わせたくらいの大きさになります。</p></details>
+<details class="qa" id="kaikae"><summary><h3>パソコンを買い替えたら、買い直しですか</h3></summary><p>買い直しは要りません。新しいパソコンのMicrosoft Storeに、買ったときと同じMicrosoftアカウントでサインインして、アプリを入れてください。<a href="https://support.microsoft.com/en-us/windows/apps/usage-rules-for-digital-goods-rules">Microsoftの決まり（英語）</a>では、1つのアカウントで10台までのWindowsパソコンに入れられます。</p></details>
+<details class="qa" id="henkin"><summary><h3>買ったあとで返金してもらえますか</h3></summary><p>アプリの中での購入は、<a href="https://support.microsoft.com/ja-jp/account-billing/microsoft-store-%E3%81%8B%E3%82%89%E8%B3%BC%E5%85%A5%E3%81%97%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A8%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E6%89%95%E3%81%84%E6%88%BB%E3%81%97%E3%82%92%E5%8F%97%E3%81%91%E3%82%8B-81629012-aa4f-f48b-2394-8596f415072b">Microsoft Storeの決まり</a>により、原則として返金されません。3個までのPDFで、できあがりを、先に無料版で確かめてください。</p></details>
+<details class="qa" id="shiharai"><summary><h3>支払いはどうしますか</h3></summary><p>アプリの中の購入ボタンから、Microsoft Storeの画面で支払います。Microsoftアカウントが必要です。一度払えば、毎月の料金はかかりません。</p></details>
 <details><summary>機能の一覧</summary><ul><li>PDFをドラッグするだけで一覧に追加</li><li>番号付きの一覧で、ファイルの順番がひと目で分かる</li><li>「上へ」「下へ」で順番を直せる</li><li>フォルダごと追加（フォルダの中のPDFを名前順に並べます）</li><li>元のPDFは変更せず、別フォルダに保存</li><li>既存のファイルを上書きしない</li><li>読めないPDFは飛ばして、残りだけまとめる</li><li>インターネット接続なしで動作</li></ul></details>
 
 <!--lb--><p><a class="btn" href="https://apps.microsoft.com/detail/9PKH3LXDV7MV?hl=ja-JP&amp;gl=JP&amp;cid=apps-pdf-join--mid" rel="noopener">3個まで無料でまとめる（Microsoft Store）</a></p><!--/lb--><h2>使い方の記事</h2><ul><li><a href="../../articles/acrobat-iranai-pdf-ketsugo.html">PDFをまとめるだけならAcrobatは要らない。年23,760円と無料の方法を比べる</a></li><li><a href="../../articles/pdf-ketsugo-soft-hikaku.html">PDFを1つにまとめるソフトの比較。無料のCubePDF Utility・PDFsamと、買い切りアプリの違い</a></li><li><a href="../../articles/tenpu-shorui-ichiran-excel-template.html">添付書類一覧のテンプレート（無料のExcelとPDF）。何ページ目からかが自動で出ます</a></li><li><a href="../../articles/merge-pdf-windows.html">複数のPDFを1つにまとめる方法（Windows・無料・ネットに上げずに）</a></li><li><a href="../../articles/word-shashin-pdf-hitotsu.html">Wordと写真とPDFを1つのPDFにまとめる方法。「書類は1つのファイルで」と言われたときの手順</a></li></ul>
@@ -123,5 +123,12 @@
 (function(){try{var m=location.search.match(/[?&]src=([A-Za-z0-9_-]{1,40})/);if(m)sessionStorage.setItem("src",m[1]);var s=sessionStorage.getItem("src");if(!s)return;
 document.querySelectorAll('a[href*="apps.microsoft.com/detail/"]').forEach(function(a){a.href=a.href.replace(/([?&])cid=[^&]*/,"$1cid="+s);});if(s!=="mail")document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){a.href=a.href.replace(/src%3Dmail/g,"src%3D"+s.replace(/-mail$/,"").slice(0,35)+"-mail");});}catch(e){}})();
 </script>
+<script id="fold-js">(function(){
+function go(){var t;try{t=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)))}catch(e){}
+if(!t)return;for(var d=t.closest("details");d;d=d.parentElement&&d.parentElement.closest("details"))d.open=true;t.scrollIntoView()}
+addEventListener("hashchange",go);go();
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash)go()});
+var o=[];addEventListener("beforeprint",function(){o=[].slice.call(document.querySelectorAll("details:not([open])"));o.forEach(function(d){d.open=true})});
+addEventListener("afterprint",function(){o.forEach(function(d){d.open=false});o=[]})})()</script>
 </body>
 </html>
